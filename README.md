@@ -1,6 +1,6 @@
 # Autó mosó check
 
-Hallgató: <Szűcs Vivien>  ·  Platform: <iOS | Android | reszponzív web>
+Hallgató: <Szűcs Vivien>  ·  Platform: <reszponzív web>
 Figma tervfájl: <link, "anyone with the link can view">
 FigJam kutatási tábla: <link, "anyone with the link can view">
 Prototípus: <link, a 6. lépésből>
