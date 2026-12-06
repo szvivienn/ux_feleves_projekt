@@ -1,16 +1,17 @@
 
-# Autómosó Check
+# Autómosó Check: Autómosók keresése és összehasonlítása felszereltségük, fizetési lehetőségeik és értékeléseik alapján.
 
 **Hallgató:** Szűcs Vivien  
 **Platform:** Reszponzív webalkalmazás
 
-**Figma tervfájl:** A 2. lépésben kerül hozzáadásra.  
-**FigJam kutatási tábla:** [Autómosó Check – FigJam](https://www.figma.com/board/nGQNNKHXVGdLPtrZ3JGE8E/Portfolio-site--app-?node-id=0-18&t=1w0YtIRMpRf3J3Ep-1)  
-**Prototípus:** A 6. lépésben készül el.
+**Figma tervfájl:** A 2. lépés során készül el, a linket később frissítem.
+**FigJam kutatási tábla:** [Autómosó Check – FigJam](https://www.figma.com/board/nGQNNKHXVGdLPtrZ3JGE8E/Portfolio-site--app-?node-id=0-18&t=1w0YtIRMpRf3J3Ep-1)
+
+**Prototípus:** A 6. lépés során készül el.
 
 ## Az ötlet egy mondatban
 
-Az Autómosó Check segít a Magyarországon autót használóknak megtalálni és összehasonlítani a közelükben található autómosókat azok felszereltsége, fizetési lehetőségei és a felhasználói értékelések alapján.
+Az Autómosó Check segít a Magyarországon autót használóknak, hogy a közelükben olyan autómosót válasszanak, amelynek felszereltsége, fizetési lehetőségei és szolgáltatásainak minősége megfelel az igényeiknek.
 
 ## Állapot
 
@@ -21,6 +22,6 @@ Az Autómosó Check segít a Magyarországon autót használóknak megtalálni �
 - [ ] 5. lépés · UI kit, képernyők, heurisztikus értékelés (határidő: 6. alkalom)
 - [ ] 6. lépés · Prototípus, teszt, esettanulmány (határidő: záró bemutató)
 
-## AI-használat
+## AI-használat 
 
-- ChatGPT-GO: A projektötlet megfogalmazásának, a referenciaelemzések és a dokumentáció szövegvázlatainak elkészítésében használtam. A projekt témáját, funkcióit, referenciaanyagait és tervezési irányát saját döntéseim alapján határoztam meg. Az elkészült szövegeket a saját projektemhez igazítottam és ellenőriztem.
+- ChatGPT: A projektötlet megfogalmazásának, a referenciaelemzések és a dokumentáció szövegvázlatainak elkészítésében használtam. A projekt témáját, funkcióit, referenciaanyagait és tervezési irányát saját döntéseim alapján határoztam meg. Az elkészült szövegeket a saját projektemhez igazítottam és ellenőriztem.
