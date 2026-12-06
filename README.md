@@ -1,23 +1,26 @@
-# Autó mosó check
 
-Hallgató: <Szűcs Vivien>  ·  Platform: <reszponzív web>
-Figma tervfájl: <link, "anyone with the link can view">
-FigJam kutatási tábla: <link, "anyone with the link can view">
-Prototípus: <link, a 6. lépésből>
+# Autómosó Check
 
-## Magyarországon található autómosók értékelése.
-<App> segít <kiknek>, hogy <mit tegyenek>, amikor <helyzet>.
+**Hallgató:** Szűcs Vivien  
+**Platform:** Reszponzív webalkalmazás
+
+**Figma tervfájl:** A 2. lépésben kerül hozzáadásra.  
+**FigJam kutatási tábla:** [Autómosó Check – FigJam](https://www.figma.com/board/nGQNNKHXVGdLPtrZ3JGE8E/Portfolio-site--app-?node-id=0-18&t=1w0YtIRMpRf3J3Ep-1)  
+**Prototípus:** A 6. lépésben készül el.
+
+## Az ötlet egy mondatban
+
+Az Autómosó Check segít a Magyarországon autót használóknak megtalálni és összehasonlítani a közelükben található autómosókat azok felszereltsége, fizetési lehetőségei és a felhasználói értékelések alapján.
 
 ## Állapot
-- [ ] 1. lépés · Ötlet és referenciák (határidő: 2. alkalom)
+
+- [x] 1. lépés · Ötlet és referenciák (határidő: 2. alkalom)
 - [ ] 2. lépés · Benchmark és interjúk (határidő: 3. alkalom)
 - [ ] 3. lépés · Insightok, perszóna, journey map, probléma (határidő: 4. alkalom)
 - [ ] 4. lépés · Koncepció, oldaltérkép, user flow, drótvázak (határidő: 5. alkalom)
 - [ ] 5. lépés · UI kit, képernyők, heurisztikus értékelés (határidő: 6. alkalom)
 - [ ] 6. lépés · Prototípus, teszt, esettanulmány (határidő: záró bemutató)
 
-Figjam link : https://www.figma.com/board/nGQNNKHXVGdLPtrZ3JGE8E/Portfolio-site--app-?node-id=0-1&t=1w0YtIRMpRf3J3Ep-1
+## AI-használat
 
-
-## AI-használat (a teljes projekt)
-<eszköz · mire · mit változtattam rajta>, vagy: nem használtam
+- ChatGPT-GO: A projektötlet megfogalmazásának, a referenciaelemzések és a dokumentáció szövegvázlatainak elkészítésében használtam. A projekt témáját, funkcióit, referenciaanyagait és tervezési irányát saját döntéseim alapján határoztam meg. Az elkészült szövegeket a saját projektemhez igazítottam és ellenőriztem.
