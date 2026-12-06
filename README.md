@@ -24,4 +24,4 @@ Az Autómosó Check segít a Magyarországon autót használóknak, hogy a köze
 
 ## AI-használat 
 
-- ChatGPT: A projektötlet megfogalmazásának, a referenciaelemzések és a dokumentáció szövegvázlatainak elkészítésében használtam. A projekt témáját, funkcióit, referenciaanyagait és tervezési irányát saját döntéseim alapján határoztam meg. Az elkészült szövegeket a saját projektemhez igazítottam és ellenőriztem.
+- ChatGPT-GO: A projektötlet megfogalmazásának, a referenciaelemzések és a dokumentáció szövegvázlatainak elkészítésében használtam. A projekt témáját, funkcióit, referenciaanyagait és tervezési irányát saját döntéseim alapján határoztam meg. Az elkészült szövegeket a saját projektemhez igazítottam és ellenőriztem.
