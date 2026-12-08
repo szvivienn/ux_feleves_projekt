@@ -161,6 +161,73 @@ az 1–2 csillagos besorolást külön ellenőrizni kell.
 ## 3. Budicheck
 Vizsgálati tapasztalatok:
 
+### A referencia jellege
+A Budicheck közvetett UX-referencia. Nem autómosó-kereső szolgáltatás, hanem helyszínalapú keresési, értékelési és közösségi alkalmazás. A vizsgálat a hivatalos weboldalon bemutatott funkciókra épül.
+
+### 1. Értékelési rendszer
+- 1–10 közötti pontozási skála.
+- A pontszámmal együtt változik a szín és a minősítési kategória.
+- Piros, narancssárga, sárga és zöld színátmenet.
+- Azonnali vizuális visszajelzés.
+
+### 2. Térképes keresés és közösség
+- Térképes helyszínmegjelenítés.
+- A jelölők színe a helyszín pontszámához igazodik.
+- Közösségi rangsor kerületek, városok és megyék szerint.
+- A pontozás közösségi pontokat és XP-t ad.
+
+### 3. LIVE állapotjelzés
+- Aktuális helyszíni állapotok egykattintásos jelzése.
+- Példák: tiszta, koszos, nincs papír, sor van, mosdó zárva.
+- A bejelentések mellett megjelenik az eltelt idő és a jelzések száma.
+
+### 4. SOS funkció
+- A legközelebbi biztosan nyitott hely megkeresése.
+- Távolság és navigáció megjelenítése.
+- Alternatív, jobb értékelésű hely ajánlása.
+- Mobilos widget és okosóra-támogatás bemutatása.
+
+### 5. Szünet és gamifikáció
+- Helyben töltött idő számlálása (Budibér).
+- Szünet és befejezés lehetősége.
+- Mini-játékok és szezonális kihívások.
+- Heti versenyek és toplisták.
+
+### 6. Hogyan működik?
+- Háromlépéses használati folyamat bemutatása.
+- Térképen történő tájékozódás.
+- Helyszínértékelés.
+- Közösségi pontgyűjtés.
+
+### 7. Munkahely
+- Munkahelyi csoport létrehozása.
+- Kollégák meghívása.
+- Heti játékversenyek.
+- Egymásnak küldhető aktuális állapotjelzések.
+- A bemutató szerint a helyadatok nem láthatók a kollégák számára.
+
+### 8. Gyűjthető kártyák
+- Különböző helytípusokhoz kapcsolódó gyűjthető kártyák.
+- A ritkaság a helytípus gyakoriságától függ.
+- Lapozható és megfordítható kártyák.
+- Összesen 32 bemutatott kártyatípus.
+
+### Átvehető megoldások
+- Interaktív, 1–10-es értékelési skála.
+- Színkódolt pontozási rendszer.
+- Térképes és listás információk összekapcsolása.
+- Aktuális állapotjelzések.
+- Gyors és egyszerű visszajelzés.
+
+### Kapcsolat az Autómosó Check projekttel
+A pontozási rendszer átalakítható az autómosók kategóriánkénti értékelésére. A LIVE funkció mintájára megjeleníthető a mosóállások és berendezések aktuális állapota. A térképen a jelölők színei az autómosók értékelését jelezhetik.
+
+### Megfigyelési korlát
+Az elemzés a Budicheck hivatalos weboldalán bemutatott működésre és képernyőképekre épül. A mobilalkalmazás tényleges használata és a funkciók élő működése nem került tesztelésre. Felhasználói értékelésekből származó idézeteket nem gyűjtöttünk.
+
+### Forrás
+https://budicheck.app/
+
 ## Következtetések
 
 ### Átvehető megoldások
