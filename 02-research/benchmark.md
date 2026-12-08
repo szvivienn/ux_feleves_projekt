@@ -230,6 +230,86 @@ https://budicheck.app/
 
 ## Következtetések
 
+A benchmark során három különböző digitális szolgáltatást vizsgáltam meg, amelyek eltérő módon támogatják a helyszínkeresést, az információk megjelenítését és a felhasználói visszajelzéseket.
+
+A Google Maps erőssége a térképes és listás keresés összekapcsolása, a részletes helyadatlap és a kereshető, rendezhető értékelési rendszer.
+
+Az IMO Car Wash saját telephelykeresője egyszerű keresést, térképes megjelenítést, nyitvatartási adatokat és szolgáltatáslistát biztosít.
+
+A Budicheck közvetett UX-referenciaként az interaktív pontozás, a színkódolt visszajelzés és az aktuális állapotjelzések területén kínál hasznos megoldásokat.
+
+Az összehasonlítás alapján az Autómosó Check legfontosabb lehetősége, hogy ezeket a megoldásokat egy autómosókra specializált rendszerben egyesítse, különös tekintettel a felszereltség szerinti keresésre, a kategóriánkénti értékelésre és a helyszínhez kötött visszajelzésekre.
+
+A vizsgálat eredményei egyelőre versenytárselemzésből származó megfigyelések. A felhasználói igényeket a következő kutatási lépésben interjúkkal kell ellenőrizni.
+
 ### Átvehető megoldások
 
+**Google Maps:**
+- Térképes és listás találatok egyidejű megjelenítése.
+- Részletes adatlap fényképekkel, címmel és nyitvatartással.
+- Felhasználói értékelések keresése és rendezése.
+
+**IMO Car Wash:**
+- Település és irányítószám alapú autómosó-keresés.
+- Térképes és listás találatok összekapcsolása.
+- Telephelyenkénti nyitvatartás és szolgáltatáslista.
+- Fényképes adatlap és útvonaltervezés.
+
+**Budicheck:**
+- Interaktív, 1–10 közötti értékelési skála.
+- Színkódolt, azonnali vizuális visszajelzés.
+- Térképes, értékelésalapú helyszínmegjelenítés.
+- LIVE állapotjelzések és egyszerű közösségi visszajelzés.
+
+**Az Autómosó Checkben alkalmazható közös megoldások:**
+- Térkép és találati lista összekapcsolása.
+- Gyorsan áttekinthető autómosó-adatlap.
+- Szolgáltatások és felszereltség strukturált megjelenítése.
+- Kategóriánkénti pontozás és színkódolt minősítés.
+- Helyszínhez kapcsolódó felhasználói visszajelzések.
+
+
 ### Hiányzó funkciók és lehetőségek
+
+A vizsgált szolgáltatások eltérő célokat szolgálnak,
+de az összehasonlítás alapján több olyan lehetőség
+azonosítható, amelyet az Autómosó Check egységesen
+kínálhat.
+
+**1. Részletes felszereltségi szűrés**
+- Porszívó, meleg és hideg víz elérhetősége.
+- Kézi, önkiszolgáló és automata mosótípus.
+- A szükséges szolgáltatások szerinti keresés.
+
+**2. Átlátható fizetési információk**
+- Készpénzes és bankkártyás fizetés jelzése.
+- Egyéb elérhető fizetési lehetőségek feltüntetése.
+
+**3. Kategóriánkénti minőségértékelés**
+- Mosási eredmény.
+- Berendezések állapota.
+- Tisztaság.
+- Ár-érték arány.
+- Szolgáltatás minősége.
+
+**4. Helyszínhez kötött értékelések**
+- A tényleges helyszíni használathoz kapcsolódó értékelés.
+- Az értékelések hitelességének támogatása.
+- Telephelyenkénti vélemények és pontszámok.
+
+**5. Aktuális állapotinformációk**
+- Szabad vagy foglalt mosóállások.
+- Működő vagy hibás berendezések.
+- Aktuális várakozási idő.
+
+**6. Településenkénti összehasonlítás**
+- Autómosók rangsorolása értékelések alapján.
+- Közeli alternatívák összehasonlítása.
+- A felhasználói igényeknek megfelelő találatok kiemelése.
+
+**Összegzés:**
+Az Autómosó Check legfontosabb lehetősége, hogy
+az általános térképes keresést, az autómosók részletes
+felszereltségi adatait és a kategóriánkénti,
+helyszínhez kötött értékeléseket egyetlen felületen
+egyesítse.
