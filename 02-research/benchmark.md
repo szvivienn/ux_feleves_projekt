@@ -6,7 +6,7 @@ Három alkalmazás összehasonlítása az autómosók keresése és kiválasztá
 ## Vizsgált alkalmazások
 1. Google Maps
 2. Carwash Finder
-3. Self Car Washes
+3. Budicheck
 
 ## Összehasonlítási szempontok
 - Keresés és térképes megjelenítés
@@ -23,7 +23,7 @@ Vizsgálati tapasztalatok:
 ## 2. Carwash Finder
 Vizsgálati tapasztalatok:
 
-## 3. Self Car Washes
+## 3. Budicheck
 Vizsgálati tapasztalatok:
 
 ## Következtetések
