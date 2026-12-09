@@ -16,7 +16,21 @@ Három alkalmazás összehasonlítása az autómosók keresése és kiválasztá
 - Fizetési lehetőségek
 - Értékelések
 - Használhatóság és szükséges koppintások
+## Összehasonlító táblázat
 
+| Vizsgálati szempont | Google Maps | IMO Car Wash | Budicheck |
+|---|---|---|---|
+| Keresés | Szöveges helykeresés | Település és irányítószám | Térképes helyszínkeresés bemutatva |
+| Térképes megjelenítés | Térkép és lista együtt | Térkép és lista együtt | Értékelési pontokkal jelölt térkép |
+| Szűrés | Nyitvatartás és további szűrők elérhetők | Részletes szolgáltatási szűrőt nem találtunk | A weboldalon nem vizsgáltuk |
+| Felszereltség | Nem jelent meg részletesen | 8 szolgáltatás felsorolása | Nem autómosó-specifikus |
+| Fizetési információk | Nem voltak láthatók | Nem voltak láthatók | Nem releváns |
+| Értékelés | 1–5 csillagos rendszer, szöveges vélemények | Márkaszintű szöveges ajánlások | 1–10-es színkódolt pontozás |
+| Aktuális állapot | Nyitvatartás és népszerű időszakok | Nyitvatartás | LIVE állapotjelzések |
+| Közösségi funkciók | Felhasználói értékelések | Márkaoldali vélemények | Közösségi pontozás, LIVE, rangsor |
+| Megfigyelt kattintások | 4 | 5 | Nem mértük egységes feladaton |
+
+*Megjegyzés: A Budicheck közvetett UX-referencia. A vizsgálat a hivatalos weboldal bemutatója alapján készült, nem az alkalmazás tényleges használatával.*
 ## 1. Google Maps
 Vizsgálati tapasztalatok:
 
