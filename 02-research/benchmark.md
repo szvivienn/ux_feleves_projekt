@@ -159,7 +159,7 @@ A vizsgálat az IMO Car Wash weboldalának főoldaláról indult.
 
 <p align="center"><img src="img/02-imo-car-wash-01-hamzsa-adatlap.PNG" alt="IMO Car Wash – Hamzsabégi úti telephely adatlapja" width="860"></p>
 
-### 4.4. A telephelyen megjelenített információk
+### A telephelyen megjelenített információk
 
 **Cím:** 1113 Budapest, Hamzsabégi út 61.
 
