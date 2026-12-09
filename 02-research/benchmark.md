@@ -151,7 +151,7 @@ Ezek **Google Maps-helyszínértékelések**, nem a Google Maps alkalmazás-áru
 
 <p align="center"><img src="img/02-imo-car-wash-01-hamzsa-adatlap.PNG" alt="IMO Car Wash – Hamzsabégi úti adatlap" width="920"></p>
 
-### 4.4. Telephelyadatok – Hamzsabégi út
+### Telephelyadatok – Hamzsabégi út
 
 **Cím:** 1113 Budapest, Hamzsabégi út 61.
 
@@ -171,7 +171,7 @@ Ezek **Google Maps-helyszínértékelések**, nem a Google Maps alkalmazás-áru
 - Szárítás.
 - Porszívó.
 
-### 4.5. Vélemények
+### Vélemények
 
 Az IMO külön véleményoldalán rövid, márkaszintű szöveges ajánlások jelennek meg. A vizsgált felületen nem látható telephelyenkénti csillagos értékelési összesítő vagy kategóriánkénti pontozás.
 
@@ -280,15 +280,6 @@ A három vizsgált szolgáltatás eltérő hangsúlyokkal támogatja a helykeres
 7. **Településenkénti összehasonlítás:** a felhasználó számára releváns helyi alternatívák rangsora.
 
 ---
-
-## A benchmark lezárása előtt elvégzendő ellenőrzések
-
-- [ ] Google Maps-folyamat újramérése mobilnézetben, a keresés megkezdésétől a célig.
-- [ ] IMO Car Wash-folyamat újramérése ugyanabban a mobilnézetben, a keresés megkezdésétől a célig.
-- [ ] Budicheck alkalmazás tényleges tesztelése mobilon, ha továbbra is a három vizsgált szolgáltatás között marad; a weboldali bemutató csak kiegészítő referencia.
-- [ ] Minden feladatlépésről mobilnézetű képernyőkép készítése és mentése a `02-research/img/` mappába.
-- [ ] Két, bizonyíthatóan 1 vagy 2 csillagos App Store- vagy Google Play-értékelés szó szerinti idézetének rögzítése. A jelenlegi IMO-idézeteknél az egyedi csillagérték nem igazolt, ezért azok önmagukban még nem teljesítik ezt a pontot.
-- [ ] A végleges kattintásszámok és az összehasonlító táblázat frissítése.
 
 ## Források
 
