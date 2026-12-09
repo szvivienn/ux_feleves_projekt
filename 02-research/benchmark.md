@@ -30,7 +30,7 @@ Három alkalmazás összehasonlítása az autómosók keresése és kiválasztá
 | Közösségi funkciók | Felhasználói értékelések | Márkaoldali vélemények | Közösségi pontozás, LIVE, rangsor |
 | Megfigyelt kattintások | 4 | 5 | Nem mértük egységes feladaton |
 
-*Megjegyzés: A Budicheck közvetett UX-referencia. A vizsgálat a hivatalos weboldal bemutatója alapján készült, nem az alkalmazás tényleges használatával.*
+Megjegyzés: A kattintásszámok a megfigyelt folyamatok alapján készültek. Az eltérő kiindulási állapotok miatt az értékek tájékoztató jellegűek, nem teljesen összehasonlíthatók.
 ## 1. Google Maps
 Vizsgálati tapasztalatok:
 
