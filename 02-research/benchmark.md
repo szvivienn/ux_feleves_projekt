@@ -1,351 +1,310 @@
 # Autómosó Check – Benchmark
 
-## A kutatás célja
-Három alkalmazás összehasonlítása az autómosók keresése és kiválasztása szempontjából.
+**Projekt:** Autómosó Check  
+**Vizsgálat tárgya:** helykeresés, helyadatlapok és a döntést támogató visszajelzések  
+**Fájl helye:** `02-research/benchmark.md`  
+**Képernyőképek helye:** `02-research/img/`
 
-## Vizsgált alkalmazások
-1. Google Maps
-2. IMO Car Wash
-3. Budicheck
+> **A dokumentum státusza:** a korábbi vizsgálati jegyzetek rendezett, átdolgozott változata. A jelenleg feltöltött Google Maps- és IMO-képek asztali webnézetek, ezért a tanári előírás teljesítéséhez mobilnézetben (Chrome DevTools / Device Mode) újra kell készíteni őket. A lenti ábrahelyek és fájlnevek maradhatnak: az új képekkel a meglévő fájlokat kell majd lecserélni. A Budicheck-képek a hivatalos weboldal funkcióbemutatójáról készültek, nem az alkalmazás teljes használati folyamatáról.
 
-## Összehasonlítási szempontok
-- Keresés és térképes megjelenítés
-- Lista és találati kártyák
-- Szűrési lehetőségek
-- Autómosó felszereltsége
-- Fizetési lehetőségek
-- Értékelések
-- Használhatóság és szükséges koppintások
-## Összehasonlító táblázat
+---
+
+## 1. A kutatás célja és módszere
+
+A benchmark célja annak feltárása, hogy a vizsgált digitális szolgáltatások hogyan támogatják a felhasználót egy hely megtalálásában, a hely adatainak megismerésében és a használhatóság megítélésében. Az eredmények az Autómosó Check keresési, adatlap- és értékelési funkcióinak megtervezéséhez adnak kiindulópontot.
+
+### Vizsgált szolgáltatások
+
+1. **Google Maps** – általános helykeresés, adatlapok és felhasználói értékelések.
+2. **IMO Car Wash** – autómosó-hálózati telephelykeresés és szolgáltatásinformációk.
+3. **Budicheck** – közösségi helykeresési és állapot-/minőségértékelési UX-referencia, más szolgáltatási területről.
+
+### Közös feladatlogika
+
+**Feladat:** Keress egy helyet a megadott területen, nyisd meg a kiválasztott hely adatlapját vagy állapotnézetét, majd ellenőrizd azokat az információkat és visszajelzéseket, amelyek segítenek eldönteni, hogy megfelelő-e a hely.
+
+A Google Maps és az IMO Car Wash esetében a vizsgált konkrét feladat autómosó megtalálása Budapest XI. kerületében. A Budicheck eltérő szolgáltatási területű, ezért ott a helykeresési és értékelési mintákat vizsgáltuk. **A Budichecket közvetett UX-referenciaként kezeljük, nem közvetlen autómosó-versenytársként.** Emiatt a kattintásszáma nem hasonlítható össze a másik két szolgáltatáséval.
+
+### Az összehasonlítás szempontjai
+
+- Keresés és térképes megjelenítés.
+- Találati lista és helyadatlap.
+- A döntéshez szükséges információk elérhetősége.
+- Szűrési lehetőségek.
+- Értékelések, felhasználói visszajelzések és aktuális állapotjelzések.
+- Használhatóság és a feladat elvégzéséhez szükséges koppintások.
+
+### Módszertani megjegyzés
+
+A Google Maps és az IMO Car Wash korábbi kattintásszámai eltérő kiinduló állapotból származnak: a Google Maps esetében a számlálás a már betöltött találati listától, az IMO esetében a weboldal főoldaláról indult. Ezért a jelenlegi 4 és 5 koppintás **nem tekinthető teljesen összehasonlítható mérésnek**. A végleges mérésnél mindkét feladatot a keresés megkezdésétől kell újramérni, azonos mobilnézetben.
+
+---
+
+## 2. Összehasonlító táblázat
 
 | Vizsgálati szempont | Google Maps | IMO Car Wash | Budicheck |
 |---|---|---|---|
-| Keresés | Szöveges helykeresés | Település és irányítószám | Térképes helyszínkeresés bemutatva |
-| Térképes megjelenítés | Térkép és lista együtt | Térkép és lista együtt | Értékelési pontokkal jelölt térkép |
-| Szűrés | Nyitvatartás és további szűrők elérhetők | Részletes szolgáltatási szűrőt nem találtunk | A weboldalon nem vizsgáltuk |
-| Felszereltség | Nem jelent meg részletesen | 8 szolgáltatás felsorolása | Nem autómosó-specifikus |
-| Fizetési információk | Nem voltak láthatók | Nem voltak láthatók | Nem releváns |
-| Értékelés | 1–5 csillagos rendszer, szöveges vélemények | Márkaszintű szöveges ajánlások | 1–10-es színkódolt pontozás |
-| Aktuális állapot | Nyitvatartás és népszerű időszakok | Nyitvatartás | LIVE állapotjelzések |
-| Közösségi funkciók | Felhasználói értékelések | Márkaoldali vélemények | Közösségi pontozás, LIVE, rangsor |
-| Megfigyelt kattintások | 4 | 5 | Nem mértük egységes feladaton |
+| Szolgáltatás jellege | Általános helykereső és értékelő felület | Autómosó-hálózat telephelykeresője | Közösségi illemhely-kereső és értékelő alkalmazás |
+| Keresés | Szöveges helykeresés | Település és irányítószám megadása | Helyalapú keresés bemutatva |
+| Térkép és lista | Térkép és találati lista együtt | Térkép és telephelylista együtt | Térképes helyszínmegjelenítés bemutatva |
+| Helyadatok | Alapadatok, fotók, értékelések | Cím, nyitvatartás, szolgáltatáslista, fotó | Helypontszám és állapotjelzés a bemutatott funkciókban |
+| Szűrés | Nyitvatartás és további általános szűrők | A vizsgált keresőben kevés részletes szolgáltatásszűrő | A webes bemutató alapján nem értékelhető autómosó-szűrés |
+| Értékelés | 1–5 csillagos helyértékelések és szöveges vélemények | Márkaszintű szöveges ajánlások; nem látható telephelyenkénti pontozás | 1–10-es, színkódolt pontozási rendszer bemutatva |
+| Aktuális állapot | Nyitvatartás és népszerű időszakok | Nyitvatartás | LIVE állapotjelzések bemutatva |
+| Koppintások | 4 – előzetes adat, a betöltött találati listától | 5 – előzetes adat, a főoldaltól | Nem mértük az alkalmazásban végrehajtott közös feladatot |
+| Összehasonlíthatóság | Közvetlenül releváns helykeresési példa | Közvetlenül releváns autómosó-keresési példa | Közvetett UX-referencia; eltérő szolgáltatási terület és nem tesztelt appfolyamat |
 
-Megjegyzés: A kattintásszámok a megfigyelt folyamatok alapján készültek. Az eltérő kiindulási állapotok miatt az értékek tájékoztató jellegűek, nem teljesen összehasonlíthatók.
-## 1. Google Maps
-Vizsgálati tapasztalatok:
+---
 
-### Vizsgált feladat
-Autómosó keresése Budapest XI. kerületében,
-egy konkrét autómosó adatlapjának és értékeléseinek megtekintése.
+## 3. Google Maps
 
-### Folyamat
-1. Keresés: autómosó, Budapest XI.
-2. MOL kézi autómosó kiválasztása.
-3. Vélemények fül megnyitása.
-4. Rendezés a legrosszabb értékelések szerint.
+### 3.1. Vizsgált feladat
 
-Kattintások: 4 (a találati listától számítva).
+**Autómosó keresése Budapest XI. kerületében, a MOL kézi autómosó adatlapjának és értékeléseinek megtekintése.**
 
-### Pozitívumok
-- Térkép és lista együttes megjelenítése.
-- Részletes alapadatok és fényképek.
-- Kereshető és rendezhető értékelések.
+### 3.2. A vizsgálat menete
 
-### Hiányosságok
-- Nem jelenik meg részletes felszereltség.
-- Nem láthatók strukturált fizetési információk.
-- Az értékelések helyszíni használata nincs ellenőrizve.
+1. A „autómosó, Budapest XI.” keresés eredményeinek megjelenítése.
+2. A MOL kézi autómosó kiválasztása a találati listából.
+3. A hely adatlapjának és értékeléseinek megnyitása.
+4. A vélemények rendezése a legalacsonyabb értékelések szerint.
 
-### Alacsony értékelésű vélemények
-1. „A magasnyomású programnak akkora a víz
-   nyomása, mint más mosók vizes programjának kb.”
-2. „A kézi kefe önmagában sem alkalmas arra,
-   amire való lenne.”
+**Rögzített koppintásszám:** 4. A számlálás a már betöltött találati listától indult, ezért a keresés megkezdésétől számított végleges értéket mobilnézetben még újra kell mérni.
 
-### Átvehető megoldások
-- Térképes és listás keresés.
-- Áttekinthető adatlap.
+### 3.3. Képernyőképek a vizsgálati folyamatról
+
+**1. ábra – Találati lista és térkép.** A térkép és a lista egyidejűleg segíti a közeli alternatívák áttekintését.
+
+<p align="center"><img src="img/01-google-maps-01-talalati-lista.PNG" alt="Google Maps – találati lista és térkép" width="920"></p>
+
+**2. ábra – A kiválasztott autómosó adatlapja.** Az adatlap egy helyen jeleníti meg a helyszín alapadatait és a kapcsolódó tartalmakat.
+
+<p align="center"><img src="img/01-google-maps-02-adatlap.PNG" alt="Google Maps – MOL autómosó adatlapja" width="920"></p>
+
+**3. ábra – Értékelések és rendezés.** A felhasználó áttekintheti az értékelési eloszlást, és rendezheti a véleményeket.
+
+<p align="center"><img src="img/01-google-maps-03-velemenyek.PNG" alt="Google Maps – értékelések" width="920"></p>
+
+**4. ábra – Alacsony értékelésű vélemények.** A negatív visszajelzések konkrét problémákra hívják fel a figyelmet.
+
+<p align="center"><img src="img/01-google-maps-04-negativ-velemenyek.PNG" alt="Google Maps – negatív vélemények" width="920"></p>
+
+### 3.4. Ami jól működik
+
+1. **Térkép és lista együtt:** a felhasználó térben és listanézetben is össze tudja hasonlítani a közeli lehetőségeket.
+2. **Részletes helyadatlap:** a cím, a fotók, az alapinformációk és a vélemények egy helyen érhetők el.
+3. **Kereshető és rendezhető értékelések:** a felhasználó a saját szempontjai szerint vizsgálhatja meg a visszajelzéseket.
+
+### 3.5. Hiányosságok az Autómosó Check feladatához képest
+
+1. **Nincs autómosó-specifikus felszereltségi adatstruktúra:** például a porszívó, a meleg víz vagy az egyes mosóberendezések állapota nem jelenik meg egységes, szűrhető mezőként.
+2. **Nem láthatók strukturált fizetési információk:** a készpénzes, bankkártyás vagy egyéb fizetési lehetőségek nem minden helyszínnél hasonlíthatók össze egységesen.
+3. **A helyszíni használat nincs az értékelés beküldéséhez kötve:** a vizsgált felületen nem látható olyan kötelező helyszíni ellenőrzés, amely az Autómosó Check koncepciójának része lenne.
+
+### 3.6. Helyszínszintű felhasználói visszajelzések
+
+A vizsgált MOL kézi autómosó adatlapján szereplő negatív vélemények közül két példa:
+
+> „A magasnyomású programnak akkora a víz nyomása, mint más mosók vizes programjának kb.”
+
+> „A kézi kefe önmagában sem alkalmas arra, amire való lenne.”
+
+Ezek **Google Maps-helyszínértékelések**, nem a Google Maps alkalmazás-áruházi értékelései. A szolgáltatás minőségével kapcsolatos helyi tapasztalatokat mutatják.
+
+### 3.7. Átvehető megoldások
+
+- Térképes és listás találatok egyidejű megjelenítése.
+- Gyorsan áttekinthető, fotókkal kiegészített helyadatlap.
 - Értékelések keresése és rendezése.
 
-### Hiányzó lehetőségek
-- Felszereltség szerinti szűrés.
-- Kategóriánkénti értékelés.
-- Helyszínhez kötött értékelések.
+### 3.8. Az Autómosó Check számára azonosított lehetőség
 
+- Autómosó-típus és felszereltség szerinti szűrés.
+- Kategóriánkénti minőségértékelés.
+- A helyszíni használathoz kötött értékelés.
 
+---
 
-## 2. IMO Car Wash
-Vizsgálati tapasztalatok:
+## 4. IMO Car Wash
 
-### Vizsgált feladat
-Autómosó keresése Budapesten, a Hamzsabégi úti
-telephely megtalálása és adatlapjának megtekintése.
+### 4.1. Vizsgált feladat
 
-### Folyamat
-1. Főmenü megnyitása.
-2. Keresés menüpont kiválasztása.
-3. Budapest megadása, Magyarország kiválasztása.
-4. Keresés indítása.
-5. Hamzsabégi úti telephely részleteinek megnyitása.
+**Autómosó keresése Budapesten, a Hamzsabégi úti telephely megtalálása és adatlapjának megtekintése.**
 
-Kattintások: 5 a megfigyelt útvonalon.
+### 4.2. A vizsgálat menete
 
-### Pozitívumok
-- Település vagy irányítószám alapján történő keresés.
-- Térképes és listás találatok együttes megjelenítése.
-- Részletes telephelyadatlap fotóval, nyitvatartással és szolgáltatásokkal.
+1. A weboldal főmenüjének megnyitása.
+2. A keresési lehetőség kiválasztása.
+3. A keresési adatok megadása és a budapesti találatok megjelenítése.
+4. A Hamzsabégi úti telephely kiválasztása.
+5. A telephely adatlapjának megnyitása.
 
-### Hiányosságok
-- A keresési találatoknál nem láthatók részletes szolgáltatási szűrők.
-- A telephely adatlapján nem jelenik meg árlista és részletes fizetési tájékoztatás.
-- A weboldal véleményoldala nem mutat kategóriánkénti pontozást,
-  telephelyenkénti értékelést vagy értékelési statisztikát.
+**Rögzített koppintásszám:** 5 a korábban megfigyelt útvonalon. A végleges, Google Maps-szel összevethető értéket mobilnézetben, egységes kezdőállapotból újra kell mérni.
 
-### Telephelyadatok – Hamzsabégi út
-Cím: 1113 Budapest, Hamzsabégi út 61.
+### 4.3. Képernyőképek a vizsgálati folyamatról
 
-Nyitvatartás:
-- Hétfő–szombat: 07:00–19:00
-- Vasárnap: 08:00–19:00
+**5. ábra – Oldalmenü és navigáció.** A keresési funkció a főmenüből érhető el.
 
-Szolgáltatások:
-- Ceramic XTR
-- Automosás
-- Kézi előmosás
-- Kímélő mosás
-- Viaszos kezelés
-- Alvázmosás
-- Szárítás
-- Porszívó
+<p align="center"><img src="img/02-imo-car-wash-02-menu.PNG" alt="IMO Car Wash – oldalmenü" width="920"></p>
 
-További lehetőségek:
-- Útvonaltervezés.
-- Közeli autómosók megjelenítése.
-- Telephelyfotók megtekintése.
+**6. ábra – Keresőfelület.** A keresés település vagy irányítószám megadásával indítható.
 
-### Vélemények
-Az IMO külön véleményoldalon jeleníti meg a vásárlói
-visszajelzéseket. Ezek rövid, pozitív, márkaszintű
-szöveges ajánlások.
+<p align="center"><img src="img/02-imo-car-wash-03-kereso-kepernyo.PNG" alt="IMO Car Wash – keresőképernyő" width="920"></p>
 
-A véleményoldalon nem látható:
-- Csillagos értékelési rendszer.
-- Kategóriánkénti pontozás.
-- Telephelyenkénti véleményezés.
-- Értékelések rendezése.
+**7. ábra – Keresési találatok.** A lista a térképes megjelenítéssel együtt mutatja a telephelyeket.
 
-### Alkalmazásbolti felhasználói visszajelzések
+<p align="center"><img src="img/02-imo-car-wash-04-keresesi-talalat.PNG" alt="IMO Car Wash – keresési találatok" width="920"></p>
 
-1. „A rendszámot meg nem tudom modositani.”
-   – App Store, Agota7493, 2025.01.27.
-   A felhasználó a rendszám módosításának korlátozását
-   és a megvásárolt mosások rövid érvényességét kifogásolta.
+**8. ábra – Hamzsabégi úti telephely adatlapja.** A kiválasztott helyszínnél fénykép, cím, nyitvatartás és szolgáltatáslista látható.
 
-2. „Ugrott az előre kifizetett mosás”
-   – App Store, cken72, 2025.02.03.
-   A felhasználó az előre megvásárolt mosás elvesztését
-   és a rendszámmódosítás lehetőségének hiányát kifogásolta.
+<p align="center"><img src="img/02-imo-car-wash-01-hamzsa-adatlap.PNG" alt="IMO Car Wash – Hamzsabégi úti adatlap" width="920"></p>
 
-Megjegyzés: az egyedi értékelések csillagszáma a
-hozzáférhető App Store-nézetben nem volt egyértelműen
-azonosítható. A két idézet negatív visszajelzés,
-az 1–2 csillagos besorolást külön ellenőrizni kell.
+### 4.4. Telephelyadatok – Hamzsabégi út
 
-### Átvehető megoldások
-- Térképes és listás keresés összekapcsolása.
-- Egyszerű település- és irányítószám-alapú keresés.
-- Telephelyenkénti nyitvatartás és szolgáltatáslista.
-- Fényképes adatlap és útvonaltervezés.
+**Cím:** 1113 Budapest, Hamzsabégi út 61.
 
-### Hiányzó lehetőségek az Autómosó Check számára
-- Részletes, felszereltség szerinti szűrés.
-- Kategóriánkénti minőségi értékelés.
-- Telephelyhez kötött felhasználói vélemények.
-- Összehasonlítható mosási és szolgáltatási információk.
-- Átlátható, strukturált értékelési rendszer.
+**A megfigyelt nyitvatartás:**
 
-### Források
-- https://www.imocarwash.com/hu/
-- https://apps.apple.com/hu/app/imo-car-wash-hu/id1517435537
-- https://play.google.com/store/apps/details?id=com.imocarwash.hungary
+- Hétfő–szombat: 07:00–19:00.
+- Vasárnap: 08:00–19:00.
 
+**A telephely adatlapján felsorolt szolgáltatások:**
 
+- Ceramic XTR.
+- Automosás.
+- Kézi előmosás.
+- Kímélő mosás.
+- Viaszos kezelés.
+- Alvázmosás.
+- Szárítás.
+- Porszívó.
 
+### 4.5. Vélemények
 
-## 3. Budicheck
-Vizsgálati tapasztalatok:
+Az IMO külön véleményoldalán rövid, márkaszintű szöveges ajánlások jelennek meg. A vizsgált felületen nem látható telephelyenkénti csillagos értékelési összesítő vagy kategóriánkénti pontozás.
 
-### A referencia jellege
-A Budicheck közvetett UX-referencia. Nem autómosó-kereső szolgáltatás, hanem helyszínalapú keresési, értékelési és közösségi alkalmazás. A vizsgálat a hivatalos weboldalon bemutatott funkciókra épül.
+**9. ábra – Az IMO véleményoldala.** A visszajelzések márkaszintűek, nem a Hamzsabégi úti telephelyhez kötődnek.
 
-### 1. Értékelési rendszer
-- 1–10 közötti pontozási skála.
-- A pontszámmal együtt változik a szín és a minősítési kategória.
-- Piros, narancssárga, sárga és zöld színátmenet.
-- Azonnali vizuális visszajelzés.
+<p align="center"><img src="img/02-imo-car-wash-05-velemenyek.PNG" alt="IMO Car Wash – véleményoldal" width="920"></p>
 
-### 2. Térképes keresés és közösség
-- Térképes helyszínmegjelenítés.
-- A jelölők színe a helyszín pontszámához igazodik.
-- Közösségi rangsor kerületek, városok és megyék szerint.
-- A pontozás közösségi pontokat és XP-t ad.
+### 4.6. Ami jól működik
 
-### 3. LIVE állapotjelzés
-- Aktuális helyszíni állapotok egykattintásos jelzése.
-- Példák: tiszta, koszos, nincs papír, sor van, mosdó zárva.
-- A bejelentések mellett megjelenik az eltelt idő és a jelzések száma.
+1. **Egyszerű telephelykeresés:** település vagy irányítószám megadásával indítható.
+2. **Térkép és lista együtt:** a találatok térben és listában is áttekinthetők.
+3. **Részletes telephelyadatlap:** fénykép, nyitvatartás és szolgáltatáslista segíti a tájékozódást.
 
-### 4. SOS funkció
-- A legközelebbi biztosan nyitott hely megkeresése.
-- Távolság és navigáció megjelenítése.
-- Alternatív, jobb értékelésű hely ajánlása.
-- Mobilos widget és okosóra-támogatás bemutatása.
+### 4.7. Hiányosságok az Autómosó Check feladatához képest
 
-### 5. Szünet és gamifikáció
-- Helyben töltött idő számlálása (Budibér).
-- Szünet és befejezés lehetősége.
-- Mini-játékok és szezonális kihívások.
-- Heti versenyek és toplisták.
+1. **Korlátozott szolgáltatásszűrés:** a vizsgált keresési felületen nem láthatók részletes, például felszereltség szerinti szűrők.
+2. **Hiányzó ár- és fizetési részletek:** a telephely adatlapján a mosási szolgáltatások felsorolása mellett nem jelenik meg összehasonlítható ár- és fizetési információ.
+3. **Nem telephelyspecifikus értékelések:** a külön véleményoldal rövid márkaszintű ajánlásokat mutat, nem egyes telephelyek részletes, kategóriánkénti értékelését.
 
-### 6. Hogyan működik?
-- Háromlépéses használati folyamat bemutatása.
-- Térképen történő tájékozódás.
-- Helyszínértékelés.
-- Közösségi pontgyűjtés.
+### 4.8. Átvehető megoldások
 
-### 7. Munkahely
-- Munkahelyi csoport létrehozása.
-- Kollégák meghívása.
-- Heti játékversenyek.
-- Egymásnak küldhető aktuális állapotjelzések.
-- A bemutató szerint a helyadatok nem láthatók a kollégák számára.
-
-### 8. Gyűjthető kártyák
-- Különböző helytípusokhoz kapcsolódó gyűjthető kártyák.
-- A ritkaság a helytípus gyakoriságától függ.
-- Lapozható és megfordítható kártyák.
-- Összesen 32 bemutatott kártyatípus.
-
-### Átvehető megoldások
-- Interaktív, 1–10-es értékelési skála.
-- Színkódolt pontozási rendszer.
-- Térképes és listás információk összekapcsolása.
-- Aktuális állapotjelzések.
-- Gyors és egyszerű visszajelzés.
-
-### Kapcsolat az Autómosó Check projekttel
-A pontozási rendszer átalakítható az autómosók kategóriánkénti értékelésére. A LIVE funkció mintájára megjeleníthető a mosóállások és berendezések aktuális állapota. A térképen a jelölők színei az autómosók értékelését jelezhetik.
-
-### Megfigyelési korlát
-Az elemzés a Budicheck hivatalos weboldalán bemutatott működésre és képernyőképekre épül. A mobilalkalmazás tényleges használata és a funkciók élő működése nem került tesztelésre. Felhasználói értékelésekből származó idézeteket nem gyűjtöttünk.
-
-### Forrás
-https://budicheck.app/
-
-## Következtetések
-
-A benchmark során három különböző digitális szolgáltatást vizsgáltam meg, amelyek eltérő módon támogatják a helyszínkeresést, az információk megjelenítését és a felhasználói visszajelzéseket.
-
-A Google Maps erőssége a térképes és listás keresés összekapcsolása, a részletes helyadatlap és a kereshető, rendezhető értékelési rendszer.
-
-Az IMO Car Wash saját telephelykeresője egyszerű keresést, térképes megjelenítést, nyitvatartási adatokat és szolgáltatáslistát biztosít.
-
-A Budicheck közvetett UX-referenciaként az interaktív pontozás, a színkódolt visszajelzés és az aktuális állapotjelzések területén kínál hasznos megoldásokat.
-
-Az összehasonlítás alapján az Autómosó Check legfontosabb lehetősége, hogy ezeket a megoldásokat egy autómosókra specializált rendszerben egyesítse, különös tekintettel a felszereltség szerinti keresésre, a kategóriánkénti értékelésre és a helyszínhez kötött visszajelzésekre.
-
-A vizsgálat eredményei egyelőre versenytárselemzésből származó megfigyelések. A felhasználói igényeket a következő kutatási lépésben interjúkkal kell ellenőrizni.
-
-### Átvehető megoldások
-
-**Google Maps:**
-- Térképes és listás találatok egyidejű megjelenítése.
-- Részletes adatlap fényképekkel, címmel és nyitvatartással.
-- Felhasználói értékelések keresése és rendezése.
-
-**IMO Car Wash:**
-- Település és irányítószám alapú autómosó-keresés.
+- Település- és irányítószám-alapú keresés.
 - Térképes és listás találatok összekapcsolása.
-- Telephelyenkénti nyitvatartás és szolgáltatáslista.
-- Fényképes adatlap és útvonaltervezés.
+- Nyitvatartás és szolgáltatások megjelenítése a telephely adatlapján.
 
-**Budicheck:**
-- Interaktív, 1–10 közötti értékelési skála.
-- Színkódolt, azonnali vizuális visszajelzés.
-- Térképes, értékelésalapú helyszínmegjelenítés.
-- LIVE állapotjelzések és egyszerű közösségi visszajelzés.
+### 4.9. Az Autómosó Check számára azonosított lehetőség
 
-**Az Autómosó Checkben alkalmazható közös megoldások:**
-- Térkép és találati lista összekapcsolása.
-- Gyorsan áttekinthető autómosó-adatlap.
-- Szolgáltatások és felszereltség strukturált megjelenítése.
-- Kategóriánkénti pontozás és színkódolt minősítés.
-- Helyszínhez kapcsolódó felhasználói visszajelzések.
+- Részletes, felszereltség szerinti szűrés.
+- Telephelyenkénti, kategóriákra bontott értékelés.
+- Átlátható, összehasonlítható ár- és fizetési információk.
 
+---
 
-### Hiányzó funkciók és lehetőségek
+## 5. Budicheck – közvetett UX-referencia
 
-A vizsgált szolgáltatások eltérő célokat szolgálnak,
-de az összehasonlítás alapján több olyan lehetőség
-azonosítható, amelyet az Autómosó Check egységesen
-kínálhat.
+### 5.1. A referencia jellege és vizsgálati korlátja
 
-**1. Részletes felszereltségi szűrés**
-- Porszívó, meleg és hideg víz elérhetősége.
-- Kézi, önkiszolgáló és automata mosótípus.
-- A szükséges szolgáltatások szerinti keresés.
+A Budicheck nem autómosó-kereső, hanem közösségi helykeresési és értékelési szolgáltatás. Azért került a vizsgálatba, mert a helyszínhez kötött visszajelzések, a gyors pontozás, a térképes keresés és az aktuális állapotjelzések UX-megoldásai átültethetők lehetnek az Autómosó Check koncepciójába.
 
-**2. Átlátható fizetési információk**
-- Készpénzes és bankkártyás fizetés jelzése.
-- Egyéb elérhető fizetési lehetőségek feltüntetése.
+A rendelkezésre álló képek a hivatalos weboldal funkcióbemutató oldalairól készültek. Ezek alapján a funkciók vizuális és koncepcionális megoldásai elemezhetők, de **nem állítható, hogy az alkalmazás teljes feladatfolyamatát ténylegesen végigteszteltük**. Koppintásszámot ezért nem rögzítettünk.
 
-**3. Kategóriánkénti minőségértékelés**
-- Mosási eredmény.
-- Berendezések állapota.
-- Tisztaság.
-- Ár-érték arány.
-- Szolgáltatás minősége.
+### 5.2. Értékelési rendszer
 
-**4. Helyszínhez kötött értékelések**
-- A tényleges helyszíni használathoz kapcsolódó értékelés.
-- Az értékelések hitelességének támogatása.
-- Telephelyenkénti vélemények és pontszámok.
+A bemutatott felület 1–10 közötti értékelési skálát használ. A pontszámhoz szín és rövid minősítési kategória társul, így a visszajelzés egy pillantással értelmezhető.
 
-**5. Aktuális állapotinformációk**
-- Szabad vagy foglalt mosóállások.
-- Működő vagy hibás berendezések.
-- Aktuális várakozási idő.
+**10. ábra – Az interaktív 1–10-es értékelőskála középső állapota.** Egy kép elegendő a teljes skála, a színátmenet és a pontszámhoz rendelt kategória bemutatására; a többi pontállapotot nem ismételjük meg.
 
-**6. Településenkénti összehasonlítás**
-- Autómosók rangsorolása értékelések alapján.
-- Közeli alternatívák összehasonlítása.
-- A felhasználói igényeknek megfelelő találatok kiemelése.
+<p align="center"><img src="img/03-budicheck-02-ertekelo-csuszka-5-pont.PNG" alt="Budicheck – 1–10-es értékelőskála" width="920"></p>
 
-**Összegzés:**
-Az Autómosó Check legfontosabb lehetősége, hogy
-az általános térképes keresést, az autómosók részletes
-felszereltségi adatait és a kategóriánkénti,
-helyszínhez kötött értékeléseket egyetlen felületen
-egyesítse.
-## Képernyőképek
+### 5.3. Helykeresés és aktuális állapot
 
-### 1. Google Maps
-- [01 – Találati lista és térkép](img/01-google-maps-01-talalati-lista.PNG)
-- [02 – Autómosó adatlap](img/01-google-maps-02-adatlap.PNG)
-- [03 – Felhasználói vélemények](img/01-google-maps-03-velemenyek.PNG)
-- [04 – Negatív vélemények](img/01-google-maps-04-negativ-velemenyek.PNG)
+A weboldal bemutatja a térképes helykeresést, a helyszínekhez társított pontozást, az SOS gyorskeresést és a LIVE állapotjelzéseket.
 
-### 2. IMO Car Wash
-- [01 – Hamzsabégi úti adatlap](img/02-imo-car-wash-01-hamzsa-adatlap.PNG)
-- [02 – Oldalmenü](img/02-imo-car-wash-02-menu.PNG)
-- [03 – Kereső képernyő](img/02-imo-car-wash-03-kereso-kepernyo.PNG)
-- [04 – Keresési találatok](img/02-imo-car-wash-04-keresesi-talalat.PNG)
-- [05 – Vásárlói vélemények](img/02-imo-car-wash-05-velemenyek.PNG)
+**11. ábra – LIVE állapotjelzés.** A bemutatott minták között szerepel a tiszta, koszos, papír nélküli, sorban álló vagy zárva tartó hely jelzése.
 
-### 3. Budicheck – weboldali UX-referencia
-- [01 – Értékelő csúszka, 1 pont](img/03-budicheck-01-ertekelo-csuszka-1-pont.PNG)
-- [02 – Értékelő csúszka, 5 pont](img/03-budicheck-02-ertekelo-csuszka-5-pont.PNG)
-- [03 – Értékelő csúszka, 10 pont](img/03-budicheck-03-ertekelo-csuszka-10-pont.PNG)
-- [04 – LIVE állapotjelzés](img/03-budicheck-web-04-live.PNG)
-- [05 – SOS gyorskeresés](img/03-budicheck-web-05-sos-gyorskereses.PNG)
-- [06 – Hogyan működik?](img/03-budicheck-web-06-mukodes.PNG)
+<p align="center"><img src="img/03-budicheck-web-04-live.PNG" alt="Budicheck – LIVE állapotjelzés" width="920"></p>
+
+**12. ábra – SOS gyorskeresés.** A bemutató a legközelebbi nyitott hely, a távolság és az útvonal megjelenítését szemlélteti.
+
+<p align="center"><img src="img/03-budicheck-web-05-sos-gyorskereses.PNG" alt="Budicheck – SOS gyorskeresés" width="920"></p>
+
+**13. ábra – A használati folyamat bemutatása.** A weboldal háromlépéses áttekintése a térképes tájékozódást és a közösségi értékelést kapcsolja össze.
+
+<p align="center"><img src="img/03-budicheck-web-06-mukodes.PNG" alt="Budicheck – hogyan működik" width="920"></p>
+
+### 5.4. Ami a vizsgált mintákban jól működik
+
+1. **Gyors, könnyen értelmezhető pontozás:** a 1–10-es skála egyértelmű vizuális visszajelzést ad.
+2. **Színkódolt értékelés:** a szín és a szöveges kategória együtt gyorsítja az eredmény értelmezését.
+3. **Aktuális állapot és sürgős keresés:** a LIVE és SOS funkciók a pillanatnyi használhatóság megítélését támogatják.
+
+### 5.5. Korlátok az Autómosó Check szempontjából
+
+1. **Eltérő szolgáltatási terület:** a Budicheck illemhelyekhez kapcsolódik, ezért autómosó-specifikus információkat nem tartalmaz.
+2. **A bemutatóoldal nem helyettesíti az alkalmazás tesztjét:** a teljes keresési és értékelési folyamat tényleges használhatósága a rendelkezésre álló weboldalképekből nem állapítható meg.
+3. **A pontszám nem autómosó-kategóriákra bontott:** a bemutatott skála általános helyminősítést jelenít meg; az Autómosó Check számára külön mosási, felszereltségi és tisztasági kategóriák lehetnek relevánsak.
+
+### 5.6. Átvehető UX-megoldások
+
+- Egyértelmű, könnyen kezelhető értékelési skála.
+- Színkódolt minősítés, amely szöveges kategóriával is társul.
+- Aktuális állapotjelzések és gyors, helyalapú keresés.
+
+---
+
+## 6. Összegzett következtetések
+
+A három vizsgált szolgáltatás eltérő hangsúlyokkal támogatja a helykeresést és a döntést. A Google Maps erőssége az általános helyadatok és közösségi értékelések összekapcsolása. Az IMO Car Wash az autómosó-hálózat saját telephelykeresését, nyitvatartását és szolgáltatáslistáját teszi elérhetővé. A Budicheck közvetett UX-referenciaként az egyszerű pontozás, a színkódolt visszajelzés és az aktuális állapotjelzés megoldásait mutatja.
+
+### 6.1. Átvehető minták
+
+- Térképes és listás találatok egyidejű megjelenítése.
+- Gyorsan áttekinthető, fotókkal és alapadatokkal kiegészített telephely-adatlap.
+- Szolgáltatások és nyitvatartás strukturált megjelenítése.
+- Könnyen értelmezhető, kategóriánkénti pontozás és színkódolt minősítés.
+- Aktuális állapotinformációk jól látható jelzése.
+
+### 6.2. Hiányok és lehetőségek az Autómosó Check számára
+
+1. **Részletes felszereltségi szűrés:** porszívó, meleg és hideg víz, magasnyomású mosó, habkefe és egyéb berendezések elérhetősége.
+2. **Autómosó-típus szerinti szűrés:** kézi, önkiszolgáló és automata mosók elkülönítése.
+3. **Átlátható fizetési információk:** készpénz, bankkártya és egyéb fizetési lehetőségek jelzése.
+4. **Kategóriánkénti minőségértékelés:** mosási eredmény, berendezések állapota, tisztaság, ár-érték arány és használhatóság.
+5. **Helyszínhez kötött visszajelzés:** a tényleges helyszíni használatot igazoló értékelési folyamat.
+6. **Aktuális működési információk:** hibás vagy szabad berendezések, várakozási idő és egyéb, a használatot befolyásoló körülmények.
+7. **Településenkénti összehasonlítás:** a felhasználó számára releváns helyi alternatívák rangsora.
+
+---
+
+## 7. A benchmark lezárása előtt elvégzendő ellenőrzések
+
+- [ ] Google Maps-folyamat újramérése mobilnézetben, a keresés megkezdésétől a célig.
+- [ ] IMO Car Wash-folyamat újramérése ugyanabban a mobilnézetben, a keresés megkezdésétől a célig.
+- [ ] Budicheck alkalmazás tényleges tesztelése mobilon, ha továbbra is a három vizsgált szolgáltatás között marad; a weboldali bemutató csak kiegészítő referencia.
+- [ ] Minden feladatlépésről mobilnézetű képernyőkép készítése és mentése a `02-research/img/` mappába.
+- [ ] Két, bizonyíthatóan 1 vagy 2 csillagos App Store- vagy Google Play-értékelés szó szerinti idézetének rögzítése. A jelenlegi IMO-idézeteknél az egyedi csillagérték nem igazolt, ezért azok önmagukban még nem teljesítik ezt a pontot.
+- [ ] A végleges kattintásszámok és az összehasonlító táblázat frissítése.
+
+## Források
+
+- Google Maps: https://maps.google.com/
+- Google Maps – Google Play-adatlap és alkalmazásértékelések: https://play.google.com/store/apps/details?id=com.google.android.apps.maps
+- IMO Car Wash Magyarország: https://www.imocarwash.com/hu/
+- IMO Car Wash HU – Google Play: https://play.google.com/store/apps/details?id=com.imocarwash.hungary
+- IMO Car Wash HU – App Store értékelések: https://apps.apple.com/hu/app/imo-car-wash-hu/id1517435537?platform=iphone&see-all=reviews
+- Budicheck hivatalos weboldal: https://budicheck.app/
+- Budicheck – Google Play: https://play.google.com/store/apps/details?id=hu.budicheck.app
+- Budicheck – App Store értékelések: https://apps.apple.com/hu/app/budicheck-toilet-map/id6775079966?platform=iphone&see-all=reviews
