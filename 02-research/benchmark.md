@@ -327,3 +327,25 @@ az általános térképes keresést, az autómosók részletes
 felszereltségi adatait és a kategóriánkénti,
 helyszínhez kötött értékeléseket egyetlen felületen
 egyesítse.
+## Képernyőképek
+
+### 1. Google Maps
+- [01 – Találati lista és térkép](img/01-google-maps-01-talalati-lista.PNG)
+- [02 – Autómosó adatlap](img/01-google-maps-02-adatlap.PNG)
+- [03 – Felhasználói vélemények](img/01-google-maps-03-velemenyek.PNG)
+- [04 – Negatív vélemények](img/01-google-maps-04-negativ-velemenyek.PNG)
+
+### 2. IMO Car Wash
+- [01 – Hamzsabégi úti adatlap](img/02-imo-car-wash-01-hamzsa-adatlap.PNG)
+- [02 – Oldalmenü](img/02-imo-car-wash-02-menu.PNG)
+- [03 – Kereső képernyő](img/02-imo-car-wash-03-kereso-kepernyo.PNG)
+- [04 – Keresési találatok](img/02-imo-car-wash-04-keresesi-talalat.PNG)
+- [05 – Vásárlói vélemények](img/02-imo-car-wash-05-velemenyek.PNG)
+
+### 3. Budicheck – weboldali UX-referencia
+- [01 – Értékelő csúszka, 1 pont](img/03-budicheck-01-ertekelo-csuszka-1-pont.PNG)
+- [02 – Értékelő csúszka, 5 pont](img/03-budicheck-02-ertekelo-csuszka-5-pont.PNG)
+- [03 – Értékelő csúszka, 10 pont](img/03-budicheck-03-ertekelo-csuszka-10-pont.PNG)
+- [04 – LIVE állapotjelzés](img/03-budicheck-web-04-live.PNG)
+- [05 – SOS gyorskeresés](img/03-budicheck-web-05-sos-gyorskereses.PNG)
+- [06 – Hogyan működik?](img/03-budicheck-web-06-mukodes.PNG)
