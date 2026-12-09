@@ -283,11 +283,19 @@ A három vizsgált szolgáltatás eltérő hangsúlyokkal támogatja a helykeres
 
 ## Források
 
-- Google Maps: https://maps.google.com/
-- Google Maps – Google Play-adatlap és alkalmazásértékelések: https://play.google.com/store/apps/details?id=com.google.android.apps.maps
-- IMO Car Wash Magyarország: https://www.imocarwash.com/hu/
-- IMO Car Wash HU – Google Play: https://play.google.com/store/apps/details?id=com.imocarwash.hungary
-- IMO Car Wash HU – App Store értékelések: https://apps.apple.com/hu/app/imo-car-wash-hu/id1517435537?platform=iphone&see-all=reviews
-- Budicheck hivatalos weboldal: https://budicheck.app/
-- Budicheck – Google Play: https://play.google.com/store/apps/details?id=hu.budicheck.app
-- Budicheck – App Store értékelések: https://apps.apple.com/hu/app/budicheck-toilet-map/id6775079966?platform=iphone&see-all=reviews
+- Google Maps:
+https://maps.google.com/
+- Google Maps – Google Play-adatlap és alkalmazásértékelések:
+https://play.google.com/store/apps/details?id=com.google.android.apps.maps
+- IMO Car Wash Magyarország: 
+https://www.imocarwash.com/hu/
+- IMO Car Wash HU – Google Play:
+https://play.google.com/store/apps/details?id=com.imocarwash.hungary
+- IMO Car Wash HU – App Store értékelések: 
+https://apps.apple.com/hu/app/imo-car-wash-hu/id1517435537?platform=iphone&see-all=reviews
+- Budicheck hivatalos weboldal:
+https://budicheck.app/
+- Budicheck – Google Play: 
+https://play.google.com/store/apps/details?id=hu.budicheck.app
+- Budicheck – App Store értékelések: 
+https://apps.apple.com/hu/app/budicheck-toilet-map/id6775079966?platform=iphone&see-all=reviews
