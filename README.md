@@ -5,7 +5,7 @@
 **Platform:** Reszponzív webalkalmazás
 
 **Figma tervfájl:** A 2. lépés során készül el, a linket később frissítem.
-**FigJam kutatási tábla:** [Autómosó Check – FigJam](https://www.figma.com/board/nGQNNKHXVGdLPtrZ3JGE8E/Portfolio-site--app-?node-id=0-18&t=1w0YtIRMpRf3J3Ep-1)
+**FigJam kutatási tábla:** [Autómosó Check – FigJam](https://www.figma.com/board/YF9kSnKt08DoUK1e3jSdbx/ux-research-szucs-vivien?node-id=0-1&t=5VfoTx04erhDXEWV-1)
 
 **Prototípus:** A 6. lépés során készül el.
 
