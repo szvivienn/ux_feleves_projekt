@@ -27,7 +27,7 @@ Az általános helyadatok és értékelések önmagukban nem feltétlenül mutat
 
 Olyan keresési, adatlap- és összehasonlító felületet kell biztosítania, amelyen a szolgáltatások, felszereltség, fizetési módok és rendelkezésre álló árak egységes szempontok szerint tekinthetők át.
 
-**Bizonyítékok:** Google Forms kérdőív, 11 válasz; különösen az 5. és 6. kérdésre adott válaszok, valamint a funkciók iránti érdeklődés.
+**Bizonyítékok:** Google Forms kérdőív, 11 válasz; különösen a 7. kérdésre (előzetesen megtekinteni kívánt információk), a 9. kérdésre (fontos szolgáltatások) és a 18. kérdésre (leghasznosabb alkalmazásfunkció) adott válaszok.
 
 ## 2. insight – Bizonytalanság a várakozással és a működési állapottal kapcsolatban
 
@@ -43,7 +43,7 @@ Az autómosó kiválasztásakor nemcsak a helyszín és a felszereltség számí
 
 Az autómosó adatlapján külön felületet kell biztosítani az aktuális működési állapot, a hibajelzések és a várakozási információk megjelenítésére. Minden közösségi jelzéshez tartozzon időpont, és az elavult információkat ne jelenítse meg a rendszer aktuális adatként.
 
-**Bizonyítékok:** Google Forms kérdőív, 11 válasz; különösen a várakozással, nehézségekkel és kívánt funkciókkal kapcsolatos kérdések.
+**Bizonyítékok:** Google Forms kérdőív, 11 válasz; különösen a 7. kérdésre (előzetesen megtekinteni kívánt információk), a 12. kérdésre (korábban tapasztalt problémák) és a 18. kérdésre (leghasznosabb alkalmazásfunkció) adott válaszok.
 
 ## 3. insight – A választásban a szolgáltatás minősége és a releváns információ fontosabb az általános értékelésnél
 
@@ -59,7 +59,7 @@ Az autómosó kiválasztásához és használatához szükséges információ ne
 
 Az értékelések maradjanak kiegészítő információk. A keresés és összehasonlítás központi elemei a konkrét szolgáltatási, felszereltségi, ár- és működési adatok legyenek. A böngészés regisztráció nélkül is működjön; a regisztráció csak az értékelés beküldéséhez és a saját tartalmak kezeléséhez szükséges.
 
-**Bizonyítékok:** Google Forms kérdőív, 11 válasz; különösen a választási szempontokra, értékelési szokásokra és a kívánt funkciókra vonatkozó válaszok.
+**Bizonyítékok:** Google Forms kérdőív, 11 válasz; különösen a 4. kérdésre (autómosó-választási szempontok), a 16. kérdésre (korábbi online értékelés), a 17. kérdésre (értékelési hajlandóság) és a 18. kérdésre (leghasznosabb alkalmazásfunkció) adott válaszok.
 
 ## Az első lépés hipotéziseinek ellenőrzése
 
