@@ -1,91 +1,119 @@
 
-# Problémamegfogalmazás – Autómosó Check
+# Felhasználói insightok – Autómosó Check
 
 **Projektlépés:** 3. Definiálás  
-**Állapot:** Kérdőíves kutatási eredmények alapján pontosított problémamegfogalmazás
+**Állapot:** Kérdőíves kutatási eredmények alapján kidolgozott előzetes insightok
 
-## 1. Problémamegfogalmazás
+## Kutatási háttér
 
-### Célcsoport
+Az insightok az „Autómosó-használati szokások – UX-kutatás” című Google Forms kérdőív 11 kitöltött válaszának feldolgozásán alapulnak.
 
-A projekt célcsoportját a saját autóval rendelkező, rendszeresen vagy alkalmanként autómosót használó személyek alkotják, akik szeretnének az igényeiknek megfelelő autómosót találni és kiválasztani.
+**Adatforrás:** Google Forms CSV-export  
+**Válaszadók száma:** 11
 
-A kérdőíves kutatásban mind a 11 válaszadó saját autóval rendelkezett.
+A kis elemszámú minta nem reprezentatív, ezért az eredményeket a résztvevők tapasztalatainak és igényeinek előzetes feltárására használom.
 
-### A probléma
+## 1. insight – Az autómosók összehasonlíthatósága
 
-Az autómosót választó autósok számára nehézséget jelenthet, hogy előzetesen elegendő információt szerezzenek egy adott autómosó felszereltségéről, szolgáltatásairól, árairól és aktuális használhatóságáról.
+**Azt láttuk, hogy:**
 
-Szükségük van arra, hogy még indulás előtt összehasonlíthassák a különböző autómosókat, és tájékozódhassanak a várakozási időről, a fizetési lehetőségekről és az esetleges meghibásodásokról.
+A válaszadók számára fontos, hogy az autómosó kiválasztása előtt megismerhessék annak felszereltségét, szolgáltatásait, fizetési lehetőségeit és árait.
 
-A kérdőíves kutatás eredményei alapján a következő problémák jelentek meg:
+- 7 válaszadó szeretné előre látni az autómosó felszereltségét.
+- 5 válaszadó szeretné megismerni a fizetési lehetőségeket.
+- 7 válaszadó hasznosnak tartja az ár- és szolgáltatás-összehasonlítást.
+- 10 válaszadó használ önkiszolgáló, magasnyomású autómosót.
 
+**Mert:**
+
+Az általános helyadatok önmagukban nem feltétlenül mutatják meg, hogy egy adott autómosó rendelkezik-e a felhasználó számára fontos berendezésekkel és programokkal, illetve milyen fizetési lehetőségeket és árakat kínál.
+
+**Ezért a tervnek:**
+
+Olyan keresési, adatlap- és összehasonlító felületet kell biztosítania, amelyen a szolgáltatások, felszereltség, fizetési módok és rendelkezésre álló árak egységes szempontok szerint tekinthetők át.
+
+**Bizonyítékok:** Google Forms, 11 válasz; 3., 7., 9., 11. és 18. kérdés.
+
+## 2. insight – Várakozási idő és aktuális működési állapot
+
+**Azt láttuk, hogy:**
+
+A várakozási idő és az autómosók működési állapota visszatérő problémaként jelenik meg.
+
+- 8 válaszadó találkozott már hosszú várakozással.
 - 4 válaszadó a hosszú várakozást jelölte meg legnagyobb választási nehézségként.
-- 3 válaszadó bizonytalan abban, hogy milyen mosási eredményre számíthat.
-- 2 válaszadó nem tudja előre, milyen fizetési módokat fogad el az autómosó.
-- A használat során 8 válaszadó találkozott már hosszú várakozással.
-- 5 válaszadó tapasztalt nem megfelelő mosószert vagy habot.
+- 7 válaszadó szeretné előre látni az aktuális várakozási időt.
+- 5 válaszadó szeretne aktuális hibajelzéseket látni.
+- 6 válaszadó a várakozási idő megtekintését tartja hasznos alkalmazásfunkciónak.
+
+**Mert:**
+
+Az autómosó kiválasztásakor nemcsak a helyszín és a felszereltség számít, hanem az is, hogy az adott mosó használható-e, működnek-e a szükséges berendezések, és mennyi időt kell várni a szolgáltatás igénybevételére.
+
+**Ezért a tervnek:**
+
+Az autómosó adatlapján külön felületet kell biztosítani az aktuális működési állapot, a hibajelzések és a várakozási információk megjelenítésére.
+
+Minden közösségi jelzéshez tartozzon időpont, hogy a felhasználó megítélhesse az információ frissességét. Az elavult információkat ne jelenítse meg a rendszer aktuális adatként.
+
+**Bizonyítékok:** Google Forms, 11 válasz; 7., 8., 12. és 18. kérdés.
+
+## 3. insight – A mosási minőség és a megbízható információ szerepe
+
+**Azt láttuk, hogy:**
+
+A válaszadók számára fontos a tényleges mosási minőség és a szolgáltatások megbízhatósága, ugyanakkor az internetes értékelések használata és beküldése nem mindenki számára természetes.
+
+- 7 válaszadó a mosási minőséget is fontos választási szempontként jelölte meg.
+- 6 válaszadó tapasztalt már nem megfelelő mosószert vagy habot.
 - 5 válaszadó találkozott nem működő porszívóval.
+- 6 válaszadó korábban nem értékelt autómosót, és nem is szeretne.
+- 5 válaszadó ritkán, 4 pedig soha nem olvas mások autómosókról írt véleményeiből.
 
-A válaszadók közül 7-en szeretnék előre látni az autómosók felszereltségét, és ugyanennyien az aktuális várakozási időt. Az árak és szolgáltatások összehasonlítását szintén 7 válaszadó tartja hasznosnak.
+**Mert:**
 
-### A jelenlegi megoldások
+Egy általános értékelési pontszám önmagában nem feltétlenül ad elegendő információt az egyes szolgáltatások és berendezések tényleges minőségéről. A felhasználók számára konkrét, a döntésüket segítő információkra is szükség van.
 
-A válaszadók többsége már ismert, megszokott autómosót használ. 8-an jelölték ezt a keresési módot, míg a Google Térképet 2-en említették.
+**Ezért a tervnek:**
 
-Ez arra utal, hogy a felhasználók egy része a korábbi tapasztalatokra támaszkodik a választás során. Az új vagy kevésbé ismert helyszínek esetében különösen hasznos lehet, ha a szükséges információk egy helyen, összehasonlítható formában érhetők el.
+Az értékelések maradjanak kiegészítő információk. A keresés és összehasonlítás központi elemei a konkrét szolgáltatási, felszereltségi és működési adatok legyenek.
 
-**Összefoglaló problémaállítás:**
+A felhasználók számára legyen lehetőség önkéntes visszajelzések küldésére, de az alkalmazás alapvető funkciói ne függjenek az értékelési hajlandóságtól.
 
-Az autómosót használó autósok számára szükség van egy olyan könnyen áttekinthető információs felületre, amely segít összehasonlítani a különböző autómosók szolgáltatásait, felszereltségét és árait, valamint előzetes tájékoztatást ad a várakozási időről és az aktuális működési problémákról.
+**Bizonyítékok:** Google Forms, 11 válasz; 4., 12., 13., 16., 17. és 18. kérdés.
 
-## 2. How Might We – Hogyan tudnánk?
+## Az első lépés hipotéziseinek ellenőrzése
 
-A kutatási eredmények alapján az alábbi tervezési kérdések fogalmazhatók meg:
+**Amiben igazam volt:**
 
-1. **Információ és összehasonlíthatóság:** Hogyan tudnánk segíteni az autósoknak abban, hogy egy helyen áttekintsék és összehasonlítsák a különböző autómosók felszereltségét, szolgáltatásait és árait?
+A kezdeti hipotézis szerint az autósok számára nehéz lehet előre megállapítani, milyen felszereltséggel és szolgáltatásokkal rendelkezik egy autómosó, illetve milyen minőségben működnek a berendezések.
 
-2. **Várakozási idő:** Hogyan tudnánk tájékoztatni a felhasználókat az autómosók aktuális várakozási idejéről, hogy előre tervezhessék az indulásukat?
+A kérdőív válaszai ezt részben alátámasztják. A válaszadók közül 7-en szeretnének részletes felszereltségi adatokat látni, 8-an találkoztak már hosszú várakozással, 6-an pedig nem megfelelő mosószerrel vagy habbal.
 
-3. **Működési állapot:** Hogyan tudnánk megmutatni, hogy az adott autómosó berendezései megfelelően működnek-e, illetve van-e aktuális meghibásodás?
+**Amiben pontosítani kell az eredeti hipotézist:**
 
-4. **Fizetési lehetőségek:** Hogyan tudnánk egyértelművé tenni az autómosók által elfogadott fizetési módokat és a szolgáltatások árait?
+Az eredeti problémafelvetés elsősorban az általános értékelések korlátaira és a felszereltségre összpontosított.
 
-5. **Mosási minőség:** Hogyan tudnánk segíteni a felhasználóknak abban, hogy az általános értékeléseken túl konkrét információkat kapjanak az autómosók szolgáltatásainak minőségéről?
+A kérdőív alapján a várakozási idő, az aktuális hibák, valamint az árak és szolgáltatások összehasonlíthatósága is hangsúlyos tervezési szempont.
 
-## 3. Kiválasztott How Might We kérdés
+Az értékelési funkciót nem indokolt kötelező vagy központi elemként kezelni.
 
-**Kiválasztott kérdés:**
+## Kutatási korlátok
 
-Hogyan tudnánk segíteni az autósoknak abban, hogy indulás előtt egy helyen összehasonlítható információkat kapjanak a különböző autómosók felszereltségéről, szolgáltatásairól és árairól, valamint tájékozódhassanak a várakozási időről és az aktuális működési problémákról?
+- A minta 11 válaszból áll, ezért nem reprezentatív.
+- A válaszok önbevalláson alapulnak.
+- A funkciók iránti érdeklődés nem bizonyítja önmagában, hogy azok használat közben is hasznosak lesznek.
+- A valós idejű várakozási adatok és hibajelzések megvalósíthatósága külön technikai vizsgálatot igényel.
+- Az interjúkból és használati megfigyelésekből további bizonyítékok származhatnak.
 
-### Indoklás
+**Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 11 kitöltött válasz.
 
-Azért ezt a kérdést választottam, mert a kérdőíves kutatás alapján a felhasználóknak több, egymással összefüggő információra van szükségük az autómosó kiválasztása előtt.
-
-Az árak és szolgáltatások összehasonlítását 7 válaszadó tartja hasznosnak. A felszereltség és az aktuális várakozási idő előzetes megismerését szintén 7-7 válaszadó jelölte meg fontos információként.
-
-A leghasznosabb alkalmazásfunkciók között 6 válaszadó választotta a várakozási idő megtekintését, 5 pedig az aktuális állapotjelzéseket.
-
-A kiválasztott kérdés ezért egyesíti a kutatásban visszatérő információigényeket, miközben az alkalmazás fő céljára, az autómosók megfelelő kiválasztásának támogatására összpontosít.
-
-### Kapcsolódó kutatási bizonyítékok
-
-**Google Forms kérdőív – 11 kitöltött válasz:**
-
-- 4. kérdés: az autómosó kiválasztásának szempontjai.
-- 7. kérdés: az autómosóról előzetesen megismerni kívánt információk.
-- 8. kérdés: a legnagyobb választási nehézségek.
-- 18. kérdés: a leghasznosabb alkalmazásfunkciók.
-
-**Kapcsolódó dokumentum:** `03-define/insights.md`
-
-## 4. Kutatási korlátok
-
-A problémamegfogalmazás a 11 kitöltött kérdőív eredményeire épül. A minta kis elemszámú, ezért az eredmények előzetes tervezési iránymutatásként kezelendők.
-
-A válaszok önbevalláson alapulnak, így a tényleges felhasználói viselkedés és a funkciók használat közbeni hasznossága további vizsgálatot igényelhet.
-
-A megfogalmazott probléma és a kiválasztott How Might We kérdés a journey map és az információs architektúra további pontosításakor még ellenőrizhető.
-
-**Kutatási forrás:** Autómosó-használati szokások – Google Forms, 11 válasz, 2026. december 26-i export.
+**Kapcsolódó dokumentumok:**
+- `01-idea/idea.md`
+- `02-research/benchmark.md`
+- `02-research/interview-guide.md`
+- `03-define/problem.md`
+- `03-define/persona.md`
+- `03-define/journey-map.md`
+- `04-structure/01-concept.md`
+- `04-structure/02-sitemap.md`
