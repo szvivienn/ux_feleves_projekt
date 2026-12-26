@@ -20,7 +20,7 @@
 | **Prototípus:** | A 6. lépés során készül el. |
 ## Az ötlet egy mondatban
 
-Az Autómosó Check segít a Magyarországon autót használóknak, hogy a közelükben olyan autómosót válasszanak, amelynek felszereltsége, fizetési lehetőségei és szolgáltatásainak minősége megfelel az igényeiknek.
+> Az Autómosó Check segít a Magyarországon autót használóknak, hogy a közelükben olyan autómosót válasszanak, amelynek felszereltsége, fizetési lehetőségei és szolgáltatásainak minősége megfelel az igényeiknek.
 
 ## Állapot
 
