@@ -11,17 +11,13 @@
 </p>
 </div>
 
----
-> **Hallgató:** Szűcs Vivien
->
-> **Platform:** Reszponzív webalkalmazás
->
-> **Figma tervfájl:** A 2. lépés során készül el, a linket később frissítem.
->
-> **FigJam kutatási tábla:** [Autómosó Check – FigJam](https://www.figma.com/board/YF9kSnKt8D0Uk1eJ3sJdbx/ux-research-szucs-vivien?node-id=0-1&t=5VfoTx4erhDXEHV-1)
->
-> **Prototípus:** A 6. lépés során készül el.
-
+| Projektadat | Részletek |
+|:---|:---|
+| **Hallgató:** | Szűcs Vivien |
+| **Platform:** | Reszponzív webalkalmazás |
+| **Figma tervfájl:** | A 2. lépés során készül el, a linket később frissítem. |
+| **FigJam kutatási tábla:** | [Autómosó Check – FigJam](https://www.figma.com/board/YF9kSnKt8D0Uk1eJ3sJdbx/ux-research-szucs-vivien?node-id=0-1&t=5VfoTx4erhDXEHV-1) |
+| **Prototípus:** | A 6. lépés során készül el. |
 ## Az ötlet egy mondatban
 
 Az Autómosó Check segít a Magyarországon autót használóknak, hogy a közelükben olyan autómosót válasszanak, amelynek felszereltsége, fizetési lehetőségei és szolgáltatásainak minősége megfelel az igényeiknek.
