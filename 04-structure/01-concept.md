@@ -1,43 +1,179 @@
 
-
 # Koncepció és értékajánlat – Autómosó Check
 
 **Projektlépés:** 4. Struktúra  
 **Platform:** Reszponzív webalkalmazás, mobilhasználatra optimalizálva  
-**Állapot:** Előzetes koncepció, kutatással tovább pontosítandó
+**Állapot:** Kérdőíves kutatási eredmények alapján pontosított koncepció
 
 ## 1. Crazy 8s – kiválasztott ötletek
 
 **Kiválasztott vázlatok:** [A nyolc vázlat elkészítése után kitöltendő.]
 
-**Indoklás:** [A két kiválasztott ötlet indoklása a Journey Map legrosszabb szakasza és a kiválasztott How Might We kérdés alapján.]
+**Indoklás:** [A két kiválasztott ötlet indoklása a Journey Map legnehezebb szakasza és a kiválasztott How Might We kérdés alapján.]
+
+A koncepció kialakításánál elsődleges szempont az autómosók gyors megtalálása, a szolgáltatások összehasonlíthatósága, valamint a várakozási időre és a működési állapotra vonatkozó információk elérhetősége.
 
 ## 2. Értékajánlat
 
-A Magyarországon autómosót kereső autósok számára, akik szeretnék összehasonlítani a különböző mosók szolgáltatásait és minőségét, az **Autómosó Check** egy mobilon is kényelmesen használható, reszponzív webalkalmazás, amely autómosó-specifikus információk és részletes értékelési szempontok alapján segíti a megfelelő autómosó kiválasztását.
+A Magyarországon autómosót kereső autósok számára, akik szeretnék előre megismerni és összehasonlítani a különböző autómosók felszereltségét, árait, szolgáltatásait és aktuális működési állapotát, az **Autómosó Check** egy mobilon is kényelmesen használható, reszponzív webalkalmazás, amely egyetlen felületen segíti a megfelelő autómosó kiválasztását.
 
-A Google Maps általános helykereső és értékelő megoldásával szemben az Autómosó Check kifejezetten az autómosók összehasonlítására, felszereltségére és szolgáltatásaira összpontosít.
+A Google Maps általános helykereső és értékelő megoldásával szemben az Autómosó Check kifejezetten az autómosók sajátosságaira összpontosít. Nem csupán azt mutatja meg, hogy hol található egy autómosó, hanem azt is, hogy milyen programokkal, berendezésekkel és fizetési lehetőségekkel rendelkezik, milyen áron használható, valamint milyen aktuális tapasztalatok és működési információk kapcsolódnak hozzá.
 
 ## 3. A koncepció bemutatása
 
-Az Autómosó Check célja, hogy a felhasználók egyetlen felületen találhassák meg és hasonlíthassák össze a környékükön található autómosókat.
+Az Autómosó Check célja, hogy a felhasználók egyetlen felületen találhassák meg és hasonlíthassák össze a környékükön vagy egy általuk megadott településen található autómosókat.
 
-A szolgáltatás elsődleges nézete térképes és listás keresést biztosít. A találatoknál megjelennek a legfontosabb helyszínadatok, az autómosó típusa és az értékelések. A részletes adatlapokon a szolgáltatások, a felszereltség és a felhasználói értékelések segítik a döntést.
+A kérdőíves kutatás 11 kitöltőjének válaszai alapján a tervezés elsődleges fókusza az önkiszolgáló, magasnyomású autómosókra kerül. Ez nem jelenti azt, hogy az alkalmazás kizárólag ilyen mosókat tartalmazhat: az adatbázisban kézi és automata autómosók is szerepelhetnek.
 
-A tervezett értékelési rendszer az összesített pontszám mellett külön kategóriákban is bemutatja az autómosók minőségét. A koncepció további eleme a településenkénti összehasonlítás és a helyszínhez kötött értékelés lehetősége.
+A szolgáltatás elsődleges nézete térképes és listás keresést biztosít. A felhasználók aktuális helyzetük vagy megadott település alapján kereshetnek autómosókat, majd különböző szempontok szerint szűrhetik és rendezhetik a találatokat.
 
-A fő felhasználói út a közeli autómosók keresésétől a találatok összehasonlításán keresztül a kiválasztott autómosó adatlapjának megtekintéséig vezet.
+A találatoknál megjelennek a legfontosabb helyszínadatok, az autómosó típusa, felszereltsége, értékelése és a rendelkezésre álló aktuális információk.
 
-## 4. A projekt hatókörén kívül eső funkciók
+### 3.1. Felszereltség és szolgáltatások összehasonlítása
 
-Az első verzió a keresésre, összehasonlításra és értékelésre összpontosít. Az alábbi funkciók nem részei az MVP-nek:
+Az alkalmazás egyik legfontosabb funkciója a különböző autómosók összehasonlítása.
 
-1. **Időpontfoglalás:** mosási időpontok előzetes lefoglalása.
-2. **Tranzakciós és hűségfunkciók:** online fizetés és hűségprogram.
-3. **Berendezések távoli vezérlése:** az autómosó gépeinek alkalmazásból történő aktiválása vagy irányítása.
+A felhasználók megtekinthetik az egyes helyszínek:
+- Mosási programjait.
+- Magasnyomású mosási lehetőségeit.
+- Meleg és hideg vizes mosási szolgáltatásait.
+- Aktív hab, habkefe és öblítőprogram elérhetőségét.
+- Porszívóit és egyéb kiegészítő berendezéseit.
+- Fizetési lehetőségeit.
+- Programonkénti árait, amennyiben rendelkezésre állnak.
 
-## 5. A koncepció további pontosítása
+A kiválasztott autómosók adatai egymás mellett is megjeleníthetők, így a felhasználó könnyebben eldöntheti, melyik helyszín felel meg leginkább az igényeinek.
 
-A végleges koncepciót a felhasználói kutatás eredményei, a kiválasztott Crazy 8s vázlatok és az információs architektúra alapján kell pontosítani.
+### 3.2. Aktuális működési állapot és várakozási idő
 
-A cél a legfontosabb felhasználói feladat egyszerű és következetes támogatása, felesleges funkciók nélkül.
+Az alkalmazás további fontos eleme az autómosók aktuális működési állapotának bemutatása.
+
+A felhasználók tájékozódhatnak az egyes berendezések elérhetőségéről, az esetleges meghibásodásokról és a várakozási időre vonatkozó információkról.
+
+A koncepció lehetőséget biztosít arra is, hogy a felhasználók saját tapasztalataik alapján állapotjelzéseket küldjenek be, például egy hibás porszívóról vagy nem működő fizetőautomatáról.
+
+A várakozási időre és a működési állapotra vonatkozó információknál különösen fontos a frissesség feltüntetése. Az adatok időbélyeggel jelenjenek meg, a régi vagy nem ellenőrzött jelzések pedig ne jelenjenek meg aktuális, biztos információként.
+
+A valós idejű adatok automatikus biztosítása külön technikai és adatforrási vizsgálatot igényel. Amennyiben ilyen adat nem áll rendelkezésre, az alkalmazás ezt egyértelműen jelezze.
+
+### 3.3. Értékelési rendszer
+
+A felhasználók az általános pontszám mellett különböző szempontok szerint is értékelhetik az autómosókat.
+
+A tervezett értékelési kategóriák:
+- Mosás eredménye.
+- Berendezések működése és állapota.
+- Tisztaság.
+- Használhatóság.
+- Várakozási idő.
+- Ár-érték arány.
+
+Az értékelések kiegészítő információként segítik a döntést, de nem helyettesítik a konkrét felszereltségi, szolgáltatási és működési adatokat.
+
+A kérdőíves válaszok alapján az értékelés beküldése önkéntes funkció marad. Az alkalmazás alapvető keresési és összehasonlítási funkciói regisztráció nélkül is használhatók.
+
+## 4. Célcsoport és felhasználási helyzet
+
+Az alkalmazás elsődleges célcsoportját a Magyarországon autót használó személyek alkotják, akik rendszeresen vagy alkalmanként vesznek igénybe autómosási szolgáltatásokat.
+
+A kérdőíves kutatás válaszai alapján különösen fontos felhasználási helyzetek:
+- Autómosó keresése egy adott településen vagy a felhasználó közelében.
+- A különböző mosási szolgáltatások és árak összehasonlítása.
+- Annak ellenőrzése, hogy egy adott autómosó rendelkezik-e a szükséges felszereltséggel.
+- A várakozási idő előzetes felmérése.
+- Az esetleges meghibásodások és üzemzavarok ellenőrzése.
+- A megfelelő fizetési lehetőség kiválasztása.
+
+A tervezés mobilhasználatra optimalizált, de az alkalmazás asztali számítógépen is kényelmesen használható legyen.
+
+## 5. A felhasználói fiók szerepe
+
+Az alkalmazás alapvető funkciói regisztráció nélkül is elérhetők.
+
+Vendégfelhasználók:
+- Autómosókat kereshetnek.
+- Szűrhetik és összehasonlíthatják a találatokat.
+- Megtekinthetik az adatlapokat és a felszereltséget.
+- Elolvashatják a felhasználói értékeléseket.
+
+Regisztrált felhasználók:
+- Értékeléseket küldhetnek be.
+- Kezelhetik saját értékeléseiket.
+- Szerkeszthetik és törölhetik korábbi véleményeiket.
+- Kezelhetik saját profiljukat.
+
+A regisztráció nem kötelező a kereséshez és az összehasonlításhoz. A felhasználói fiók elsősorban a saját tartalmak kezelését és az értékelési funkciókat szolgálja.
+
+## 6. A kérdőíves kutatás szerepe a koncepció kialakításában
+
+A koncepció pontosítása a 2026. december 26-án exportált kérdőív 11 válaszának feldolgozásával történt.
+
+A válaszok alapján:
+- 10 válaszadó használ önkiszolgáló, magasnyomású autómosót.
+- 7 válaszadó fontosnak tartja a mosási minőséget.
+- 7 válaszadó fontosnak tartja a rövid várakozást.
+- 7 válaszadó szeretné látni az autómosók felszereltségét és az aktuális várakozási időt.
+- 7 válaszadó hasznosnak tartja az ár- és szolgáltatás-összehasonlítást.
+- 5 válaszadó fontosnak tartja az aktuális hibajelzéseket.
+
+Ezek az eredmények a funkciók tervezési prioritásainak meghatározását segítik.
+
+A kutatás kis mintaszáma miatt az eredmények előzetes felhasználói iránymutatásként kezelendők, nem reprezentatív piaci következtetésként.
+
+**Kutatási forrás:** Autómosó-használati szokások – Google Forms, 11 válasz, 2026. december 26-i export.
+
+## 7. A projekt hatókörén kívül eső funkciók
+
+Az első verzió az autómosók keresésére, összehasonlítására, aktuális állapotának megjelenítésére és értékelésére összpontosít.
+
+Az alábbi funkciók nem részei az MVP-nek:
+
+1. **Időpontfoglalás:** mosási időpontok vagy mosóállások előzetes lefoglalása.
+2. **Online fizetés:** az autómosási szolgáltatások közvetlen kifizetése az alkalmazáson keresztül.
+3. **Hűségprogram:** pontgyűjtés és felhasználói jutalmazás.
+4. **Távoli vezérlés:** az autómosó berendezéseinek alkalmazásból történő aktiválása vagy irányítása.
+5. **Saját navigációs rendszer:** az útvonaltervezés külső navigációs szolgáltatással történik.
+6. **Natív mobilalkalmazás:** az első verzió böngészőből használható reszponzív webalkalmazás.
+7. **Települési rangsor:** külön rangsorolási rendszer kialakítása, amíg annak felhasználói értéke nincs megfelelően igazolva.
+
+## 8. A koncepció további pontosítása és technikai feltételei
+
+A végleges felhasználói élmény kialakításához a következő kérdéseket kell a további tervezés során tisztázni:
+
+- Milyen adatforrásból származnak az autómosók felszereltségi és árinformációi?
+- Hogyan biztosítható az adatok rendszeres frissítése?
+- Hogyan lehet megkülönböztetni a szolgáltató által megerősített információkat a felhasználói jelzésektől?
+- Mennyi ideig tekinthető aktuálisnak egy várakozási időre vagy meghibásodásra vonatkozó jelzés?
+- Hogyan előzhető meg a téves vagy félrevezető állapotjelzések megjelenése?
+- Milyen külső térképes és navigációs szolgáltatás használható?
+
+Ezek tisztázása szükséges ahhoz, hogy az alkalmazás ne csak jól áttekinthető, hanem hiteles és hosszú távon is használható információkat biztosítson.
+
+## 9. A tervezés következő lépései
+
+A koncepció alapján a következő feladatok következnek:
+
+1. A Crazy 8s vázlatok elkészítése és a két legjobb megoldás kiválasztása.
+2. A kiválasztott How Might We kérdés véglegesítése.
+3. Az információs architektúra ellenőrzése a FigJam kártyarendezésével.
+4. A fő felhasználói folyamatok megtervezése.
+5. A keresés, szűrés és találati lista drótvázainak elkészítése.
+6. Az összehasonlító nézet kialakítása.
+7. Az autómosó-adatlap és az aktuális állapotjelzések megtervezése.
+8. Az értékelési és felhasználói profilfolyamatok kidolgozása.
+9. A UI kit és a vizuális rendszer kialakítása.
+10. A kattintható prototípus elkészítése és használhatósági tesztelése.
+
+**A cél:** egy olyan reszponzív webalkalmazás kialakítása, amely az autómosók keresését és összehasonlítását konkrét, könnyen értelmezhető szolgáltatási és működési információkkal teszi egyszerűbbé.
+
+---
+
+**Kapcsolódó dokumentumok:**
+- `01-idea/idea.md`
+- `02-research/benchmark.md`
+- `02-research/interview-guide.md`
+- `03-define/persona.md`
+- `03-define/journey-map.md`
+- `03-define/problem.md`
+- `03-define/insights.md`
+- `04-structure/02-sitemap.md`
