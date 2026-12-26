@@ -25,7 +25,7 @@ A kérdőíves kutatás eredményei alapján a következő problémák jelentek 
 - 2 válaszadó nem tudja előre, milyen fizetési módokat fogad el az autómosó.
 - A használat során 8 válaszadó találkozott már hosszú várakozással.
 - 5 válaszadó tapasztalt nem megfelelő mosószert vagy habot.
-- 5 válaszadó találkozott nem működő porszívóval.
+- 6 válaszadó találkozott nem működő porszívóval.
 
 A válaszadók közül 7-en szeretnék előre látni az autómosók felszereltségét, és ugyanennyien az aktuális várakozási időt. Az árak és szolgáltatások összehasonlítását szintén 7 válaszadó tartja hasznosnak.
 
