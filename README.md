@@ -4,7 +4,11 @@
   <h1>Autómosó Check:</h1>
 
   <p>Autómosók keresése és összehasonlítása felszereltségük, fizetési lehetőségeik és értékeléseik alapján.</p>
-
+<p>
+  <img src="https://img.shields.io/badge/PROJECT-UX%20DESIGN-314650?style=for-the-badge" alt="UX Design" />
+  <img src="https://img.shields.io/badge/PLATFORM-RESPONSIVE%20WEB-20B7B0?style=for-the-badge" alt="Responsive Web" />
+  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-D97706?style=for-the-badge" alt="In Progress" />
+</p>
 </div>
 
 ---
