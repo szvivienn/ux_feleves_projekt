@@ -383,13 +383,13 @@ A tanári 6–8 frame követelményhez az alábbi nyolc képernyő illeszkedik a
 
 ## 12. Exportok és ellenőrzőpontok
 
-A 4. lépés csak akkor jelölhető késznek, ha az alábbi vizuális anyagok ténylegesen elkészültek és feltöltésre kerültek:
+**Elkészült vizuális munkaváltozatok:**
 
-- `04-structure/img/crazy8s.jpg` – a nyolc saját vázlat fotója.
-- `04-structure/img/user-flow.png` – a FigJam user flow exportja, minden szükséges állapottal és feliratozott nyíllal.
-- `04-structure/img/wireframes.png` – a Figma 03 Wireframes oldal 6–8 frame-jének exportja.
+- `04-structure/img/crazy8s.jpg` – nyolc AI-val támogatott felületi irány; nem a hallgató időzített, kézzel készített Crazy 8s gyakorlata.
+- `04-structure/img/user-flow.png` – az előírt fő útvonal és az állapotok áttekinthető, vizuális terve.
+- `04-structure/img/wireframes.png` – nyolc mobilképernyő alacsony részletességű vizuális munkaváltozata.
 
-A jelenlegi repository-ban ezek az exportok még nem szerepelnek.
+**Még szükséges Figma/ FigJam munka:** a user flow-t a megadott FigJam-táblán is fel kell építeni és onnan exportálni; a nyolc wireframe-et a Figma 03 Wireframes oldalon valódi frame-ekkel és Auto Layouttal kell újraépíteni. A helyi PNG-k segédanyagok, nem a Figma-fájl natív exportjai. A 4. lépés emiatt még nem teljesen kész.
 
 ## 13. Reszponzív webes megjelenés és következetes navigáció
 
