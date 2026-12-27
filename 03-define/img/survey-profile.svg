@@ -1,1 +1,153 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1640" viewBox="0 0 1600 1640">
+<rect width="1600" height="1640" fill="#F5F8F8"/>
+<text x="70" y="78" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#314650">Autómosó Check – kérdőíves kutatási összkép</text>
+<text x="70" y="122" font-family="Arial,sans-serif" font-size="22" fill="#60747C">Google Forms · 11 anonim kitöltés · többválaszos kérdéseknél a jelölések összege meghaladhatja a mintát</text>
+<rect x="70" y="160" width="350" height="150" rx="18" fill="#FFFFFF" stroke="#DCE5E7"/>
+<text x="94" y="220" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#20B7B0">11/11</text>
+<text x="94" y="258" font-family="Arial,sans-serif" font-size="18" fill="#23343B">saját autóval rendelkezik</text>
+<rect x="440" y="160" width="350" height="150" rx="18" fill="#FFFFFF" stroke="#DCE5E7"/>
+<text x="464" y="220" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#20B7B0">10/11</text>
+<text x="464" y="258" font-family="Arial,sans-serif" font-size="18" fill="#23343B">önkiszolgáló, magasnyomású</text>
+<text x="464" y="283" font-family="Arial,sans-serif" font-size="18" fill="#23343B">mosót használ</text>
+<rect x="810" y="160" width="350" height="150" rx="18" fill="#FFFFFF" stroke="#DCE5E7"/>
+<text x="834" y="220" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#20B7B0">8/11</text>
+<text x="834" y="258" font-family="Arial,sans-serif" font-size="18" fill="#23343B">ismert, megszokott helyet</text>
+<text x="834" y="283" font-family="Arial,sans-serif" font-size="18" fill="#23343B">jelölt meg keresési módként</text>
+<rect x="1180" y="160" width="350" height="150" rx="18" fill="#FFFFFF" stroke="#DCE5E7"/>
+<text x="1204" y="220" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#20B7B0">6/11</text>
+<text x="1204" y="258" font-family="Arial,sans-serif" font-size="18" fill="#23343B">havonta egyszer mossa az</text>
+<text x="1204" y="283" font-family="Arial,sans-serif" font-size="18" fill="#23343B">autóját</text>
+<rect x="70" y="340" width="717" height="610" rx="18" fill="#FFFFFF" stroke="#DCE5E7"/>
+<text x="98" y="386" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#314650">1. Mi alapján választanak autómosót?</text>
+<text x="98" y="416" font-family="Arial,sans-serif" font-size="16" fill="#60747C">Több válasz is megjelölhető · 4. kérdés</text>
+<text x="98" y="480" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Mosási minőség</text>
+<rect x="460" y="464" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="464" width="158.5" height="20" rx="10" fill="#20B7B0"/>
+<text x="723" y="481" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">7/11</text>
+<text x="98" y="538.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Rövid várakozási idő</text>
+<rect x="460" y="522.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="522.5" width="158.5" height="20" rx="10" fill="#20B7B0"/>
+<text x="723" y="539.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">7/11</text>
+<text x="98" y="597" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Közelség, elhelyezkedés</text>
+<rect x="460" y="581" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="581" width="135.8" height="20" rx="10" fill="#20B7B0"/>
+<text x="723" y="598" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">6/11</text>
+<text x="98" y="655.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Korábbi pozitív tapasztalat</text>
+<rect x="460" y="639.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="639.5" width="113.2" height="20" rx="10" fill="#20B7B0"/>
+<text x="723" y="656.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="98" y="714" font-family="Arial,sans-serif" font-size="16" fill="#23343B">Felszereltség és szolgáltatások</text>
+<rect x="460" y="698" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="698" width="113.2" height="20" rx="10" fill="#20B7B0"/>
+<text x="723" y="715" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="98" y="772.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Ár</text>
+<rect x="460" y="756.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="756.5" width="90.5" height="20" rx="10" fill="#20B7B0"/>
+<text x="723" y="773.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">4/11</text>
+<text x="98" y="831" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Többféle fizetési lehetőség</text>
+<rect x="460" y="815" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="815" width="67.9" height="20" rx="10" fill="#20B7B0"/>
+<text x="723" y="832" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">3/11</text>
+<text x="98" y="889.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Ismerősök ajánlása</text>
+<rect x="460" y="873.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="873.5" width="22.6" height="20" rx="10" fill="#20B7B0"/>
+<text x="723" y="890.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">1/11</text>
+<rect x="813" y="340" width="717" height="610" rx="18" fill="#FFFFFF" stroke="#DCE5E7"/>
+<text x="841" y="386" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#314650">2. Mit szeretnének előre látni?</text>
+<text x="841" y="416" font-family="Arial,sans-serif" font-size="16" fill="#60747C">Több válasz is megjelölhető · 7. kérdés</text>
+<text x="841" y="480" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Felszereltség</text>
+<rect x="1203" y="464" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="464" width="158.5" height="20" rx="10" fill="#D97706"/>
+<text x="1466" y="481" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">7/11</text>
+<text x="841" y="538.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Aktuális várakozási idő</text>
+<rect x="1203" y="522.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="522.5" width="158.5" height="20" rx="10" fill="#D97706"/>
+<text x="1466" y="539.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">7/11</text>
+<text x="841" y="597" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Aktuális hibajelzések</text>
+<rect x="1203" y="581" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="581" width="113.2" height="20" rx="10" fill="#D97706"/>
+<text x="1466" y="598" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="841" y="655.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Fizetési lehetőségek</text>
+<rect x="1203" y="639.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="639.5" width="113.2" height="20" rx="10" fill="#D97706"/>
+<text x="1466" y="656.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="841" y="714" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Pontos cím és távolság</text>
+<rect x="1203" y="698" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="698" width="90.5" height="20" rx="10" fill="#D97706"/>
+<text x="1466" y="715" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">4/11</text>
+<text x="841" y="772.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Nyitvatartás</text>
+<rect x="1203" y="756.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="756.5" width="90.5" height="20" rx="10" fill="#D97706"/>
+<text x="1466" y="773.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">4/11</text>
+<text x="841" y="831" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Árak</text>
+<rect x="1203" y="815" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="815" width="90.5" height="20" rx="10" fill="#D97706"/>
+<text x="1466" y="832" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">4/11</text>
+<text x="841" y="889.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Felhasználói értékelések</text>
+<rect x="1203" y="873.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="873.5" width="45.3" height="20" rx="10" fill="#D97706"/>
+<text x="1466" y="890.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">2/11</text>
+<rect x="70" y="980" width="717" height="610" rx="18" fill="#FFFFFF" stroke="#DCE5E7"/>
+<text x="98" y="1026" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#314650">3. Milyen problémákat tapasztaltak?</text>
+<text x="98" y="1056" font-family="Arial,sans-serif" font-size="16" fill="#60747C">Több válasz is megjelölhető · 12. kérdés</text>
+<text x="98" y="1120" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Hosszú várakozás</text>
+<rect x="460" y="1104" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="1104" width="181.1" height="20" rx="10" fill="#D97706"/>
+<text x="723" y="1121" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">8/11</text>
+<text x="98" y="1178.5" font-family="Arial,sans-serif" font-size="16" fill="#23343B">Nem megfelelő mosószer vagy hab</text>
+<rect x="460" y="1162.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="1162.5" width="135.8" height="20" rx="10" fill="#D97706"/>
+<text x="723" y="1179.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">6/11</text>
+<text x="98" y="1237" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Gyenge víznyomás</text>
+<rect x="460" y="1221" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="1221" width="113.2" height="20" rx="10" fill="#D97706"/>
+<text x="723" y="1238" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="98" y="1295.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Nem működő porszívó</text>
+<rect x="460" y="1279.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="1279.5" width="113.2" height="20" rx="10" fill="#D97706"/>
+<text x="723" y="1296.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="98" y="1354" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Hibás fizetőautomata</text>
+<rect x="460" y="1338" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="1338" width="90.5" height="20" rx="10" fill="#D97706"/>
+<text x="723" y="1355" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">4/11</text>
+<text x="98" y="1412.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Nem megfelelő tisztaság</text>
+<rect x="460" y="1396.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="1396.5" width="67.9" height="20" rx="10" fill="#D97706"/>
+<text x="723" y="1413.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">3/11</text>
+<text x="98" y="1471" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Magas ár</text>
+<rect x="460" y="1455" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="1455" width="67.9" height="20" rx="10" fill="#D97706"/>
+<text x="723" y="1472" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">3/11</text>
+<text x="98" y="1529.5" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Rosszul működő habkefe</text>
+<rect x="460" y="1513.5" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="460" y="1513.5" width="45.3" height="20" rx="10" fill="#D97706"/>
+<text x="723" y="1530.5" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">2/11</text>
+<rect x="813" y="980" width="717" height="610" rx="18" fill="#FFFFFF" stroke="#DCE5E7"/>
+<text x="841" y="1026" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#314650">4. Milyen alkalmazásfunkciók hasznosak?</text>
+<text x="841" y="1056" font-family="Arial,sans-serif" font-size="16" fill="#60747C">Több válasz is megjelölhető · 18. kérdés</text>
+<text x="841" y="1120" font-family="Arial,sans-serif" font-size="16" fill="#23343B">Ár- és szolgáltatás-összehasonlítás</text>
+<rect x="1203" y="1104" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="1104" width="158.5" height="20" rx="10" fill="#20B7B0"/>
+<text x="1466" y="1121" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">7/11</text>
+<text x="841" y="1198" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Várakozási idő megtekintése</text>
+<rect x="1203" y="1182" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="1182" width="135.8" height="20" rx="10" fill="#20B7B0"/>
+<text x="1466" y="1199" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">6/11</text>
+<text x="841" y="1276" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Aktuális állapotjelzések</text>
+<rect x="1203" y="1260" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="1260" width="113.2" height="20" rx="10" fill="#20B7B0"/>
+<text x="1466" y="1277" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="841" y="1354" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Térképes keresés</text>
+<rect x="1203" y="1338" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="1338" width="113.2" height="20" rx="10" fill="#20B7B0"/>
+<text x="1466" y="1355" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="841" y="1432" font-family="Arial,sans-serif" font-size="16" fill="#23343B">Részletes felszereltségi adatok</text>
+<rect x="1203" y="1416" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="1416" width="113.2" height="20" rx="10" fill="#20B7B0"/>
+<text x="1466" y="1433" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="841" y="1510" font-family="Arial,sans-serif" font-size="18" fill="#23343B">Felhasználói értékelések</text>
+<rect x="1203" y="1494" width="249" height="20" rx="10" fill="#EDF2F3"/>
+<rect x="1203" y="1494" width="113.2" height="20" rx="10" fill="#20B7B0"/>
+<text x="1466" y="1511" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314650">5/11</text>
+<text x="70" y="1625" font-family="Arial,sans-serif" font-size="15" fill="#60747C">Forrás: Autómosó-használati szokások – UX-kutatás, Google Forms CSV-export. A diagramok a válaszadók számát mutatják, nem reprezentatív becslést.</text>
+</svg>
