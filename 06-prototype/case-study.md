@@ -3,7 +3,7 @@
 **Hallgató:** Szűcs Vivien  
 **Kurzus:** UX Design Studies I. · METU Média Design  
 **Termék:** reszponzív webalkalmazás, mobilhasználatra optimalizálva  
-**Státusz:** koncepció- és felületterv; a kvalitatív interjúk, Figma-exportok és felhasználói tesztek még hiányoznak.
+**Státusz:** előzetes koncepció- és felületterv; a kvalitatív interjúk, a végleges Figma-exportok és a felhasználói tesztek még hiányoznak.
 
 ## 1. A probléma
 
@@ -29,7 +29,15 @@ A hiányzó adatot nem helyettesítjük becsléssel. A közösségi jelzésekhez
 
 ## 6. Prototípus
 
-Az első bemutató prototípus nyolc fő képernyőcsoportot szemléltet: keresés, találatok, adatlap, összehasonlítás, aktuális állapot, értékelések, értékelés beküldése, profil. A HTML-előnézet helyben fut, és nem kapcsolódik backendhez vagy élő térképszolgáltatáshoz. A végleges, kattintható Figma-prototípus még összeállítandó a megadott Figma-tervfájlban.
+Az első bemutató prototípus nyolc fő képernyőcsoportot szemléltet: keresés, találatok, adatlap, összehasonlítás, aktuális állapot, értékelések, értékelés beküldése, profil. A helyi HTML-előnézet mintahelyszíneket használ, nem kapcsolódik backendhez vagy élő térképszolgáltatáshoz, és nem helyettesíti a végleges, kattintható Figma-prototípust. A Figma-prototípus még összeállítandó a megadott tervfájlban; a GitHubon jelenleg a képernyőképek és ez az előzetes dokumentáció szerepelnek.
+
+## 6/A. Előzetes vizuális mellékletek
+
+- [Asztali HTML-előnézet képernyőképe](img/automoso-check-desktop.png)
+- [Mobil HTML-előnézet képernyőképe](img/automoso-check-mobil.png)
+- [Előzetes esettanulmány PDF](case-study.pdf)
+
+A PDF és a képernyőképek a fejlesztési állapotot dokumentálják; nem jelentenek befejezett Figma-prototípust vagy tesztelt terméket.
 
 ## 7. Heurisztikus ellenőrzés
 
