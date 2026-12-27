@@ -46,7 +46,7 @@ A hosszú várakozást 8 válaszadó jelölte meg. Nem megfelelő mosószerrel v
 
 ### Az alkalmazástól várt funkciók
 
-Az ár- és szolgáltatás-összehasonlítást 7 válaszadó tartja hasznosnak. A várakozási idő megtekintését 6-an, a térképes keresést és a felhasználói értékeléseket 6-6-an, a részletes felszereltségi adatokat és az aktuális állapotjelzéseket 5-5-en választották.
+Az ár- és szolgáltatás-összehasonlítást 7 válaszadó tartja hasznosnak. A várakozási idő megtekintését 6-an, a térképes keresést, a felhasználói értékeléseket, a részletes felszereltségi adatokat és az aktuális állapotjelzéseket 5-5-en választották.
 
 ### A meleg víz szerepe
 
@@ -58,11 +58,11 @@ Az alábbi két idézet a kérdőív utolsó, szabad szöveges kérdésére adot
 
 > „A porszivók gyakran egyikben sem működnek vagy ha igen harmatgyengén”
 >
-> — 2. kérdőívválasz
+> — K02 (2. kérdőívválasz)
 
 > „Legtöbb önkiszolgáló, kézi autómosóban saját vegyszert és saját eszközt ház szabály szerint nem lehet használni.”
 >
-> — 10. kérdőívválasz
+> — K10 (10. kérdőívválasz)
 
 Ezek kérdőíves megjegyzések, nem interjúidézetek.
 
