@@ -10,24 +10,24 @@ Az Autómosó Check célja, hogy a felhasználók egyetlen felületen találhass
 
 Az alkalmazás különös hangsúlyt helyez az önkiszolgáló, magasnyomású autómosók felszereltségére, mosási programjaira, fizetési lehetőségeire, áraira és aktuális működési állapotára.
 
-A koncepciót a 2026. december 26-án exportált, 11 anonim választ tartalmazó kérdőív eredményei alapján pontosítottam.
+A koncepciót a Google Forms 2026. december 27-én megosztott, 13 válaszos Összegzés-nézetének eredményei alapján pontosítottam.
 
 ## 2. Kutatási alapok és tervezési szempontok
 
 | Kutatási eredmény | Válaszadók |
 |---|---:|
-| Önkiszolgáló, magasnyomású autómosót használ | 10/11 |
-| Fontosnak tartja a mosási minőséget | 7/11 |
-| Fontosnak tartja a rövid várakozást | 7/11 |
-| Szeretné látni az autómosó felszereltségét | 7/11 |
-| Szeretné látni az aktuális várakozási időt | 7/11 |
-| Hasznosnak tartja az ár- és szolgáltatás-összehasonlítást | 7/11 |
-| Szeretné látni az aktuális hibajelzéseket | 5/11 |
-| Hasznosnak tartja a térképes keresést | 5/11 |
-| Hasznosnak tartja a felhasználói értékeléseket | 5/11 |
-| Készpénz és kártya együttes elfogadását részesíti előnyben | 9/11 |
-| Fontos vagy nagyon fontos számára a meleg víz | 8/11 |
-| Fontosnak tartja a fizetési lehetőségek feltüntetését | 5/11 |
+| Önkiszolgáló, magasnyomású autómosót használ | 12/13 |
+| Fontosnak tartja a mosási minőséget | 9/13 |
+| Fontosnak tartja a rövid várakozást | 7/13 |
+| Szeretné látni az autómosó felszereltségét | 8/13 |
+| Szeretné látni az aktuális várakozási időt | 7/13 |
+| Hasznosnak tartja az ár- és szolgáltatás-összehasonlítást | 8/13 |
+| Szeretné látni az aktuális hibajelzéseket | 6/13 |
+| Hasznosnak tartja a térképes keresést | 7/13 |
+| Hasznosnak tartja a felhasználói értékeléseket | 6/13 |
+| Készpénz és kártya együttes elfogadását részesíti előnyben | 9/13 |
+| Fontos vagy nagyon fontos számára a meleg víz | 10/13 |
+| Fontosnak tartja a fizetési lehetőségek feltüntetését | 5/13 |
 
 ### Tervezési alapelvek
 
@@ -333,7 +333,7 @@ A valós idejű várakozási adatok és berendezésállapotok automatikus biztos
 - `03-define/insights.md`
 - `04-structure/concept.md`
 
-**Kutatási forrás:** Autómosó-használati szokások – Google Forms, 11 anonim válasz, 2026. december 26-i export.
+**Kutatási forrás:** Autómosó-használati szokások – Google Forms, 13 válaszos Összegzés-nézet, 2026. december 27-én megosztott képernyőképek.
 
 
 ## 10. Fő user flow – autómosó keresése és összehasonlítása
