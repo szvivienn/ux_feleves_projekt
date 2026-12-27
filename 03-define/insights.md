@@ -11,6 +11,8 @@ Az insightok az „Autómosó-használati szokások – UX-kutatás” című Go
 **Adatforrás:** Google Forms CSV-export  
 **Válaszadók száma:** 11
 
+**Kódolási megjegyzés:** Az anonim kérdőív válaszai legfeljebb K01–K11 sorszámmal különböztethetők meg. Ezek nem az interjúk P1–P5 résztvevői kódjai, és nem alakíthatók át interjúidézetekké vagy személyalapú megfigyelésekké.
+
 A kis elemszámú minta nem reprezentatív, ezért az eredményeket a résztvevők tapasztalatainak és igényeinek előzetes feltárására használom.
 
 ## 1. insight – Az autómosók összehasonlíthatósága
