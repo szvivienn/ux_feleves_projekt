@@ -330,3 +330,59 @@ A valós idejű várakozási adatok és berendezésállapotok automatikus biztos
 - `04-structure/concept.md`
 
 **Kutatási forrás:** Autómosó-használati szokások – Google Forms, 11 anonim válasz, 2026. december 26-i export.
+
+
+## 10. Fő user flow – autómosó keresése és összehasonlítása
+
+**Fő feladat:** a felhasználó találjon egy számára megfelelő autómosót a megadott környéken, ellenőrizze a szükséges adatokat, hasonlítsa össze a lehetőségeket, majd nyissa meg az útvonalat.
+
+A folyamat a projekt fő felhasználói feladatára épül. A nyilak melletti feliratok minden esetben a felhasználó vagy a rendszer műveletét nevezik meg.
+
+```mermaid
+flowchart TD
+    A["Kezdés: Keresés képernyő"] -->|"Hely megadása vagy aktuális hely használata"| B["Betöltés: keresési kérés"]
+    B -->|"Találatok érkeznek"| C["Sikeres találati lista és térkép"]
+    B -->|"Nincs találat a keresésre"| D["Üres állapot: nincs megfelelő autómosó"]
+    B -->|"Hálózati vagy helymeghatározási hiba"| E["Hibaállapot: a keresés nem sikerült"]
+    D -->|"Hely módosítása vagy szűrők törlése"| A
+    E -->|"Újrapróbálás vagy cím kézi megadása"| A
+    C -->|"Találat kiválasztása"| F["Autómosó adatlapja"]
+    F -->|"Másik hely kiválasztása / hozzáadás"| C
+    F -->|"Összehasonlítás indítása"| G["Autómosók összehasonlítása"]
+    G -->|"Megfelelő hely kiválasztása"| H["Kiválasztott autómosó"]
+    H -->|"Útvonal megnyitása külső navigációban"| I["Siker: külső útvonaltervezés megnyílik"]
+```
+
+### Állapotok és visszacsatolások
+
+- **Betöltés:** keresési kérés folyamatban; a térkép és a lista helyén betöltési visszajelzés jelenik meg.
+- **Üres állapot:** nincs a feltételeknek megfelelő találat; a felhasználó módosíthatja a helyet vagy törölheti a szűrőket.
+- **Hibaállapot:** a keresési kérés vagy helymeghatározás sikertelen; újrapróbálás és kézi helymegadás érhető el.
+- **Sikerállapot:** találati lista betöltve, adatlap megnyitható, majd a külső navigáció elindítható.
+
+## 11. Figma 03 Wireframes – javasolt 8 frame
+
+A tanári 6–8 frame követelményhez az alábbi nyolc képernyő illeszkedik a fenti flow-hoz:
+
+| Frame | Képernyő | Fő tartalom és cselekvés |
+|---:|---|---|
+| 01 | Keresés – alapállapot | Helymező, aktuális hely használata, keresés indítása. |
+| 02 | Betöltés | Térkép- és találatkártya-vázlatok, folyamatjelzés. |
+| 03 | Találatok | Térkép, lista, szűrők, távolság, fő adatok, adatlapnyitás. |
+| 04 | Üres állapot | Nincs találat, keresés módosítása és szűrők törlése. |
+| 05 | Hibaállapot | Hiba oka, újrapróbálás, kézi helymegadás. |
+| 06 | Autómosó adatlapja | Felszereltség, programok, árak, fizetési módok, frissítési idő. |
+| 07 | Összehasonlítás | Kiválasztott mosók egymás melletti, azonos szempontú adatai. |
+| 08 | Sikeres kiválasztás | Kiválasztott hely rövid összegzése és külső útvonaltervezés indítása. |
+
+**Fontos:** ez a lista a Figma-drótvázak tartalmi specifikációja. A tényleges 6–8 Figma frame-et, Auto Layoutot és a `04-structure/img/wireframes.png` exportot külön el kell készíteni; a Markdown-táblázat nem helyettesíti a Figma-fájlt.
+
+## 12. Exportok és ellenőrzőpontok
+
+A 4. lépés csak akkor jelölhető késznek, ha az alábbi vizuális anyagok ténylegesen elkészültek és feltöltésre kerültek:
+
+- `04-structure/img/crazy8s.jpg` – a nyolc saját vázlat fotója.
+- `04-structure/img/user-flow.png` – a FigJam user flow exportja, minden szükséges állapottal és feliratozott nyíllal.
+- `04-structure/img/wireframes.png` – a Figma 03 Wireframes oldal 6–8 frame-jének exportja.
+
+A jelenlegi repository-ban ezek az exportok még nem szerepelnek.
