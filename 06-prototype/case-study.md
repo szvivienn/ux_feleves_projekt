@@ -11,7 +11,7 @@ Az autómosót választó autósoknak gyakran több, különböző helyen talál
 
 ## 2. Kutatási alap
 
-A 2026. december 26-án exportált anonim kérdőívet 11 fő töltötte ki. A mintában 10 válaszadó használt önkiszolgáló, magasnyomású autómosót; 8 fő jelölt hosszú várakozással kapcsolatos tapasztalatot; a felszereltség és az aktuális várakozási idő előzetes megismerését 7–7 fő választotta. A minta nem reprezentatív. A kvalitatív interjúk még nem készültek el.
+A Google Forms 2026. december 27-én megosztott Összegzés-nézete 13 választ mutat. A diagramok alapján 12 válaszadó használ önkiszolgáló, magasnyomású autómosót; 9 fő jelölt hosszú várakozással kapcsolatos tapasztalatot; a felszereltséget 8, az aktuális várakozási időt 7 fő szeretné előre látni. A minta nem reprezentatív. A kutatás a kurzus oktatójával egyeztetett kérdőíves módszerrel készült, személyes interjúk helyett.
 
 ## 3. Termékcél
 
