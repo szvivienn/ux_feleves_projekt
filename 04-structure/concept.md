@@ -160,6 +160,19 @@ A koncepció alapján a következő feladatok következnek:
 
 **A cél:** egy olyan reszponzív webalkalmazás kialakítása, amely az autómosók keresését és összehasonlítását konkrét, könnyen értelmezhető szolgáltatási és működési információkkal teszi egyszerűbbé.
 
+## 10. Vizuális és interakciós irány
+
+A vizuális rendszer a `01-idea/references.md` fájlban összegyűjtött referenciákból indul ki:
+
+- **Alaphangulat:** letisztult, térképközpontú, modern felület; sötétkék és grafit tónusokkal.
+- **Kiemelés:** egyetlen élénk akcentusszín a fő műveletekhez és az aktív állapotokhoz; a szín ne legyen önmagában az információ hordozója.
+- **Tartalmi felületek:** jól elkülönülő, olvasható kártyák; rövid címek, egyszerű magyar megfogalmazás és következetes ikonhasználat.
+- **Hierarchia:** képernyőnként egy elsődleges művelet; a másodlagos lehetőségek ne versenyezzenek a fő feladattal.
+- **Állapotjelzés:** a működő, hibás, ismeretlen vagy elavult állapotot szöveges címke és ikon is jelezze, ne kizárólag szín.
+- **Olvashatóság:** a térkép vizuális háttere ne csökkentse a kártyák és a szövegek kontrasztját.
+
+A konkrét színértékek, betűstílusok és komponensvariánsok a tanári követelmény szerinti UI kitben készülnek el. A hat színstílust és az öt szövegstílust kontrasztellenőrzés után kell rögzíteni; a jelen dokumentum tervezési irányt ad, nem helyettesíti a Figma UI kitet.
+
 ---
 
 **Kapcsolódó dokumentumok:**
