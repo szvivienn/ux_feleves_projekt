@@ -1,7 +1,7 @@
 # UI review – Autómosó Check
 
 **Projektlépés:** 5. Felület  
-**Állapot:** első, önálló heurisztikus ellenőrzés az AI-val támogatott UI-munkaváltozatok és a helyi HTML-előnézet alapján. A vizuális képek nem Figma-exportok; felhasználói teszt még nem történt.
+**Állapot:** első, önálló heurisztikus ellenőrzés az előzetes UI-munkaváltozatok és a helyi HTML-előnézet alapján. A vizuális képek nem Figma-exportok; felhasználói teszt még nem történt.
 
 ## Kapcsolódó vizuális munkaváltozatok
 
