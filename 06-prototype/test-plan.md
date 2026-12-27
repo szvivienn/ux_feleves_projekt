@@ -2,7 +2,7 @@
 
 **Projektlépés:** 6. Prototípus és teszt  
 **Állapot:** tesztterv elkészült; tényleges tesztelés még nem történt.  
-**Tesztelt artefaktum:** az első kattintható HTML-előnézet és később a Figma-prototípus.
+**Tervezett tesztartefaktum:** első körben a helyi HTML-előnézet, majd a végleges Figma-prototípus. A HTML-előnézet csak mintafunkciókat és demo adatokat mutat; tényleges tesztelés egyik változattal sem történt.
 
 ## Cél
 
