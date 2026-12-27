@@ -34,17 +34,17 @@
     </tr>
     <tr>
       <td><strong>Figma tervfájl:</strong></td>
-      <td>A 2. lépés során készül el, a linket később frissítem.</td>
+      <td><a href="https://www.figma.com/design/DngnPRv3WdR38sRHnnX31a/Untitled?t=T1eRs2374mtOHsdG-0">Autómosó Check – Figma tervfájl</a></td>
     </tr>
     <tr>
       <td><strong>FigJam kutatási tábla:</strong></td>
       <td>
-        <a href="https://www.figma.com/board/YF9kSnKt8D0Uk1eJ3sJdbx/ux-research-szucs-vivien?node-id=0-1&t=5VfoTx4erhDXEHV-1">Autómosó Check – FigJam</a>
+        <a href="https://www.figma.com/board/YF9kSnKt08DoUK1e3jSdbx/ux-research-szucs-vivien?node-id=0-1&amp;p=f&amp;t=T1eRs2374mtOHsdG-0">Autómosó Check – FigJam</a>
       </td>
     </tr>
     <tr>
       <td><strong>Prototípus:</strong></td>
-      <td>A 6. lépés során készül el.</td>
+      <td>A kattintható prototípus a 6. lépésben készül el a fenti Figma-tervfájlban.</td>
     </tr>
   </tbody>
 </table>
@@ -98,4 +98,4 @@
 
 ### AI-használat
 
-> **ChatGPT Go:** A projektötlet, a referencia- és benchmarkdokumentáció, valamint a kutatási eredmények előzetes összegzésének és a Markdown-fájlok szerkesztésének támogatására használtam. A kérdőív számait az eredeti CSV-export alapján ellenőriztem. Az AI által javasolt szövegeket a projekt koncepciójához igazítottam és ellenőriztem. Valódi interjúkat, résztvevői idézeteket, megfigyeléseket vagy FigJam/Figma-exportokat nem generáltam; ezek csak tényleges kutatás és tervezőmunka után kerülhetnek a projektbe.
+> **ChatGPT Go:** A projektötlet, a referencia- és benchmarkdokumentáció, a kutatási eredmények előzetes összegzése, valamint a meglévő Markdown-fájlok ellenőrzése és szerkesztése során használtam. A kérdőív számait az eredeti CSV-export alapján ellenőriztem. Az AI által javasolt szövegeket a projekt koncepciójához igazítottam. Valódi interjúkat, résztvevői idézeteket, megfigyeléseket vagy FigJam/Figma-exportokat nem generáltam; ezeket tényleges kutatás és tervezőmunka alapján kell elkészíteni.
