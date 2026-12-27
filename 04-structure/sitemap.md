@@ -1,23 +1,18 @@
-
 # Oldaltérkép – Autómosó Check
 
 **Projektlépés:** 4. Struktúra  
 **Platform:** Reszponzív webalkalmazás, mobilhasználatra optimalizálva  
-**Állapot:** Kutatási eredmények alapján pontosított MVP-struktúra
+**Állapot:** 8 fő képernyőre rendezett MVP-oldaltérkép
 
 ## 1. Az alkalmazás célja
 
-Az Autómosó Check célja, hogy a felhasználók egyetlen felületen találhassák meg, hasonlíthassák össze és értékelhessék a környékükön található autómosókat.
+Az Autómosó Check célja, hogy a felhasználók egyetlen felületen találhassák meg és hasonlíthassák össze a környékükön található autómosókat.
 
-Az alkalmazás különös hangsúlyt helyez az önkiszolgáló, magasnyomású autómosókra, azok felszereltségére, mosási programjaira, fizetési lehetőségeire és aktuális működési állapotára.
+Az alkalmazás különös hangsúlyt helyez az önkiszolgáló, magasnyomású autómosók felszereltségére, mosási programjaira, fizetési lehetőségeire, áraira és aktuális működési állapotára.
 
-A felhasználók térképes és listás kereséssel találhatják meg a megfelelő autómosót, majd az árak, szolgáltatások, várakozási idő és más felhasználók visszajelzései alapján hasonlíthatják össze a lehetőségeket.
-
-A koncepciót a 2026. december 26-án exportált kérdőív 11 válasza alapján pontosítottam.
+A koncepciót a 2026. december 26-án exportált, 11 anonim választ tartalmazó kérdőív eredményei alapján pontosítottam.
 
 ## 2. Kutatási alapok és tervezési szempontok
-
-A kérdőív alapján az alábbi igények kaptak kiemelt figyelmet:
 
 | Kutatási eredmény | Válaszadók |
 |---|---:|
@@ -30,38 +25,31 @@ A kérdőív alapján az alábbi igények kaptak kiemelt figyelmet:
 | Szeretné látni az aktuális hibajelzéseket | 5/11 |
 | Fontosnak tartja a fizetési lehetőségek feltüntetését | 5/11 |
 
-### A tervezés alapelvei
+### Tervezési alapelvek
 
 1. **Szabad böngészés:** az autómosók keresése, adatlapjainak megtekintése és az értékelések olvasása regisztráció nélkül is elérhető.
-
-2. **Összehasonlíthatóság:** az árak, szolgáltatások, felszereltség és aktuális állapot áttekinthető módon hasonlítható össze.
-
-3. **Aktuális információk:** a várakozási idő és a berendezések működési állapota mellett a jelzés időpontja is jelenjen meg.
-
+2. **Összehasonlíthatóság:** a felszereltség, árak, szolgáltatások és fizetési lehetőségek egységes szempontok szerint jelenjenek meg.
+3. **Frissesség:** az aktuális állapot- és várakozási jelzések mellett látható legyen azok beküldési vagy frissítési időpontja.
 4. **Mobilközpontú kialakítás:** a keresési és kiválasztási folyamat telefonon is egyszerűen használható legyen.
-
-5. **Megbízható tájékoztatás:** a felhasználói jelzések és értékelések mellett az információk frissessége is legyen látható.
-
-6. **Adatvédelem:** a felhasználó e-mail-címe nem jelenik meg nyilvánosan. Az értékeléseknél a megjelenített felhasználónév látható.
-
+5. **Megbízható tájékoztatás:** a hiányzó vagy elavult adat ne jelenjen meg aktuális, ellenőrzött információként.
+6. **Adatvédelem:** a felhasználó e-mail-címe nem jelenik meg nyilvánosan; a visszajelzéseknél a megjelenített felhasználónév látható.
 7. **Alkalmazástelepítés nélkül:** a szolgáltatás böngészőből, reszponzív webalkalmazásként használható.
 
-## 3. Fő navigáció
+## 3. Navigációs minta
 
-A fő navigáció az alábbi elemekből áll:
+**Választott minta:** három fő navigációs pontból álló, mobilon alsó navigációként, asztali nézetben felső menüként megjelenő navigáció.
 
-- **Keresés:** autómosók térképes és listás keresése.
+- **Keresés:** kereső, térkép, találatok és szűrés.
 - **Összehasonlítás:** a kiválasztott autómosók adatainak egymás melletti megjelenítése.
-- **Bejelentkezés / Regisztráció:** a vendégfelhasználók számára, amikor saját értékelést szeretnének beküldeni.
-- **Profil:** kizárólag bejelentkezett felhasználók számára.
+- **Profil:** bejelentkezés, regisztráció és saját értékelések kezelése.
 
-Mobilon a navigáció egyszerű és könnyen elérhető legyen.
+Az autómosó adatlapja, az értékelések és az értékelés beküldése a keresési folyamatból nyitható meg. A szűrés külön oldal helyett a keresési találatokhoz kapcsolódó panelként működik.
 
-Asztali nézetben a fő navigáció felső menüsorban jelenjen meg.
-
-A települési rangsor nem része az első MVP fő navigációjának. Későbbi fejlesztési lehetőségként megtartható.
+**Indoklás:** a projekt fő feladata az autómosók megtalálása és összehasonlítása, ezért a keresés kapja a legfontosabb navigációs szerepet. A három fő pont kevés választási lehetőséget mutat, mobilon könnyen elérhető, a részletes funkciók pedig a fő feladatból kiindulva nyithatók meg.
 
 ## 4. Képernyők és funkcióik
+
+Az MVP nyolc fő képernyőcsoportból áll. A bejelentkezés, regisztráció és jelszó-visszaállítás külön állapotként, a fiókfolyamaton belül jelenik meg; nem növeli a fő képernyőcsoportok számát.
 
 ### 01 – Keresés és felfedezés
 
@@ -70,156 +58,104 @@ A települési rangsor nem része az első MVP fő navigációjának. Későbbi 
 **Tartalom:**
 - Keresőmező település, cím vagy hely megadásához.
 - Aktuális helymeghatározás lehetősége.
-- Térképes megjelenítés.
-- Közeli autómosók jelölése a térképen.
+- Térképes megjelenítés és autómosó-jelölők.
+- Közeli autómosók rövid előnézete.
 - Találati lista rövid információkkal.
-- Az autómosók összesített értékelése.
-- Fontosabb szolgáltatások és működési jelzések.
-- Szűrés és összehasonlítás elérhetősége.
 
 **Műveletek:**
-- Keresés indítása.
+- Hely megadása és keresés indítása.
 - Aktuális helyzet használata.
-- Térképes és listás megjelenítés közötti váltás.
-- Szűrési feltételek megnyitása.
-- Autómosó kiválasztása.
+- Térképes és listás nézet közötti váltás.
+- Szűrési panel megnyitása.
+- Autómosó adatlapjának megnyitása.
 - Autómosó hozzáadása az összehasonlításhoz.
 
-### 02 – Szűrés és rendezés
+### 02 – Találatok, szűrés és rendezés
 
-**Cél:** a felhasználó saját igényeinek megfelelő autómosókat találhasson.
+**Cél:** a felhasználó a saját igényeinek megfelelő autómosókat találhassa meg és tekintse át.
 
-**Autómosó típusa:**
-- Önkiszolgáló, magasnyomású autómosó.
-- Kézi autómosó.
-- Automata, gépi autómosó.
+**Tartalom:**
+- Autómosók neve, címe és távolsága.
+- Autómosó típusa.
+- Fontosabb szolgáltatások és felszereltség.
+- Elérhető fizetési lehetőségek.
+- Összesített értékelés és értékelésszám.
+- Aktuális működési jelzés, ha van friss adat.
+- Várakozási információ, ha rendelkezésre áll.
 
-**Felszereltség és szolgáltatások:**
-- Magasnyomású mosó.
-- Aktív hab.
-- Habkefe.
-- Öblítőprogram.
-- Viaszprogram.
-- Foltmentes öblítés.
-- Alvázmosás.
-- Porszívó.
-- Gumiszőnyeg-tisztító.
-- Meleg vizes mosás.
-- Hideg vizes mosás.
+**Szűrési feltételek:**
+- Autómosó típusa: önkiszolgáló, kézi vagy automata.
+- Felszereltség és programok: magasnyomású mosó, aktív hab, habkefe, öblítés, viasz, foltmentes öblítés, alvázmosás, porszívó, gumiszőnyeg-tisztító.
+- Meleg vagy hideg víz elérhetősége.
+- Fizetési módok: készpénz, bankkártya és egyéb feltüntetett lehetőségek.
+- Ár és aktuális működési állapot, amennyiben az adat rendelkezésre áll.
 
-**Fizetési lehetőségek:**
-- Készpénz.
-- Bankkártya.
-- Egyéb elérhető fizetési módok.
-
-**Egyéb szűrési feltételek:**
-- Aktuális működési állapot.
-- Elérhető várakozási időre vonatkozó információ.
-- Árak és szolgáltatások.
-
-**Rendezési lehetőségek:**
+**Rendezés:**
 - Távolság szerint.
-- Ár szerint, amennyiben az adatok rendelkezésre állnak.
+- Ár szerint, ha az áradatok elérhetők.
 - Értékelés szerint.
 
 **Műveletek:**
-- Szűrési feltételek kiválasztása.
-- Szűrés alkalmazása.
-- Feltételek törlése.
+- Szűrők kiválasztása és alkalmazása.
+- Szűrők törlése.
 - Rendezési mód kiválasztása.
-
-### 03 – Találati lista
-
-**Cél:** a keresési feltételeknek megfelelő autómosók gyors áttekintése.
-
-**Tartalom:**
-- Autómosók neve.
-- Cím és település.
-- Távolság.
-- Autómosó típusa.
-- Összesített értékelés és értékelések száma.
-- Fontosabb szolgáltatások és felszereltség.
-- Elérhető fizetési lehetőségek.
-- Aktuális működési állapot.
-- Várakozási időre vonatkozó információ, ha rendelkezésre áll.
-
-**Műveletek:**
-- Találatok áttekintése.
-- Rendezés módosítása.
-- Térképes és listás nézet közötti váltás.
 - Autómosó adatlapjának megnyitása.
 - Autómosó hozzáadása az összehasonlításhoz.
 
-### 04 – Autómosók összehasonlítása
+### 03 – Autómosók összehasonlítása
 
-**Cél:** a felhasználó több autómosó szolgáltatásait, felszereltségét és árait közvetlenül összehasonlíthassa.
+**Cél:** több autómosó szolgáltatásainak, felszereltségének és árainak közvetlen összehasonlítása.
 
 **Tartalom:**
 - Kiválasztott autómosók neve és helyszíne.
-- Távolság.
-- Autómosó típusa.
-- Elérhető mosási programok.
-- Felszereltség.
+- Távolság és autómosó-típus.
+- Elérhető mosási programok és felszereltség.
 - Meleg és hideg víz elérhetősége.
 - Fizetési lehetőségek.
-- Programonkénti árak, amennyiben rendelkezésre állnak.
-- Aktuális működési állapot.
-- Várakozási időre vonatkozó adatok.
+- Programonkénti árak, ha rendelkezésre állnak.
+- Aktuális működési állapot és várakozási információ.
 - Összesített értékelés.
 
 **Műveletek:**
-- Autómosók kiválasztása az összehasonlításhoz.
-- Kiválasztott helyszínek eltávolítása.
+- Autómosók hozzáadása vagy eltávolítása az összehasonlításból.
 - Adatok egymás melletti áttekintése.
-- Autómosó adatlapjának megnyitása.
+- Részletes adatlap megnyitása.
 
 Az ismeretlen vagy nem elérhető adatok egyértelműen legyenek jelölve. A rendszer ne jelenítsen meg becsült árat vagy várakozási időt igazolt aktuális adatként.
 
-### 05 – Autómosó adatlapja
+### 04 – Autómosó adatlapja
 
 **Cél:** egy adott autómosó részletes információinak bemutatása.
 
 **Tartalom:**
-- Autómosó neve.
-- Cím és pontos helyszín.
-- Távolság.
-- Nyitvatartás.
+- Név, cím, távolság és nyitvatartás.
 - Autómosó típusa.
-- Elérhető szolgáltatások.
-- Felszereltség és mosási programok.
-- Meleg és hideg víz elérhetősége.
-- Fizetési lehetőségek.
+- Elérhető szolgáltatások és mosási programok.
+- Felszereltség és fizetési lehetőségek.
 - Programonkénti árak, ha rendelkezésre állnak.
-- Aktuális működési állapot.
-- Várakozási időre vonatkozó információ.
-- Információk utolsó frissítési időpontja.
-- Összesített értékelés.
-- Felhasználói vélemények.
+- Aktuális működési összefoglaló.
+- Várakozási információ és utolsó frissítési időpont.
+- Összesített értékelés és a legutóbbi vélemények.
 
 **Műveletek:**
-- Adatok és szolgáltatások megtekintése.
-- Értékelések megnyitása.
-- Aktuális hibajelzés megtekintése.
-- Várakozási idő megtekintése.
-- Saját állapotjelzés beküldése.
-- Autómosó összehasonlításba helyezése.
+- Adatok és szolgáltatások áttekintése.
+- Aktuális állapot részleteinek megnyitása.
+- Értékelések megtekintése.
+- Összehasonlításba helyezés.
 - Útvonal megnyitása külső navigációs szolgáltatásban.
-- Új értékelés kezdeményezése.
+- Értékelés beküldésének kezdeményezése.
 
-### 06 – Aktuális állapot és hibajelzés
+### 05 – Aktuális állapot és hibajelzés
 
-**Cél:** a felhasználó tájékozódhasson az autómosó aktuális működéséről, illetve jelezhesse a tapasztalt problémákat.
+**Cél:** a felhasználó tájékozódhasson a berendezések aktuális működéséről, illetve jelezhesse a tapasztalt problémákat.
 
 **Tartalom:**
-- Berendezések működési állapota.
 - Magasnyomású mosó állapota.
-- Aktív hab és egyéb programok elérhetősége.
-- Porszívó működési állapota.
-- Fizetőautomata működési állapota.
+- Aktív hab és más programok elérhetősége.
+- Porszívó és fizetőautomata működési állapota.
 - Egyéb hibák és üzemzavarok.
-- Aktuális várakozási idő vagy várakozási kategória.
-- Jelzések beküldésének időpontja.
-- Utolsó frissítés időpontja.
+- Várakozási idő vagy várakozási kategória, ha van adat.
+- Jelzések beküldési és utolsó frissítési időpontja.
 
 **Műveletek:**
 - Működő vagy hibás berendezés jelzése.
@@ -227,21 +163,14 @@ Az ismeretlen vagy nem elérhető adatok egyértelműen legyenek jelölve. A ren
 - Várakozási helyzet jelzése.
 - Korábbi jelzések megtekintése.
 
-**Működés:**
+**Működés:** a közösségi jelzésekhez időbélyeg tartozik. Az elavult vagy nem ellenőrzött jelzés nem jelenhet meg biztos, jelenlegi állapotként. A valós idejű várakozási adatok biztosítása külön adatforrást és technikai megvalósítást igényel.
 
-Az állapotjelzések közösségi visszajelzésekből származhatnak. Minden jelzéshez tartozzon időbélyeg, hogy a felhasználó láthassa, mennyire aktuális az információ.
-
-Az elavult vagy nem ellenőrzött jelzés ne jelenjen meg biztos, jelenlegi állapotként.
-
-A valós idejű várakozási adatok rendelkezésre állása külön adatforrást és későbbi technikai megvalósítást igényel.
-
-### 07 – Értékelések
+### 06 – Értékelések
 
 **Cél:** az adott autómosóval kapcsolatos felhasználói tapasztalatok megismerése.
 
 **Tartalom:**
-- Összesített pontszám.
-- Értékelések száma.
+- Összesített pontszám és értékelésszám.
 - Kategóriánkénti pontszámok.
 - Felhasználói vélemények.
 - Értékelések dátuma.
@@ -257,239 +186,113 @@ A valós idejű várakozási adatok rendelkezésre állása külön adatforrást
 
 **Műveletek:**
 - Értékelések áttekintése.
-- Vélemények összehasonlítása.
+- Vélemények rendezése.
 - Új értékelés indítása.
 
-Az értékelések kiegészítő információként jelenjenek meg, ne helyettesítsék az autómosó konkrét szolgáltatási és működési adatait.
+Az értékelések kiegészítő információként jelenjenek meg; ne helyettesítsék a konkrét szolgáltatási és működési adatokat.
 
-### 08 – Értékelés beküldése
+### 07 – Értékelés beküldése
 
-**Cél:** a felhasználó saját tapasztalatainak megosztása egy adott autómosóról.
-
-**Elérhetőség:** bejelentkezett felhasználóknak.
+**Cél:** a felhasználó megoszthassa a saját tapasztalatát egy adott autómosóról.
 
 **Tartalom:**
 - Az értékelt autómosó neve.
 - Összesített pontszám.
 - Kategóriánkénti pontozási lehetőség.
 - Szöveges vélemény.
-- Értékelés beküldése.
+- Beküldés és visszalépés.
 
 **Műveletek:**
 - Pontszámok megadása.
 - Szöveges vélemény kitöltése.
 - Értékelés elküldése.
-- Visszalépés az autómosó adatlapjára.
 
-**Működés:**
+**Működés:** az értékelés beküldéséhez bejelentkezés szükséges. Vendégfelhasználó esetén a rendszer a fiók képernyőre irányítja; sikeres bejelentkezés vagy regisztráció után visszavezeti az eredeti értékelési folyamathoz. Az értékelés önkéntes, a keresés és az alapfunkciók használata nem függ tőle.
 
-Vendégfelhasználó esetén a rendszer felajánlja a bejelentkezést vagy a regisztrációt.
+### 08 – Fiók és profil
 
-Sikeres hitelesítés után a felhasználó visszakerül az eredetileg kiválasztott autómosó értékelési folyamatához.
+**Cél:** a felhasználói fiók létrehozása, elérése és a saját értékelések kezelése.
 
-Sikeres beküldés után visszajelzést kap, és az értékelés megjelenik az adott autómosó adatlapján.
-
-Az értékelés beküldése önkéntes, a keresés és az alkalmazás többi alapfunkciója nem függ tőle.
-
-### 09 – Bejelentkezés
-
-**Cél:** meglévő felhasználói fiók elérése.
-
-**Tartalom:**
-- E-mail-cím mező.
-- Jelszó mező.
-- Jelszó láthatóságának kapcsolója.
-- Bejelentkezés gomb.
-- Elfelejtett jelszó lehetősége.
-- Regisztrációhoz vezető hivatkozás.
+**Állapotok és tartalom:**
+- Bejelentkezés: e-mail-cím és jelszó.
+- Regisztráció: megjelenített név, e-mail-cím, jelszó, jelszó megerősítése és adatkezelési elfogadás.
+- Elfelejtett jelszó: e-mail-cím és visszaállítási folyamat.
+- Profil: megjelenített név, e-mail-cím és saját értékelések listája.
 
 **Műveletek:**
-- E-mail-cím és jelszó megadása.
-- Bejelentkezés.
-- Regisztráció megnyitása.
+- Bejelentkezés és regisztráció.
 - Jelszó-visszaállítás kezdeményezése.
-
-**Hibakezelés:**
-- Hibás e-mail-cím vagy jelszó.
-- Hiányzó kötelező mezők.
-- Sikertelen bejelentkezés visszajelzése.
-
-### 10 – Regisztráció
-
-**Cél:** új felhasználói fiók létrehozása.
-
-**Tartalom:**
-- Megjelenített felhasználónév.
-- E-mail-cím.
-- Jelszó.
-- Jelszó megerősítése.
-- Adatkezelési tájékoztató elfogadása.
-- Regisztráció gomb.
-- Bejelentkezéshez vezető hivatkozás.
-
-**Műveletek:**
-- Kötelező adatok kitöltése.
-- Jelszó megadása és megerősítése.
-- Adatkezelési feltételek elfogadása.
-- Regisztráció elküldése.
-
-**Hibakezelés:**
-- Már regisztrált e-mail-cím.
-- Nem megfelelő jelszó.
-- A két jelszó nem egyezik.
-- Hiányzó kötelező adatok.
-
-A regisztráció nem feltétele az alkalmazás böngészésének. A fiók elsősorban az értékelések beküldéséhez és a saját tartalmak kezeléséhez szükséges.
-
-### 11 – Elfelejtett jelszó
-
-**Cél:** hozzáférés helyreállítása elfelejtett jelszó esetén.
-
-**Tartalom:**
-- E-mail-cím mező.
-- Jelszó-visszaállítási kérés elküldése.
-- Visszalépés a bejelentkezéshez.
-
-**Műveletek:**
-- Regisztrált e-mail-cím megadása.
-- Visszaállítási kérés elküldése.
-- E-mailben érkező visszaállító hivatkozás megnyitása.
-- Új jelszó megadása és megerősítése.
-
-Sikeres jelszó-visszaállítás után a felhasználó visszatérhet a bejelentkezési oldalra.
-
-### 12 – Saját profil
-
-**Cél:** a bejelentkezett felhasználó saját fiókjának és értékeléseinek kezelése.
-
-**Tartalom:**
-- Megjelenített felhasználónév.
-- Regisztrált e-mail-cím.
-- Saját értékelések listája.
-- Korábban beküldött vélemények.
-- Fiókbeállítások.
-
-**Műveletek:**
-- Saját értékelések megtekintése.
-- Saját értékelés szerkesztése.
-- Saját értékelés törlése.
+- Saját értékelések megtekintése, szerkesztése és törlése.
 - Megjelenített név módosítása.
-- Jelszó megváltoztatásának kezdeményezése.
 - Kijelentkezés.
 
-Értékelés törlése előtt a rendszer megerősítést kér.
-
-A felhasználó e-mail-címe nem jelenik meg más felhasználók számára.
+**Hibakezelés:** a rendszer egyértelműen jelezze a hiányzó vagy hibás adatokat, a már regisztrált e-mail-címet és a sikertelen hitelesítést. Az e-mail-cím nem jelenik meg más felhasználók számára.
 
 ## 5. Fő felhasználói folyamatok
 
 ### A. Autómosó keresése és kiválasztása
 
-1. A felhasználó megnyitja az alkalmazást.
+1. A felhasználó megnyitja a keresést.
 2. Megadja a keresési helyet vagy engedélyezi a helymeghatározást.
 3. Megtekinti a térképes vagy listás találatokat.
 4. Szükség esetén szűrési feltételeket alkalmaz.
-5. Kiválaszt egy autómosót.
-6. Megnyitja az adatlapját.
-7. Ellenőrzi a felszereltséget, fizetési lehetőségeket, árakat és aktuális állapotot.
-8. Igény esetén külső navigációs alkalmazásban útvonalat indít.
+5. Kiválaszt egy autómosót, és megnyitja az adatlapját.
+6. Ellenőrzi a felszereltséget, fizetési lehetőségeket, árakat és aktuális állapotot.
+7. Igény esetén külső navigációs alkalmazásban útvonalat indít.
 
 ### B. Autómosók összehasonlítása
 
-1. A felhasználó keresést indít.
-2. Megtekinti a találati listát.
-3. Kiválasztja az összehasonlítani kívánt autómosókat.
-4. Megnyitja az összehasonlító nézetet.
-5. Egymás mellett áttekinti a szolgáltatásokat, felszereltséget, árakat és aktuális információkat.
-6. Kiválasztja a számára megfelelő autómosót.
-7. Megnyitja annak adatlapját.
+1. A felhasználó a találati listából több autómosót kiválaszt.
+2. Megnyitja az összehasonlító nézetet.
+3. Egymás mellett áttekinti a szolgáltatásokat, felszereltséget, árakat és aktuális információkat.
+4. Kiválasztja a számára megfelelő autómosót.
+5. Megnyitja annak adatlapját.
 
-### C. Aktuális állapot ellenőrzése
+### C. Aktuális állapot ellenőrzése és jelzése
 
-1. A felhasználó megnyitja egy autómosó adatlapját.
-2. Megtekinti a berendezések állapotát.
-3. Ellenőrzi a várakozási időre vonatkozó jelzéseket.
-4. Megnézi a jelzések időpontját.
-5. A helyszíni tapasztalata alapján szükség esetén új jelzést küld.
+1. A felhasználó megnyitja az autómosó adatlapját.
+2. Megtekinti a berendezések állapotát és a várakozási jelzést.
+3. Ellenőrzi az információ frissítési idejét.
+4. Helyszíni tapasztalat alapján szükség esetén új jelzést küld.
 
-### D. Értékelés beküldése vendégfelhasználóként
+### D. Értékelés beküldése és kezelése
 
-1. A felhasználó megnyitja egy autómosó adatlapját.
-2. Kiválasztja az értékelés beküldésének lehetőségét.
-3. A rendszer jelzi, hogy ehhez bejelentkezés szükséges.
-4. A felhasználó bejelentkezik vagy regisztrál.
-5. Sikeres hitelesítés után visszakerül az eredeti értékelési folyamathoz.
-6. Kitölti és elküldi az értékelést.
-7. A rendszer visszajelzést ad a sikeres beküldésről.
-
-### E. Saját értékelések kezelése
-
-1. A felhasználó bejelentkezik.
-2. Megnyitja a saját profilját.
-3. Kiválasztja a saját értékeléseit.
-4. Megnyit egy korábban beküldött véleményt.
-5. Szükség esetén szerkeszti vagy törli azt.
-6. Törlés esetén megerősíti a műveletet.
-
-### F. Elfelejtett jelszó visszaállítása
-
-1. A felhasználó megnyitja a bejelentkezési oldalt.
-2. Kiválasztja az elfelejtett jelszó lehetőséget.
-3. Megadja a regisztrált e-mail-címét.
-4. A rendszer visszaállító e-mailt küld.
-5. A felhasználó megnyitja a hivatkozást.
-6. Új jelszót állít be.
-7. Visszatérhet a bejelentkezési oldalra.
+1. A felhasználó elindítja az értékelés beküldését.
+2. Vendégként bejelentkezik vagy regisztrál.
+3. Megadja a pontszámokat és a szöveges véleményt.
+4. Elküldi az értékelést, és visszajelzést kap a sikeres beküldésről.
+5. Később a profiljában megtekintheti, szerkesztheti vagy törölheti a saját értékelését.
 
 ## 6. Felhasználói jogosultságok
 
-Az alkalmazás két alapvető felhasználói állapotot különböztet meg.
-
 ### Vendégfelhasználó
 
-Elérhető funkciók:
-- Autómosók keresése.
-- Térkép megtekintése.
-- Szűrés és rendezés.
-- Találati lista megtekintése.
-- Autómosók összehasonlítása.
-- Autómosók adatlapjainak megtekintése.
-- Felszereltség és árak áttekintése.
-- Aktuális állapotjelzések megtekintése.
-- Várakozási időre vonatkozó információk megtekintése.
+- Autómosók keresése, szűrése és összehasonlítása.
+- Adatlapok és aktuális állapotjelzések megtekintése.
 - Értékelések olvasása.
+- Külső navigáció indítása.
 
-Nem elérhető funkciók:
-- Új szöveges értékelés beküldése.
-- Saját profil kezelése.
-- Saját értékelések szerkesztése és törlése.
+A vendég nem küldhet be szöveges értékelést, és nem kezelhet saját profilt.
 
 ### Regisztrált és bejelentkezett felhasználó
 
-Elérhető funkciók:
 - Az összes vendégfunkció használata.
 - Új értékelések beküldése.
-- Saját értékelések megtekintése.
-- Saját értékelések szerkesztése és törlése.
+- Saját értékelések megtekintése, szerkesztése és törlése.
 - Saját profil kezelése.
 
 ## 7. Hibakezelés és üres állapotok
 
-A felület minden fontosabb folyamatnál egyértelmű visszajelzést adjon.
-
-Tervezendő állapotok:
-
-- **Nincs találat:** a keresés nem adott eredményt.
-- **Nincs megfelelő találat:** az alkalmazott szűrőknek egyik autómosó sem felel meg.
+- **Nincs találat:** a keresés nem adott eredményt; a felhasználó módosíthatja a keresést.
+- **Nincs megfelelő találat:** egyik autómosó sem felel meg a szűrőknek; a szűrők törölhetők.
 - **Helymeghatározás nem elérhető:** a felhasználó kézzel adhat meg települést vagy címet.
 - **Nincs friss állapotadat:** az autómosó működése jelenleg nem ellenőrizhető.
-- **Nincs friss várakozási adat:** a rendszer nem rendelkezik aktuális várakozási információval.
+- **Nincs friss várakozási adat:** az alkalmazás jelzi, hogy nincs aktuális információ.
 - **Nincs ismert ár:** a program ára nem áll rendelkezésre.
 - **Nincs értékelés:** az adott autómosóról még nem érkezett vélemény.
-- **Sikertelen bejelentkezés:** a rendszer jelzi a hitelesítési hibát.
-- **Sikertelen regisztráció:** a rendszer megmutatja a javítandó mezőket.
-- **Sikertelen értékelésbeküldés:** a felhasználó visszajelzést kap, és lehetősége van újrapróbálni.
-- **Sikeres művelet:** a rendszer visszaigazolja a bejelentkezést, regisztrációt, értékelésbeküldést vagy módosítást.
+- **Sikertelen bejelentkezés vagy regisztráció:** a rendszer megmutatja a javítandó mezőket.
+- **Sikertelen értékelésbeküldés:** a felhasználó visszajelzést kap, és újrapróbálhatja.
+- **Sikeres művelet:** a rendszer visszaigazolja a bejelentkezést, regisztrációt vagy értékelésbeküldést.
 
 A hiányzó adatokat nem szabad becsült vagy kitalált értékekkel helyettesíteni.
 
@@ -499,43 +302,23 @@ Az első verzió az autómosók keresésére, összehasonlítására, aktuális 
 
 Az alábbi funkciók nem részei az MVP-nek:
 
-1. **Online fizetés:** az autómosási szolgáltatások közvetlen kifizetése az alkalmazáson keresztül.
-2. **Időpontfoglalás:** mosási időpontok vagy mosóállások előzetes lefoglalása.
-3. **Hűségprogram:** pontgyűjtés és felhasználói jutalmazás.
-4. **Távoli vezérlés:** az autómosó berendezéseinek alkalmazásból történő aktiválása vagy irányítása.
-5. **Saját navigációs rendszer:** az útvonaltervezés külső navigációs szolgáltatással történik.
-6. **Települési rangsor:** külön rangsorolási felület kialakítása, amíg annak felhasználói értéke nincs megfelelően igazolva.
-7. **Natív mobilalkalmazás:** az első verzió böngészőből használható reszponzív webalkalmazás.
+1. Online fizetés az autómosási szolgáltatásokért.
+2. Időpont- vagy mosóállás-foglalás.
+3. Hűségprogram és pontgyűjtés.
+4. Az autómosó berendezéseinek távoli vezérlése.
+5. Saját navigációs rendszer; az útvonaltervezés külső szolgáltatással történik.
+6. Települési rangsor kialakítása.
+7. Natív mobilalkalmazás; az első verzió reszponzív webalkalmazás.
 
 A valós idejű várakozási adatok és berendezésállapotok automatikus biztosítása külön technikai és adatforrási vizsgálatot igényel.
 
 ## 9. A tervezés következő lépései
 
-Az oldaltérkép alapján a következő tervezési feladatok következnek:
-
-1. A FigJam-ben elkészített kártyarendezés és információs architektúra ellenőrzése.
-2. A keresési és szűrési folyamat drótvázának elkészítése.
-3. A találati lista és az autómosó-adatlap megtervezése.
-4. Az összehasonlító képernyő kialakítása.
-5. Az aktuális állapot és hibajelzési felület megtervezése.
-6. Az értékelési folyamat kialakítása.
-7. A bejelentkezési, regisztrációs és jelszó-visszaállítási képernyők elkészítése.
-8. A saját profil megtervezése.
-9. A mobil- és asztali megjelenés kialakítása.
-10. A kattintható prototípus elkészítése és használhatósági tesztelése.
-
-**A prototípusban ellenőrizendő fő feladatok:**
-- Autómosó keresése és kiválasztása.
-- Szűrési feltételek alkalmazása.
-- Autómosók összehasonlítása.
-- Felszereltség és fizetési lehetőségek ellenőrzése.
-- Aktuális hibák és várakozási információk megtekintése.
-- Értékelések megtekintése.
-- Regisztráció és bejelentkezés.
-- Új értékelés beküldése.
-- Saját értékelés módosítása és törlése.
-
----
+1. A nyolc képernyő ellenőrzése FigJam kártyarendezéssel.
+2. A kiválasztott fő felhasználói út megrajzolása minden állapottal.
+3. A 6–8 drótváz elkészítése a flow sorrendjében.
+4. Üres és hibaállapotok megtervezése.
+5. A mobil- és asztali elrendezések ellenőrzése.
 
 **FigJam-tábla:** ux-research-szucs-vivien
 
@@ -546,4 +329,4 @@ Az oldaltérkép alapján a következő tervezési feladatok következnek:
 - `03-define/insights.md`
 - `04-structure/concept.md`
 
-**Kutatási forrás:** Autómosó-használati szokások – Google Forms, 11 válasz, 2026. december 26-i export.
+**Kutatási forrás:** Autómosó-használati szokások – Google Forms, 11 anonim válasz, 2026. december 26-i export.
