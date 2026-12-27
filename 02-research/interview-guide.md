@@ -1,61 +1,89 @@
-# Autómosó-használati szokások – UX-kutatás
+# Interjúvázlat – Autómosó-használati szokások
 
-## Bevezetés és tájékoztató
+**Projekt:** Autómosó Check  
+**Kutatási módszer:** félig strukturált, egyéni felhasználói interjú  
+**Tervezett időtartam:** 15–20 perc  
+**Cél:** annak feltárása, hogyan keresnek, választanak és használnak autómosót az autósok; milyen információkat keresnek, milyen döntési szempontokat használnak, és hol akadnak el.
 
-A kérdőív az egyetemi kutatásom része. A kutatás célja annak megismerése, hogyan keresnek, választanak és használnak autómosót az emberek, milyen szempontokat vesznek figyelembe, és milyen nehézségekkel találkoznak a folyamat során.
+## 1. Résztvevői kör és anonimitás
 
-A kitöltés önkéntes és anonim. Nevet és személyes elérhetőséget nem kérek. A válaszokat kizárólag a féléves egyetemi projekt kutatási és elemzési céljaira használom fel.
+Olyan résztvevőt keress, aki saját autót használ, és az elmúlt hónapokban legalább egyszer igénybe vett autómosót. A résztvevőket a nyilvános repository-ban P1, P2, P3 stb. kóddal jelöld.
 
-A kérdőív beküldésével kijelented, hogy elolvastad a tájékoztatót, megértetted a kutatás célját, és hozzájárulsz ahhoz, hogy a válaszaidat a fent meghatározott célokra felhasználjam.
+Ne rögzíts nevet, e-mail-címet, telefonszámot, rendszámot, arcot vagy más azonosító adatot. Hang- vagy videófelvétel ne készüljön. A jegyzeteket a résztvevő saját szavaival, amennyire lehet szó szerint rögzítsd.
 
----
+## 2. Bevezető és szóbeli hozzájárulás
 
-## Kérdések
+**Felolvasható tájékoztató:**
 
-**1. Milyen gyakran szoktál autómosót használni, és milyen helyzetekben veszed igénybe ezt a szolgáltatást?**
+„Egy egyetemi UX-tervezési projekthez szeretném megismerni az autómosó-használati és -választási szokásaidat. A beszélgetés körülbelül 15–20 perc. A részvétel önkéntes, a válaszaidat név nélkül, P-kóddal jegyzetelem le. Nem készítek hang- vagy videófelvételt, és bármelyik kérdésre kihagyhatod a választ. A jegyzeteket kizárólag a féléves projekt kutatási céljára használom. Hozzájárulsz a beszélgetéshez és a név nélküli jegyzeteléshez?”
 
-Mesélj a szokásaidról! Például milyen gyakran mosod az autódat, és milyen körülmények között döntesz az autómosás mellett?
+A hozzájárulást a P-fájlban „igen” vagy „nem” formában rögzítsd. Ha a résztvevő nem járul hozzá, az interjút ne használd fel.
 
-**2. Milyen típusú autómosót szoktál választani, és miért?**
+## 3. Interjúmenet és kérdések
 
-Gondolj a kézi, önkiszolgáló vagy automata autómosókra. Mi alapján választasz ezek közül?
+A kérdések beszélgetésindítók. Ne olvasd fel őket gépiesen, és ne sugallj választ. Kérj konkrét példát, majd hagyd, hogy a résztvevő végigmondja a történetet.
 
-**3. Meséld el részletesen, mi történt, amikor legutóbb autómosót kerestél vagy választottál!**
+### A. Ráhangolódás és szokások (2–3 perc)
 
-Attól a pillanattól kezdve írd le a folyamatot, amikor eldöntötted, hogy le szeretnéd mosatni az autódat. Hol voltál, mit tettél először, hogyan jutottál el a végső döntésig?
+1. Milyen gyakran szoktál autómosót használni, és milyen helyzetekben veszed igénybe?
+2. Milyen típusú autómosót választasz leggyakrabban, és miért?
 
-**4. Hol és hogyan kerestél információt az autómosóról?**
+**Lehetséges visszakérdezések:** Mikor volt legutóbb? Miért pont azt a típust választottad? Változik-e a választásod az időjárás vagy az útvonal függvényében?
 
-Milyen eszközöket, weboldalakat, alkalmazásokat vagy más információforrásokat használtál? Mit néztél meg rajtuk?
+### B. Egy konkrét, legutóbbi eset feltárása (5–6 perc)
 
-**5. Milyen szempontok alapján döntötted el, hogy melyik autómosót választod?**
+3. Meséld el részletesen, mi történt, amikor legutóbb autómosót kerestél vagy választottál!
+4. Hol és hogyan kerestél információt az autómosóról?
+5. Milyen szempontok alapján döntötted el, hogy melyik helyet választod?
 
-Például: távolság, ár, nyitvatartás, értékelések, mosási programok, felszereltség, porszívó, fizetési lehetőségek vagy más szempontok. Írd le, nálad melyek játszottak szerepet, és miért.
+**Lehetséges visszakérdezések:** Mi volt az első lépésed? Mit néztél meg a telefonodon? Milyen információ hiányzott? Miért ezt a helyet választottad a többi helyett? Mi történt a megérkezés után?
 
-**6. Milyen információkat szerettél volna megtudni az autómosóról a választás előtt, de nehezen találtad meg vagy egyáltalán nem találtad meg?**
+### C. Problémák és információigény (4–5 perc)
 
-Mesélj konkrét példát, ha előfordult ilyen helyzet!
+6. Milyen információt szerettél volna megtudni előre, de nehezen találtad meg?
+7. Mi okozott bizonytalanságot vagy kellemetlenséget a keresés, választás vagy használat során?
+8. Előfordult, hogy az előzetes információ eltért attól, amit a helyszínen tapasztaltál?
+9. Mit tettél, amikor nem találtál meg egy szükséges információt, vagy nem voltál biztos a választásodban?
 
-**7. A keresés vagy a választás során mi okozott bizonytalanságot, nehézséget vagy kellemetlenséget?**
+**Lehetséges visszakérdezések:** Mutass egy konkrét példát! Mennyire volt súlyos a probléma? Mi lett a következménye? Váltottál másik mosóra, vagy mégis használtad?
 
-Mi történt pontosan? Hogyan oldódott meg a helyzet, és mi lett a következménye?
+### D. Minőség és javítási lehetőség (2–3 perc)
 
-**8. Előfordult már, hogy egy autómosóról előzetesen mást gondoltál, mint amit a helyszínen tapasztaltál?**
+10. Milyen szempontok alapján ítéled meg egy autómosó minőségét?
+11. Min változtatnál leginkább a legutóbbi keresési vagy választási folyamatodon?
+12. Van még olyan tapasztalatod, amit fontosnak tartasz?
 
-Meséld el, mi történt! Miben különbözött az előzetes információ a valós tapasztalattól?
+**Lehetséges visszakérdezések:** Mi számít számodra elfogadható mosási eredménynek? Milyen hibát nem tolerálsz? Mi segített volna dönteni?
 
-**9. Amikor nem találtál meg egy szükséges információt, vagy nem voltál biztos a választásodban, mit tettél?**
+## 4. Versenytárs-használat megfigyelése
 
-Például másik weboldalt kerestél, véleményeket olvastál, megkérdeztél valakit, vagy inkább másik autómosót választottál? Írd le, hogyan oldottad meg!
+Legalább egy résztvevőnél figyeld meg a versenytárs tényleges használatát. Kérd meg, hogy a saját telefonján, a megszokott módon végezze el a feladatot; ne irányítsd a lépéseit.
 
-**10. Milyen szempontok alapján értékelnéd egy autómosó minőségét a használat után?**
+**Javasolt feladat:**
 
-Mi az, ami számodra igazán fontos? Gondolj a mosás eredményére, a berendezések állapotára, a tisztaságra, a használhatóságra, a várakozási időre és az ár-érték arányra is.
+„Képzeld el, hogy a közeledben szeretnél autómosót találni. Keress egy számodra megfelelő helyet, nyisd meg az adatlapját, és mondd el, milyen információk alapján döntenél arról, hogy oda mész-e.”
 
-**11. Ha visszagondolsz a legutóbbi autómosó-keresési és -választási folyamatodra, min változtatnál leginkább?**
+**Megfigyelési protokoll:**
+- A vizsgált szolgáltatás és az eszköz általános megnevezése.
+- A résztvevő által használt kezdőállapot.
+- A feladat során végrehajtott lépések és koppintások.
+- Hol állt meg, mit keresett, mit értett félre vagy mit nem talált.
+- Milyen információ alapján hozta meg a döntését.
+- Kért-e segítséget; ha igen, mikor és miért.
 
-Mi tette volna egyszerűbbé, gyorsabbá vagy kényelmesebbé a folyamatot?
+Ne kérd el és ne rögzítsd a résztvevő telefonján megjelenő személyes adatokat. A megfigyelést P-kóddal jegyezd fel a megfelelő interjúfájlban.
 
-**12. Van még olyan autómosóval kapcsolatos tapasztalatod vagy problémád, amit fontosnak tartasz, de a korábbi kérdések nem érintettek?**
+## 5. Jegyzetelési szabályok és feldolgozás
 
-Írd le nyugodtan a saját szavaiddal!
+Minden interjú után azonnal egészítsd ki a megfelelő `02-research/interviews/Px.md` fájlt. Rögzíts legalább 10 konkrét megfigyelést vagy szó szerinti idézetet. Különítsd el:
+
+- **Mondta:** szó szerinti idézet, idézőjelben.
+- **Csinálta:** közvetlenül megfigyelt cselekvés.
+- **Értelmezés:** kutatói következtetés, amelyet ne keverj össze a résztvevő szavaival.
+
+A P-fájlokban ne szerepeljen kitalált idézet vagy utólag rekonstruált, meg nem figyelt viselkedés. A kérdőív 11 anonim kitöltése külön kutatási adatforrás; azok nem alakíthatók át P1–P3 interjúkká.
+
+## 6. Lezárás
+
+Köszönd meg a részvételt. Kérdezd meg, maradt-e olyan fontos gondolata, amire nem kérdeztél rá. Ne ígérj olyan funkciót vagy megoldást, amelyet a projekt még nem igazolt.
+
