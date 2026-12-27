@@ -1,81 +1,36 @@
+# Autómosó Check
 
+**Autómosó-kereső és -összehasonlító reszponzív webalkalmazás.**
 
-<div align="center">
+A projekt célja, hogy az autósok egy helyen találják meg és hasonlítsák össze a közelükben elérhető autómosókat, azok felszereltségét, árait, fizetési lehetőségeit és aktuális állapotát.
 
-<h1>Autómosó Check:</h1>
-
-<p>Autómosók keresése és összehasonlítása felszereltségük, fizetési lehetőségeik és értékeléseik alapján.</p>
-
-<p>
-  <img src="https://img.shields.io/badge/PROJECT-UX%20DESIGN-314650?style=for-the-badge" alt="UX Design" />
-  <img src="https://img.shields.io/badge/PLATFORM-RESPONSIVE%20WEB-20B7B0?style=for-the-badge" alt="Responsive Web" />
-  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-D97706?style=for-the-badge" alt="In Progress" />
-</p>
-
-</div>
-
-<br><br>
-
-<table width="650">
-  <thead>
-    <tr>
-      <th width="205">Projektadat</th>
-      <th width="445">Részletek</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Hallgató:</strong></td>
-      <td>Szűcs Vivien</td>
-    </tr>
-    <tr>
-      <td><strong>Platform:</strong></td>
-      <td>Reszponzív webalkalmazás</td>
-    </tr>
-    <tr>
-      <td><strong>Figma tervfájl:</strong></td>
-      <td><a href="https://www.figma.com/design/DngnPRv3WdR38sRHnnX31a/Untitled?t=T1eRs2374mtOHsdG-0">Autómosó Check – Figma tervfájl</a></td>
-    </tr>
-    <tr>
-      <td><strong>FigJam kutatási tábla:</strong></td>
-      <td>
-        <a href="https://www.figma.com/board/YF9kSnKt08DoUK1e3jSdbx/ux-research-szucs-vivien?node-id=0-1&amp;p=f&amp;t=T1eRs2374mtOHsdG-0">Autómosó Check – FigJam</a>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Prototípus:</strong></td>
-      <td>A kattintható prototípus a 6. lépésben készül el a fenti Figma-tervfájlban.</td>
-    </tr>
-  </tbody>
-</table>
-
-<br><br><br>
-
-### Az ötlet egy mondatban
-
-> Az Autómosó Check segít a Magyarországon autót használóknak, hogy a közelükben olyan autómosót válasszanak, amelynek felszereltsége, fizetési lehetőségei és szolgáltatásainak minősége megfelel az igényeiknek.
-
-<br><br><br>
-
-### Állapot
-
-| Állapot | Projektfázis |
+| Projektadat | Érték |
 |---|---|
-| 🟢 | 1. lépés – Ötlet és referenciák |
-| 🟢 | 2. lépés – Benchmark és kutatás |
-| 🟢 | 3. lépés – Insightok, perszóna, journey map és probléma |
-| 🟢 | 4. lépés – Koncepció, oldaltérkép, user flow és drótvázak |
-| ⚪ | 5. lépés – UI kit, képernyők és heurisztikus értékelés |
-| ⚪ | 6. lépés – Prototípus, teszt és esettanulmány |
+| Készítő | Szűcs Vivien |
+| Platform | Reszponzív webalkalmazás |
+| Tervezés | [Figma](https://www.figma.com/design/DngnPRv3WdR38sRHnnX31a/Untitled?t=T1eRs2374mtOHsdG-0) |
+| Kutatás és struktúra | [FigJam](https://www.figma.com/board/YF9kSnKt08DoUK1e3jSdbx/ux-research-szucs-vivien?node-id=0-1&p=f&t=T1eRs2374mtOHsdG-0) |
 
-<br><br><br>
+## Projektállapot
 
-### Vizuális anyagok státusza
+| Fázis | Státusz |
+|---|---|
+| 1. Ötlet és referenciák | 🟢 Kész |
+| 2. Kutatás és benchmark | 🟢 Kész |
+| 3. Definiálás | 🟢 Kész |
+| 4. Struktúra | 🟢 Kész |
+| 5. UI-tervezés | ⚪ Folyamatban |
+| 6. Prototípus és teszt | ⚪ Folyamatban |
 
-A referencia- és benchmark-képernyőképek az `01-idea/img/` és a `02-research/img/` mappában már megtalálhatók. A 3–6. lépésekhez tartozó előzetes vizuális munkaváltozatok egy része helyben elkészült, de még nem mindegyik került fel a megfelelő GitHub-mappába. A végleges Figma- és FigJam-exportok, valamint a `case-study.pdf` GitHubra feltöltése még hátravan.
+## Repository felépítése
 
-A kapcsolódó szöveges dokumentáció a megfelelő lépésmappákban megtalálható: kérdőíves összesítés, insightok, protoperszóna és előzetes journey map; koncepció, oldaltérkép és user flow; heurisztikus review; tesztterv és előzetes esettanulmány.
+| Mappa | Tartalom |
+|---|---|
+| `01-idea/` | Termékötlet és vizuális referenciák |
+| `02-research/` | Benchmark, kutatási eredmények és képernyőképek |
+| `03-define/` | Insightok, protoperszóna, problémaállítás és journey map |
+| `04-structure/` | Termékkoncepció, sitemap és felhasználói folyamatok |
+| `05-ui/` | Heurisztikus UI review |
+| `06-prototype/` | Tesztterv, eredmények és esettanulmány |
 
-### AI-használat
-
-A projekt során mesterséges intelligenciát támogató eszközként használtam ötleteléshez, információk rendszerezéséhez, szövegek átdolgozásához és vizuális munkaváltozatok előkészítéséhez. Az eredményeket a projekt céljaihoz igazítottam és ellenőrzöm.
+**AI-támogatás:** az eszközök az ötletelést, a kutatási adatok rendszerezését és a dokumentáció előkészítését támogatták.
