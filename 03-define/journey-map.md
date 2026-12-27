@@ -9,6 +9,8 @@
 
 A diagram öt egyszerű lépésben mutatja be, hogyan választ autómosót a felhasználó. A számok a 11 kérdőíves válaszból származnak.
 
+**FigJam-export:** a tanár által kért ötsoros, öt szakaszból álló vizuális Journey Mapet a FigJam-táblán kell elkészíteni, majd `03-define/img/journey-map.png` néven exportálni. A lentebbi egyszerű folyamatábra csak a fő lépéseket foglalja össze; nem helyettesíti ezt az exportot.
+
 ```mermaid
 flowchart LR
     A["1. AUTÓMOSÁS IGÉNYE<br/>6/11 havonta egyszer mos autót"] 
