@@ -1,89 +1,46 @@
-# Előzetes kérdőíves kutatási összkép – Autómosó Check (nem perszóna)
+# Előzetes protoperszóna – Autómosó Check
 
 **Projekt:** Autómosó Check  
 **Projektlépés:** 3. Definiálás  
-**Állapot:** Anonim kérdőív alapján készült összesített felhasználói profil
+**Státusz:** kérdőíves adatokra épülő protoperszóna; nem kvalitatív interjúkkal igazolt, egyéni perszóna.  
+**Adatforrás:** 11 anonim Google Forms-válasz, 2026. december 26.
 
-> **Fontos módszertani megjegyzés:** A Google Forms-kérdőív névtelenül készült, ezért a válaszok nem kapcsolhatók össze egy-egy konkrét személy viselkedésével, céljaival és környezetével. Emiatt nem készíthető belőlük hiteles, egyéni perszóna. Ez a dokumentum a 11 kitöltés közös mintázatait mutatja be, nem egy kitalált személyt.
+> **Módszertani korlát:** A kérdőív nem gyűjtött életkort, nemet, foglalkozást, jövedelmet vagy egyéni használati történetet. Ezért nem találok ki személynevet, hátteret vagy személyes élettörténetet. Ez a lap egy felhasználói mintázatot szemléltet, nem egy konkrét személyt.
 
-## 1. A kutatási minta rövid bemutatása
+## Munkacím és helyzet
 
-- **Válaszadók száma:** 11 fő.
-- **Saját autóval rendelkezik:** 11/11 válaszadó.
-- **Önkiszolgáló, magasnyomású autómosót használ:** 10/11 válaszadó.
-- **Havonta egyszer mossa az autóját:** 6/11 válaszadó.
-- **Már ismert, megszokott helyet jelölt meg keresési módként:** 8/11 válaszadó.
-- **Ritkán vagy néha keres új, ismeretlen helyen autómosót:** 9/11 válaszadó.
+**„A praktikus autómosó-választó”** – saját autót használó, jellemzően önkiszolgáló, magasnyomású mosót igénybe vevő felhasználói csoport mintázatait képviselő protoperszóna.
 
-A kérdőív több kérdésénél több válasz is megjelölhető volt, ezért az ilyen kérdéseknél a válaszok összege meghaladhatja a 11 főt.
+## Cél és igények
 
-## 2. A kérdőíves eredmények ábrája
+Az összesített válaszok alapján a legfontosabb tervezési igény az, hogy a felhasználó indulás előtt áttekinthesse az autómosó felszereltségét, szolgáltatásait, árait, fizetési lehetőségeit és aktuális várakozási információit. Az ár- és szolgáltatás-összehasonlítást 7/11, a várakozási idő megtekintését 6/11 válaszadó választotta hasznos funkcióként.
 
-```mermaid
-flowchart TB
-    A["11 anonim kérdőíves válasz"] 
-    A --> B["11/11 saját autóval rendelkezik"]
-    A --> C["10/11 önkiszolgáló, magasnyomású mosót használ"]
-    A --> D["8/11 többnyire ismert autómosót választ"]
-    A --> E["7/11 számára fontos a mosási minőség"]
-    A --> F["7/11 számára fontos a rövid várakozás"]
-    A --> G["8/11 találkozott már hosszú várakozással"]
-```
+**A kérdőív nyitott válaszaiból származó témák – nem persona-idézetek, nem interjúidézetek:**
 
-## 3. Főbb kutatási megállapítások
+> „Várakozási idő” — K07
 
-### Autómosó-választási szempontok
+> „A porszivók gyakran egyikben sem működnek vagy ha igen harmatgyengén” — K02
 
-A mosási minőséget és a rövid várakozási időt egyaránt 7 válaszadó jelölte meg fontos szempontként. A közelség és az elhelyezkedés 6 válaszadónál jelent meg. A korábbi pozitív tapasztalatot és a felszereltséget 5-5 válaszadó választotta.
+## Három viselkedési minta
 
-### Előzetesen megismerni kívánt információk
+1. **10/11** válaszadó használ önkiszolgáló, magasnyomású autómosót.
+2. **8/11** válaszadó a már ismert, megszokott autómosót jelölte meg általános keresési módjaként.
+3. **9/11** válaszadónak legalább ritkán már előfordult új vagy ismeretlen helyen autómosó keresése.
 
-A felszereltséget és az aktuális várakozási időt 7-7 válaszadó szeretné előre látni. Az aktuális hibajelzéseket és a fizetési lehetőségeket 5-5 válaszadó jelölte meg. Az árakat, a nyitvatartást és a pontos címet 4-4 válaszadó választotta.
+## Három frusztráció / probléma
 
-### Korábban tapasztalt problémák
+1. **Hosszú várakozás:** 8/11 válaszadó jelölte korábbi problémaként.
+2. **Nem megfelelő mosószer vagy hab:** 6/11.
+3. **Gyenge víznyomás és nem működő porszívó:** 5–5/11.
 
-A hosszú várakozást 8 válaszadó jelölte meg. Nem megfelelő mosószerrel vagy habbal 6-an, gyenge víznyomással és nem működő porszívóval 5-5-en találkoztak. Hibás fizetőautomatát 4 válaszadó tapasztalt.
+## Használati környezet
 
-### Az alkalmazástól várt funkciók
+A kérdőív nem mérte a használat pontos napszakát, az utazási helyzetet vagy az eszközhasználatot. A mobilközpontú reszponzív felület tervezése ezért termékdöntés, amelyet később interjúval és használhatósági teszttel kell ellenőrizni, nem már igazolt kutatási eredmény.
 
-Az ár- és szolgáltatás-összehasonlítást 7 válaszadó tartja hasznosnak. A várakozási idő megtekintését 6-an, a térképes keresést, a felhasználói értékeléseket, a részletes felszereltségi adatokat és az aktuális állapotjelzéseket 5-5-en választották.
+## Tervezési következtetés
 
-### A meleg víz szerepe
+A keresés, az összehasonlítás és az adatlap legyen elérhető regisztráció nélkül. A felszereltségi és működési adatok legyenek jól tagoltak; a hiányzó adatot a rendszer jelölje. Az értékelés maradjon opcionális, és a közösségi jelzések hitelességét frissességi időpont segítse.
 
-A meleg vizet 4 válaszadó nagyon fontosnak, további 4 fontosnak tartja. 3 válaszadó számára nem különösebben fontos. Összesen tehát 8/11 válaszadó számára fontos vagy nagyon fontos szempont.
+**A személyalapú perszónához szükséges következő adat:** 3–5 kvalitatív interjú, a résztvevők saját céljainak és saját szavainak rögzítésével. A fenti K-kódos kérdőíves adatok nem helyettesítik a P-kódos interjúkat.
 
-## 4. Nyitott kérdésekből származó visszajelzések
-
-Az alábbi két idézet a kérdőív utolsó, szabad szöveges kérdésére adott anonim válaszokból származik.
-
-> „A porszivók gyakran egyikben sem működnek vagy ha igen harmatgyengén”
->
-> — K02 (2. kérdőívválasz)
-
-> „Legtöbb önkiszolgáló, kézi autómosóban saját vegyszert és saját eszközt ház szabály szerint nem lehet használni.”
->
-> — K10 (10. kérdőívválasz)
-
-Ezek kérdőíves megjegyzések, nem interjúidézetek.
-
-## 5. Tervezési következtetések
-
-A kutatás alapján az Autómosó Check tervezésénél az alábbi szempontok érdemelnek kiemelt figyelmet:
-
-1. **Összehasonlítható információk:** a felszereltség, a szolgáltatások, a fizetési lehetőségek és az elérhető árak egységes megjelenítése.
-2. **Várakozási idő:** az aktuális várakozásról szóló információ megjelenítése, a jelzés időpontjának feltüntetésével.
-3. **Működési állapot:** a berendezésekkel kapcsolatos hibajelzések megjelenítése, az információ frissességének jelzésével.
-4. **Mosási minőség:** a konkrét szolgáltatásokra és berendezésekre vonatkozó információk előtérbe helyezése.
-5. **Önkéntes értékelés:** az értékelések kiegészítő információként működjenek, és ne legyenek kötelezőek az alkalmazás alapfunkcióinak használatához.
-
-## 6. Kutatási korlátok
-
-- A kutatás 11 anonim kérdőíves válaszból áll, ezért nem reprezentatív.
-- A válaszok önbevalláson alapulnak.
-- A kérdőív nem gyűjtött olyan személyes háttéradatokat, amelyek alapján egyéni perszóna lenne felépíthető.
-- Az összesített válaszokból nem állapítható meg egyetlen tipikus felhasználó egyéni célja, viselkedése, gondolatai vagy környezete.
-- A kérdőíves eredmények nem helyettesítik a kvalitatív interjúkat és a résztvevők viselkedésének megfigyelését.
-
-**Módszertani státusz:** Ez a dokumentum a tanári feladatban szereplő perszóna helyett jelenleg az anonim kérdőívből készíthető, adatokkal alátámasztott kutatási összképet tartalmazza. A személyalapú perszóna elkészítéséhez külön kvalitatív interjúkra lenne szükség.
-
-**Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 11 kitöltött válasz, 2026. december 26-i export.
+**Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 11 anonim kitöltés.
