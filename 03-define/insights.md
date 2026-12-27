@@ -115,5 +115,5 @@ Az értékelési funkciót nem indokolt kötelező vagy központi elemként keze
 - `03-define/problem.md`
 - `03-define/persona.md`
 - `03-define/journey-map.md`
-- `04-structure/01-concept.md`
-- `04-structure/02-sitemap.md`
+- `04-structure/concept.md`
+- `04-structure/sitemap.md`
