@@ -25,9 +25,11 @@ A kérdőív nem kérdezett rá az egyes szakaszokban megjelenő konkrét gondol
 
 A felszereltséget és az aktuális várakozási időt 7–7 válaszadó szeretné előre látni, az aktuális hibajelzéseket és a fizetési lehetőségeket pedig 5–5 fő jelölte meg. A használati problémák között ugyanakkor a hosszú várakozás jelent meg a legtöbbször (8/11). Ezért a döntés előtti információk mellett az adatok frissességének feltüntetése is fontos tervezési szempont.
 
-## FigJam-export – hiányzó leadandó
+## Előzetes vizuális export és FigJam-státusz
 
-A tanári követelmény szerinti, a perszóna mai fő feladatára épülő ötsoros Journey Mapet a FigJam-táblán kell létrehozni, majd `03-define/img/journey-map.png` néven exportálni. A jelenlegi Markdown-táblázat az adatokat rendezi, de **nem helyettesíti a FigJam-táblát és annak exportját**. Hiteles, személyalapú változat csak a valódi interjúk után készíthető el.
+A `03-define/img/journey-map.png` fájl elkészült az anonim kérdőív öt szakaszba rendezett összesítéséből. Öt sorban mutatja a tevékenységet, az érintkezési pontokat, az akadályokat, a kérdőíves bizonyítékot és a nem mért gondolat/érzelem mezőt.
+
+**Fontos:** ez egy előzetes vizuális munkaváltozat, nem a megadott FigJam-tábla natív exportja. A tanári FigJam-feladatot a FigJam-ben is létre kell hozni. A valós P-kódos interjúk után a személyalapú journey mapet frissíteni kell; a gondolatok és érzések csak résztvevői bizonyítékból tölthetők ki.
 
 **Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 11 anonim kitöltés, 2026. december 26-i export.
 
