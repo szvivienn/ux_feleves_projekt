@@ -83,7 +83,7 @@ Minden interjú után azonnal egészítsd ki a megfelelő `02-research/interview
 - **Csinálta:** közvetlenül megfigyelt cselekvés.
 - **Értelmezés:** kutatói következtetés, amelyet ne keverj össze a résztvevő szavaival.
 
-A P-fájlokban ne szerepeljen kitalált idézet vagy utólag rekonstruált, meg nem figyelt viselkedés. A kérdőív 11 anonim kitöltése külön kutatási adatforrás; azok nem alakíthatók át P1–P3 interjúkká.
+A P-fájlokban ne szerepeljen kitalált idézet vagy utólag rekonstruált, meg nem figyelt viselkedés. A ténylegesen feldolgozott kérdőíves adatforrás a 13 válaszos Google Forms-összesítés; ezek az aggregált válaszok nem alakíthatók át P1–P3 interjúkká.
 
 ## 6. Lezárás
 
