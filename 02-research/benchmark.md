@@ -6,11 +6,11 @@ A benchmark célja annak feltárása, hogy a már létező digitális szolgálta
 
 ### Vizsgált szolgáltatások
 
-1. **Google Maps** – általános helykeresés, helyadatlapok és felhasználói értékelések.
+1. **Google Maps** – általános helykeresés, autómosó-adatlapok és felhasználói értékelések.
 2. **IMO Car Wash** – autómosó-hálózati telephelykeresés és szolgáltatásinformációk.
-3. **Budicheck** – közösségi helykeresési, pontozási és aktuálisállapot-jelzési UX-referencia.
+3. **Carwash Finder** – kifejezetten autómosók keresésére készült mobilalkalmazás, térképes kereséssel, távolság szerinti listával, felszereltségi adatokkal és közösségi adatjavítással.
 
-A Google Maps és az IMO Car Wash közvetlenül kapcsolódik az autómosó-kereséshez. A Budicheck más szolgáltatási területen működik, ezért **közvetett UX-referenciaként** szerepel: a helyszínhez kötött értékelés, az egyszerű pontozás és az aktuális állapotjelzés megoldásai vizsgálhatók rajta.
+A három szolgáltatás közvetlenül kapcsolódik az autómosó-kereséshez, de eltérő mélységben támogatja a döntést. A **Budicheck** külön, kiegészítő **közvetett UX-referenciaként** szerepel, mert nem autómosókat keres, hanem illemhelyeket; az egyszerű pontozás és az aktuális állapotjelzés mintái miatt érdemes megvizsgálni.
 
 ### Közös feladat és összehasonlítási szempontok
 
@@ -20,6 +20,7 @@ A feladat szolgáltatásonkénti tartalma:
 
 - **Google Maps:** autómosó keresése Budapest XI. kerületében, a MOL kézi autómosó adatlapjának és értékeléseinek megtekintése.
 - **IMO Car Wash:** a budapesti telephelyek közül a Hamzsabégi úti autómosó megkeresése és adatlapjának megnyitása.
+- **Carwash Finder:** a közelben található autómosó keresése, egy találat adatainak megtekintése, majd a külső útvonaltervezés elindítása. A dokumentált elemzés az App Store leírásán és közzétett képernyőképein alapul; saját, telepített alkalmazásban végzett feladatmegfigyelés nem történt.
 - **Budicheck:** a hivatalos weboldalon bemutatott helyértékelési, LIVE és SOS funkciók vizsgálata. Ez nem az alkalmazás teljes, tényleges használati tesztje.
 
 Mindhárom szolgáltatást az alábbi szempontok mentén vizsgáltam:
@@ -35,7 +36,11 @@ Mindhárom szolgáltatást az alábbi szempontok mentén vizsgáltam:
 
 A dokumentumban szereplő Google Maps- és IMO-képernyőképek a korábban rögzített **asztali webes nézeteket** mutatják, nem Chrome DevTools telefonos emulációban készültek. A Google Mapsnél a kattintásszámlálás a már betöltött találati listától indult, az IMO-nál a weboldal főoldalától. A két szám ezért nem tekinthető azonos kezdőállapotból származó, közvetlenül összehasonlítható mérésnek.
 
+A Carwash Finder esetében a rendelkezésre álló információk az App Store leírásából és a projekt referenciái közé korábban elmentett áruházi képernyőképből származnak. A saját, telepített alkalmazásban végzett feladatvégrehajtás nem történt meg, ezért kattintásszámot és személyes használati megfigyelést nem állítok. Az App Store adatlapja iPhone-os alkalmazásként jelöli, a felsorolt nyelvek angol, francia és spanyol; magyar nyelv nem szerepel a felsorolásban.
+
 A Budicheck képei a hivatalos weboldal funkcióbemutató oldalairól készültek. A képek a bemutatott megoldások elemzését teszik lehetővé, de nem igazolják a mobilalkalmazás teljes feladatfolyamatának tényleges tesztelését. Emiatt Budichecknél nem adok meg kattintásszámot.
+
+**A 2. lépés státusza:** a harmadik közvetlen versenytárs bekerült a dokumentált desk researchbe, de a tanár által kért „képernyőkép minden lépésről” és az azonos feladat saját, tényleges végigpróbálása a Carwash Finder esetében még hiányzik. A benchmark ezért még nem tekinthető teljesen késznek.
 
 Ezek a korlátok az eredmények értelmezésénél fontosak: a benchmark a rendelkezésre álló képernyőképeken és korábbi megfigyeléseken alapul, nem teljesen azonos körülmények között végrehajtott laboratóriumi összehasonlító teszt.
 
@@ -43,19 +48,20 @@ Ezek a korlátok az eredmények értelmezésénél fontosak: a benchmark a rende
 
 ## Összehasonlító táblázat
 
-| Vizsgálati szempont | Google Maps | IMO Car Wash | Budicheck |
-|---|---|---|---|
-| Szolgáltatás jellege | Általános helykereső és értékelő felület | Autómosó-hálózati telephelykereső | Közösségi illemhely-kereső és értékelő szolgáltatás; közvetett UX-referencia |
-| Vizsgált feladat | MOL kézi autómosó megtalálása és értékeléseinek megtekintése | Hamzsabégi úti telephely megtalálása és adatlapjának megnyitása | A pontozási, LIVE- és SOS-funkciók bemutatójának megtekintése |
-| Keresés | Szöveges keresés | Település / irányítószám megadása | Helyalapú keresés szerepel az alkalmazás leírásában; a jelen vizsgálat a webes bemutatóra terjedt ki |
-| Térkép és lista | Térkép és találati lista együtt | Térkép és telephelylista együtt | Térképes helyszínmegjelenítés az alkalmazás bemutatott funkciói között |
-| Helyadatok | Alapadatok, fotók, értékelések és vélemények | Cím, nyitvatartás, telephelyfotó és szolgáltatáslista | Helypontozás és állapotjelzések; autómosó-specifikus adatok nem relevánsak |
-| Szűrés | Általános helykeresési szűrők | A vizsgált keresőben nem látható részletes, felszereltség szerinti szűrés | Autómosó-specifikus szűrés nem értelmezhető |
-| Értékelés | 1–5 csillagos helyértékelések és szöveges vélemények | A vizsgált weboldalon rövid, márkaszintű szöveges vélemények | A weboldali bemutató 1–10-es, színkódolt értékelési skálát szemléltet |
-| Aktuális állapot | Nyitvatartás és népszerű időszakok | Nyitvatartás | LIVE állapotjelzések az alkalmazás bemutatott funkciói között |
-| Rögzített interakciószám | 4 kattintás a már betöltött találati listától | 5 kattintás a főoldaltól a telephely adatlapjáig | Nem mért; bemutatóoldalakat vizsgáltunk, nem az alkalmazás feladatfolyamatát |
-| Összehasonlíthatóság | Közvetlenül releváns helykeresési példa | Közvetlenül releváns autómosó-keresési példa | Közvetett UX-referencia; a feladat és a szolgáltatási terület eltér |
+| Vizsgálati szempont | Google Maps | IMO Car Wash | Carwash Finder | Budicheck – kiegészítő minta |
+|---|---|---|---|---|
+| Szolgáltatás jellege | Általános helykereső és értékelő felület | Autómosó-hálózati telephelykereső | Kifejezetten autómosó-kereső mobilalkalmazás | Közösségi illemhely-kereső és értékelő szolgáltatás |
+| Keresés | Szöveges keresés | Település / irányítószám megadása | Interaktív térkép és távolság szerint rendezett lista | Helyalapú keresés az alkalmazás ismertetett funkciói között |
+| Térkép és lista | Térkép és találati lista együtt | Térkép és telephelylista együtt | Térkép és távolság szerinti lista | Térképes helyszínmegjelenítés |
+| Helyadatok | Alapadatok, fotók, értékelések és vélemények | Cím, nyitvatartás, telephelyfotó és szolgáltatáslista | Cím, felszereltségi adatok és közösségi szavazatok | Helypontozás és állapotjelzések |
+| Közösségi funkció | Szöveges vélemények és fotók | A vizsgált weboldalon márkaszintű visszajelzések | Új hely hozzáadása, meglévő adat javításának javaslata | Közösségi értékelés és LIVE jelzés |
+| Részletes autómosó-szűrés | Nem autómosó-specifikus | A vizsgált keresőben nem látható részletes felszereltség szerinti szűrés | A közzétett leírás nem részletez külön szűrőket | Nem értelmezhető |
+| Ár és fizetés | Nem minden helyen strukturált | A vizsgált adatlap nem ad összehasonlítható ár- és fizetési táblát | A közzétett leírás nem említi | Nem értelmezhető |
+| Aktuális működés / várakozás | Nyitvatartás és népszerű időszakok | Nyitvatartás | A közzétett leírás nem említ valós idejű hibastátuszt vagy várakozási időt | LIVE állapotjelzések |
+| Navigáció | Google Maps útvonaltervezés | Térképes telephelyadatok | Apple Maps, Google Maps vagy Waze megnyitása | SOS-folyamatban útvonal-megjelenítés |
+| Módszertani státusz | Korábban rögzített saját webes megfigyelés | Korábban rögzített saját webes megfigyelés | App Store leírás és korábban mentett áruházi képernyőkép; nem hands-on teszt | Hivatalos weboldali bemutató; nem teljes app-teszt |
 
+**Közös feladat:** közeli autómosó megtalálása, adatainak megtekintése, majd a kiválasztott helyhez vezető útvonal megnyitása. A Google Maps és az IMO esetében a folyamatot korábban saját képernyőképekkel dokumentáltam. A Carwash Finder esetében csak a közzétett alkalmazásleírás alapján tudtam rekonstruálni a fő lépéseket, ezért a kattintásszámok összehasonlítása nem lehetséges.
 ---
 
 ## 1. Google Maps
@@ -99,7 +105,7 @@ A vizsgálat kiinduló állapota a már betöltött „autómosó, Budapest XI.�
 2. **Részletes helyadatlap:** a cím, a fényképek, az alapinformációk és a felhasználói vélemények egy helyen érhetők el.
 3. **Kereshető és rendezhető értékelések:** a felhasználó nemcsak az összesített pontszámot, hanem az egyedi tapasztalatokat is áttekintheti.
 
-### 3.5. Hiányosságok az Autómosó Check szempontjából
+### Hiányosságok az Autómosó Check szempontjából
 
 1. **Nincs egységes autómosó-felszereltségi adatstruktúra:** például a porszívó, a meleg víz vagy az egyes mosóberendezések elérhetősége nem jelenik meg következetes, autómosókra szabott mezőként.
 2. **A fizetési lehetőségek nem hasonlíthatók össze strukturáltan:** a készpénzes, bankkártyás és egyéb fizetési módok nem feltétlenül jelennek meg egységes mezőként minden helyszínnél.
@@ -217,7 +223,47 @@ A visszajelzések a rendszám módosításának korlátozását, az előre megv�
 
 ---
 
-## Budicheck – közvetett UX-referencia
+## 3. Carwash Finder
+
+### A vizsgált szolgáltatás
+
+A Carwash Finder kifejezetten autómosók megtalálására készült mobilalkalmazás. Az App Store leírása interaktív térképet, távolság szerint rendezett listát, külső navigációt, címet, felszereltségi adatokat és közösségi szavazatokat említ. A felhasználók új helyet is hozzáadhatnak, illetve javítást javasolhatnak egy meglévő adathoz.
+
+**Forrás:** [Carwash Finder – App Store](https://apps.apple.com/hu/app/carwash-finder-car-wash-map/id6760556666)  
+**Kiegészítő képernyőkép:** `../01-idea/img/05-carwash-finder.PNG`  
+**Ellenőrzés:** 2026. december 27.
+
+### A közös feladat kapcsolódó folyamata
+
+A közzétett leírás alapján a felhasználó:
+1. megnyitja a térképet és megkeresi a közelében lévő autómosókat;
+2. a távolság szerint rendezett listában kiválaszt egy helyet;
+3. megtekinti a címet és a rendelkezésre álló felszereltségi adatokat;
+4. közösségi szavazatok alapján további jelzést kap a helyről;
+5. külső térképalkalmazásban elindíthatja az útvonaltervezést.
+
+**Fontos:** ez a lépéssor a közzétett funkcióleírásból összeállított folyamat, nem saját használati megfigyelés. Kattintásszámot nem adok meg.
+
+### Ami jól működik a leírás alapján
+
+1. **Autómosó-specifikus adatmodell:** az általános helyadatokon túl a felszereltség is megjelenik.
+2. **Térkép és távolság szerinti lista:** a földrajzi helyzet és a közelség egyszerre áttekinthető.
+3. **Közösségi adatjavítás:** a felhasználók új helyet adhatnak hozzá és hibás adatot jelezhetnek.
+
+### Korlátok az Autómosó Check szempontjából
+
+1. A közzétett leírás nem igazolja az árak és fizetési módok részletes összehasonlíthatóságát.
+2. A valós idejű várakozási idő és berendezéshiba-jelzés nem szerepel a felsorolt funkciók között.
+3. Az App Store adatlapja iPhone-os alkalmazásként jelöli; a felsorolt nyelvek angol, francia és spanyol.
+4. A felület nem fedi le a projekt reszponzív webes platformját.
+
+### Átvehető megoldások
+
+- Autómosó-specifikus térkép és távolság szerinti lista.
+- Felszereltségi információk megjelenítése.
+- Közösségi adatpontosítás és külső navigáció indítása.
+
+## Kiegészítő, közvetett UX-referencia: Budicheck
 
 ### A referencia jellege
 
@@ -277,7 +323,7 @@ A weboldal ezen túl Szünet/Budibér, Munkahely és gyűjthető kártyák funkc
 
 ## Következtetések
 
-A három vizsgált szolgáltatás eltérő módon támogatja a helykeresést és a döntést. A Google Maps erőssége az általános helyadatok és közösségi értékelések összekapcsolása. Az IMO Car Wash az autómosó-hálózat telephelykeresését, nyitvatartását és szolgáltatáslistáját teszi elérhetővé. A Budicheck közvetett UX-referenciaként az egyszerű pontozás, a színkódolt visszajelzés és az aktuális állapotjelzés megoldásait mutatja.
+A három közvetlenül releváns szolgáltatás eltérő módon támogatja a helykeresést és a döntést. A Google Maps erőssége az általános helyadatok és közösségi értékelések összekapcsolása. Az IMO Car Wash az autómosó-hálózat telephelykeresését, nyitvatartását és szolgáltatáslistáját teszi elérhetővé. A Carwash Finder kifejezetten autómosókhoz kapcsolja a térképes keresést, a távolság szerinti listát és a felszereltségi adatokat. A Budicheck csak kiegészítő, közvetett UX-referencia: az egyszerű pontozás és az aktuális állapotjelzés mintáit mutatja.
 
 A megállapítások alapján az Autómosó Check lehetősége nem egyetlen meglévő szolgáltatás másolása, hanem a térképes keresés, az autómosó-specifikus adatok és a részletes, helyszínhez kapcsolódó minőségértékelés egyesítése.
 
@@ -285,7 +331,8 @@ A megállapítások alapján az Autómosó Check lehetősége nem egyetlen megl�
 
 - **Google Maps:** térképes és listás találatok egyidejű megjelenítése; fotókkal és értékelésekkel kiegészített adatlap; vélemények keresése és rendezése.
 - **IMO Car Wash:** település- és irányítószám-alapú keresés; térképes és listás telephelytalálatok; nyitvatartás és szolgáltatások strukturált megjelenítése.
-- **Budicheck:** egyszerű, vizuálisan egyértelmű értékelési skála; színkódolt minősítés; aktuális állapotjelzések és gyors helykeresés.
+- **Carwash Finder:** autómosó-specifikus térkép, távolság szerinti lista, felszereltségi adatok, közösségi adatjavítás és külső navigáció.
+- **Budicheck:** kiegészítő mintaként egyszerű, vizuálisan egyértelmű értékelési skála; színkódolt minősítés és aktuális állapotjelzések.
 
 ### Hiányok és lehetőségek az Autómosó Check számára
 
@@ -312,7 +359,11 @@ A megállapítások alapján az Autómosó Check lehetősége nem egyetlen megl�
 - [IMO Car Wash HU – Google Play](https://play.google.com/store/apps/details?id=com.imocarwash.hungary)
 - [IMO Car Wash HU – App Store és felhasználói értékelések](https://apps.apple.com/hu/app/imo-car-wash-hu/id1517435537?platform=iphone&see-all=reviews)
 
-### 3. Budicheck
+### 3. Carwash Finder
+
+- [Carwash Finder – App Store](https://apps.apple.com/hu/app/carwash-finder-car-wash-map/id6760556666)
+
+### 4. Budicheck
 
 - [Hivatalos weboldal](https://budicheck.app/)
 - [Budicheck – Google Play](https://play.google.com/store/apps/details?id=hu.budicheck.app)
