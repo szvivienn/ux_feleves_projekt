@@ -27,7 +27,7 @@ A felszereltséget és az aktuális várakozási időt 7–7 válaszadó szeretn
 
 ## Előzetes vizuális export és FigJam-státusz
 
-A `03-define/img/journey-map.png` fájl elkészült az anonim kérdőív öt szakaszba rendezett összesítéséből. Öt sorban mutatja a tevékenységet, az érintkezési pontokat, az akadályokat, a kérdőíves bizonyítékot és a nem mért gondolat/érzelem mezőt.
+A [`03-define/img/journey-map.png`](img/journey-map.png) fájl az anonim kérdőív öt szakaszba rendezett összesítését mutatja. Öt sorban jeleníti meg a tevékenységet, az érintkezési pontokat, az akadályokat, a kérdőíves bizonyítékot és a nem mért gondolat/érzelem mezőt.
 
 **Fontos:** ez egy előzetes vizuális munkaváltozat, nem a megadott FigJam-tábla natív exportja. A tanári FigJam-feladatot a FigJam-ben is létre kell hozni. A valós P-kódos interjúk után a személyalapú journey mapet frissíteni kell; a gondolatok és érzések csak résztvevői bizonyítékból tölthetők ki.
 
