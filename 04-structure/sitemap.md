@@ -386,3 +386,56 @@ A 4. lépés csak akkor jelölhető késznek, ha az alábbi vizuális anyagok t�
 - `04-structure/img/wireframes.png` – a Figma 03 Wireframes oldal 6–8 frame-jének exportja.
 
 A jelenlegi repository-ban ezek az exportok még nem szerepelnek.
+
+## 13. Reszponzív webes megjelenés és következetes navigáció
+
+**Platformdöntés:** az Autómosó Check egyetlen reszponzív webalkalmazás. A mobilnézet nem külön natív mobilalkalmazás, hanem ugyanannak a webes felületnek az átrendezett, érintésre optimalizált változata.
+
+### Mobilnézet
+
+- **Felső fejléc:** az Autómosó Check felirat vagy logó, az aktuális oldal címe és – aloldalakon – jól látható vissza gomb.
+- **Alsó fő navigáció:** három állandó menüpont: **Keresés**, **Összehasonlítás**, **Profil**. Az aktív menüpont vizuálisan egyértelmű.
+- **Tartalom:** egyoszlopos elrendezés, egymás alá rendezett kártyák és jól olvasható címkék.
+- **Térkép és lista:** a felhasználó egyértelmű kapcsolóval válthat a térképes és a listás megjelenítés között; a váltás nem törli a keresést vagy a kiválasztott szűrőket.
+- **Szűrők:** a keresési találatok képernyőjén alulról felnyíló panelen jelennek meg; alkalmazás és törlés után a találati lista frissül.
+- **Összehasonlítás:** mobilon a fontos összehasonlítási szempontok egymás alatti, egymással könnyen összevethető sorokban jelenjenek meg, ne kelljen széles táblázatot vízszintesen görgetni.
+- **Érintési felületek:** a gombok és vezérlők mérete és távolsága tegye kényelmessé az egykezes használatot.
+
+### Asztali és táblagépes nézet
+
+- **Navigáció:** ugyanaz a három fő menüpont a felső fejlécben.
+- **Rács:** asztali nézetben 12 oszlopos, mobilnézetben 4 oszlopos rács; a tartalom szélessége a képernyőhöz igazodik.
+- **Keresés:** nagyobb képernyőn a térkép és a találati lista egymás mellett jelenhet meg.
+- **Összehasonlítás:** a szolgáltatások és adatok táblázatos, egymás melletti elrendezésben is áttekinthetők.
+
+### Visszalépés és a keresési kontextus megőrzése
+
+A navigáció minden képernyőn azonos logikát követ. A felhasználó a fő menüpontokon keresztül bármikor elérheti a Keresést, az Összehasonlítást vagy a Profilt; a vissza gomb pedig az előző képernyőre, nem automatikusan a kezdőlapra visz.
+
+| Kiinduló képernyő | Visszalépés célja | Megőrzendő állapot |
+|---|---|---|
+| Találatok / szűrés | Keresés | Keresési hely, nézet és korábban kiválasztott szűrők |
+| Autómosó adatlapja | Az a képernyő, ahonnan az adatlap megnyílt | Találati lista vagy összehasonlítás, görgetési hely és kiválasztás |
+| Összehasonlítás | Találatok vagy az előző adatlap | Kiválasztott autómosók |
+| Értékelések | Az adott autómosó adatlapja | Megnyitott autómosó |
+| Értékelés beküldése | Az értékelések vagy adatlap | Az addig megadott, még el nem küldött tartalom, amennyiben biztonságosan megőrizhető |
+| Bejelentkezés / regisztráció | Az eredeti értékelési folyamat | Az értékelt autómosó és a megkezdett művelet |
+| Profil aloldalai | Profil főoldala | A felhasználó korábban megnyitott profilnézete |
+
+**Kötelező visszautak:**
+- Minden aloldalon legyen jól látható, szöveges vagy ikonos vissza gomb.
+- A böngésző vissza funkciója is működjön.
+- Az adatlapról legyen egyértelmű visszaút a találatokhoz, és külön művelet az összehasonlításhoz.
+- A fő navigáció ne tűnjön el a folyamat közben; az értékelés beküldése és a hitelesítési képernyők is elérhetők maradjanak a fő menüpontokból.
+- A visszalépés ne törölje a felhasználó már megadott keresési feltételeit vagy összehasonlítási választásait.
+
+### Tartalmi és állapotkezelési szabályok
+
+- A hiányzó adatot **„Nincs megerősített adat”** vagy **„Jelenleg nem érhető el”** felirat jelezze; az alkalmazás ne találjon ki árat, felszereltséget vagy várakozási időt.
+- A közösségi állapotjelzéseknél mindig jelenjen meg a beküldés ideje; régi jelzés ne kapjon „aktuális” státuszt.
+- A sikeres műveleteket rövid, egyértelmű visszajelzés kövesse.
+- A hibaüzenet mondja el, mi történt, és mi a következő lehetséges lépés.
+- Az értékelés beküldése maradjon önkéntes; a keresés, szűrés, adatlap és összehasonlítás vendégként is használható.
+
+**Tervezési cél:** a mobilfelhasználó legfeljebb néhány könnyen felismerhető döntési ponttal jusson el a kereséstől a kiválasztott autómosó adatlapjáig, és minden pontból vissza tudjon térni anélkül, hogy elveszítené a korábbi választásait.
+
