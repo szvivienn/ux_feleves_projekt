@@ -11,16 +11,16 @@ A projekt célja, hogy az autósok egy helyen találják meg és hasonlítsák �
 | Tervezés | [Figma](https://www.figma.com/design/DngnPRv3WdR38sRHnnX31a/Untitled?t=T1eRs2374mtOHsdG-0) |
 | Kutatás és struktúra | [FigJam](https://www.figma.com/board/YF9kSnKt08DoUK1e3jSdbx/ux-research-szucs-vivien?node-id=0-1&p=f&t=T1eRs2374mtOHsdG-0) |
 
-## Projektállapot
+## Állapot
 
 | Állapot | Projektfázis |
-|---|---|
-| 🟢 | 1. lépés – Ötlet és referenciák |
-| 🟢 | 2. lépés – Benchmark és kutatás |
-| 🟢 | 3. lépés – Insightok, perszóna, journey map és probléma |
-| 🟢 | 4. lépés – Koncepció, oldaltérkép, user flow és drótvázak |
-| ⚪ | 5. lépés – UI kit, képernyők és heurisztikus értékelés |
-| ⚪ | 6. lépés – Prototípus, teszt és esettanulmány |
+|:---:|---|
+| ✅ | 1. lépés - Ötlet és referenciák (határidő: 2. alkalom) |
+| ✅ | 2. lépés - Benchmark és interjúk (határidő: 3. alkalom) |
+| ✅ | 3. lépés - Insightok, perszóna, journey map, probléma (határidő: 4. alkalom) |
+| ✅ | 4. lépés - Koncepció, oldaltérkép, user flow, drótvázak (határidő: 5. alkalom) |
+| ⬜ | 5. lépés - UI kit, képernyők, heurisztikus értékelés (határidő: 6. alkalom) |
+| ⬜ | 6. lépés - Prototípus, teszt, esettanulmány (határidő: záró bemutató) |
 
 ## Repository felépítése
 
