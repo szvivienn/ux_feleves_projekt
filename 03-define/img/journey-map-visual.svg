@@ -1,62 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1370" viewBox="0 0 1800 1370">
-<rect width="1800" height="1370" fill="#F4F7F7"/>
-<text x="54" y="66" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#314650">Autómosó Check – felhasználói út</text>
-<text x="54" y="105" font-family="Arial,sans-serif" font-size="19" fill="#64777E">Öt szakasz, a METU által kért öt nézőponttal · 11 anonim kérdőíves válasz alapján összeállított előzetes térkép</text><rect x="54" y="130" width="1692" height="56" rx="12" fill="#FFFFFF" stroke="#D9E3E5"/>
-<text x="78" y="165" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#D97706">MÓDSZERTAN</text>
-<text x="235" y="165" font-family="Arial,sans-serif" font-size="16" fill="#26383E">Az anonim kérdőív nem követte végig egyéni résztvevők útját; a gondolatok és érzések nem közvetlenül mért adatok.</text><rect x="245" y="208" width="294" height="66" rx="12" fill="#314650"/><text x="261" y="247" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">1. MOSÁSI IGÉNY</text><rect x="551" y="208" width="294" height="66" rx="12" fill="#314650"/><text x="567" y="247" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">2. KERESÉS</text><rect x="857" y="208" width="294" height="66" rx="12" fill="#314650"/><text x="873" y="247" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">3. MÉRLEGELÉS</text><rect x="1163" y="208" width="294" height="66" rx="12" fill="#314650"/><text x="1179" y="247" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">4. INFORMÁCIÓK ELLENŐRZÉSE</text><rect x="1469" y="208" width="294" height="66" rx="12" fill="#314650"/><text x="1485" y="247" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">5. VÁLASZTÁS ÉS HASZNÁLAT</text><rect x="54" y="290" width="176" height="186" rx="14" fill="#EEF3F5" stroke="#D9E3E5"/><text x="72" y="324" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#314650">CSELEKVÉSEK</text><rect x="245" y="290" width="294" height="186" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="260" y="322" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Felmerül az autómosás</text>
-<text x="260" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">igénye. A mintában a</text>
-<text x="260" y="364" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">leggyakoribb gyakoriság:</text>
-<text x="260" y="385" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">havonta egyszer (6/11).</text><rect x="551" y="290" width="294" height="186" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="566" y="322" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Többségében ismert</text>
-<text x="566" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">autómosót választ (8/11).</text>
-<text x="566" y="364" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Google Térkép: 2 fő;</text>
-<text x="566" y="385" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">ajánlás: 1; véletlen: 1.</text><rect x="857" y="290" width="294" height="186" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><rect x="871" y="302" width="90" height="23" rx="11" fill="#E9F7F6"/><text x="884" y="319" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#314650">KUTATÁSI ADAT</text><text x="872" y="349" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Mérlegeli a mosási</text>
-<text x="872" y="370" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">minőséget (7/11), a rövid</text>
-<text x="872" y="391" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">várakozást (7/11), a</text>
-<text x="872" y="412" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">közelséget (6/11).</text><rect x="1163" y="290" width="294" height="186" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="1178" y="322" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Előzetes adatokat keres:</text>
-<text x="1178" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">felszereltség (7/11),</text>
-<text x="1178" y="364" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">várakozás (7/11), hiba-</text>
-<text x="1178" y="385" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">jelzés és fizetés (5–5/11).</text><rect x="1469" y="290" width="294" height="186" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="1484" y="322" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Kiválasztja a helyet,</text>
-<text x="1484" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">majd a helyszínen</text>
-<text x="1484" y="364" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">megtapasztalja a mosás</text>
-<text x="1484" y="385" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">tényleges minőségét.</text><rect x="54" y="490" width="176" height="150" rx="14" fill="#EEF3F5" stroke="#D9E3E5"/><text x="72" y="524" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#314650">GONDOLATOK</text><rect x="245" y="490" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="260" y="522" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A kérdőív ezt</text>
-<text x="260" y="543" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">nem vizsgálta.</text><rect x="551" y="490" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="566" y="522" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A kérdőív ezt</text>
-<text x="566" y="543" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">nem vizsgálta.</text><rect x="857" y="490" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><rect x="871" y="502" width="180" height="23" rx="11" fill="#FFF4E7"/><text x="884" y="519" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#D97706">TERVEZŐI KÖVETKEZTETÉS</text><text x="872" y="549" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Tervezői következtetés:</text>
-<text x="872" y="570" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Megfelelő lesz a mosás</text>
-<text x="872" y="591" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">minősége és a várakozás?</text><rect x="1163" y="490" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="1178" y="522" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Működnek a szükséges</text>
-<text x="1178" y="543" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">berendezések? Mennyi</text>
-<text x="1178" y="564" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">időt kell várni?</text><rect x="1469" y="490" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="1484" y="522" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A kérdőív ezt</text>
-<text x="1484" y="543" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">nem vizsgálta.</text><rect x="54" y="654" width="176" height="150" rx="14" fill="#EEF3F5" stroke="#D9E3E5"/><text x="72" y="688" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#314650">ÉRZÉSEK</text><rect x="245" y="654" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><rect x="259" y="666" width="135" height="23" rx="11" fill="#EEF3F5"/><text x="272" y="683" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#64777E">NEM MÉRT ADAT</text><text x="260" y="713" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A kérdőív nem mérte</text>
-<text x="260" y="734" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">közvetlenül.</text><rect x="551" y="654" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><rect x="565" y="666" width="135" height="23" rx="11" fill="#EEF3F5"/><text x="578" y="683" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#64777E">NEM MÉRT ADAT</text><text x="566" y="713" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A kérdőív nem mérte</text>
-<text x="566" y="734" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">közvetlenül.</text><rect x="857" y="654" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><rect x="871" y="666" width="135" height="23" rx="11" fill="#EEF3F5"/><text x="884" y="683" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#64777E">NEM MÉRT ADAT</text><text x="872" y="713" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A kérdőív nem mérte</text>
-<text x="872" y="734" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">közvetlenül.</text><rect x="1163" y="654" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><rect x="1177" y="666" width="135" height="23" rx="11" fill="#EEF3F5"/><text x="1190" y="683" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#64777E">NEM MÉRT ADAT</text><text x="1178" y="713" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A bizonytalanság</text>
-<text x="1178" y="734" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">lehetséges értelmezés,</text>
-<text x="1178" y="755" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">nem mért adat.</text><rect x="1469" y="654" width="294" height="150" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><rect x="1483" y="666" width="135" height="23" rx="11" fill="#EEF3F5"/><text x="1496" y="683" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#64777E">NEM MÉRT ADAT</text><text x="1484" y="713" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A kérdőív nem mérte</text>
-<text x="1484" y="734" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">közvetlenül.</text><rect x="54" y="818" width="176" height="200" rx="14" fill="#FFF4E7" stroke="#D9E3E5"/><text x="72" y="852" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#314650">FÁJDALOMPONTOK</text><rect x="245" y="818" width="294" height="200" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="260" y="850" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A kutatás nem azonosított</text>
-<text x="260" y="871" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">külön problémát ebben</text>
-<text x="260" y="892" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">a szakaszban.</text><rect x="551" y="818" width="294" height="200" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="566" y="850" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">9/11 válaszadónak</text>
-<text x="566" y="871" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">előfordult új vagy</text>
-<text x="566" y="892" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">ismeretlen helyen mosót</text>
-<text x="566" y="913" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">keresnie. 2/11: soha.</text><rect x="857" y="818" width="294" height="200" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="872" y="850" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Választási nehézség:</text>
-<text x="872" y="871" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">várakozás (4/11), a</text>
-<text x="872" y="892" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">mosás eredményének</text>
-<text x="872" y="913" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">bizonytalansága (3/11).</text>
-<text x="872" y="934" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Fizetési mód (2/11).</text><rect x="1163" y="818" width="294" height="200" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="1178" y="850" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A felszereltség és a</text>
-<text x="1178" y="871" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">várakozás előzetes</text>
-<text x="1178" y="892" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">ismerete 7–7 főnek fontos;</text>
-<text x="1178" y="913" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">hibajelzés 5 főnek.</text><rect x="1469" y="818" width="294" height="200" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="1484" y="850" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Tapasztalt probléma:</text>
-<text x="1484" y="871" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">várakozás (8/11),</text>
-<text x="1484" y="892" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">nem megfelelő hab (6/11),</text>
-<text x="1484" y="913" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">gyenge víznyomás és</text>
-<text x="1484" y="934" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">porszívóhiba (5–5/11).</text><rect x="54" y="1034" width="176" height="190" rx="14" fill="#E9F7F6" stroke="#D9E3E5"/><text x="72" y="1068" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#314650">LEHETŐSÉGEK</text><rect x="245" y="1034" width="294" height="190" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="260" y="1066" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">A mosási igényhez és</text>
-<text x="260" y="1087" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">szolgáltatástípushoz</text>
-<text x="260" y="1108" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">illeszkedő keresés.</text><rect x="551" y="1034" width="294" height="190" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="566" y="1066" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Egyszerű térképes</text>
-<text x="566" y="1087" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">keresés és a közeli</text>
-<text x="566" y="1108" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">autómosók áttekintése.</text><rect x="857" y="1034" width="294" height="190" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="872" y="1066" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Szűrés és azonos</text>
-<text x="872" y="1087" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">szempontú, könnyen</text>
-<text x="872" y="1108" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">összehasonlítható adatok.</text><rect x="1163" y="1034" width="294" height="190" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="1178" y="1066" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Részletes adatlap,</text>
-<text x="1178" y="1087" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">frissítési időponttal</text>
-<text x="1178" y="1108" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">jelzett hibák és</text>
-<text x="1178" y="1129" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">várakozási információk.</text><rect x="1469" y="1034" width="294" height="190" rx="14" fill="#FFFFFF" stroke="#D9E3E5"/><text x="1484" y="1066" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">Önkéntes, időbélyeges</text>
-<text x="1484" y="1087" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">visszajelzések a</text>
-<text x="1484" y="1108" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">berendezésekről és</text>
-<text x="1484" y="1129" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#26383E">a mosási tapasztalatról.</text><text x="54" y="1268" font-family="Arial,sans-serif" font-size="15" fill="#64777E">Forrás: Autómosó-használati szokások – UX-kutatás, Google Forms, 11 anonim kitöltés. A többválaszos kérdések több jelölést engedtek.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+<rect width="1600" height="980" fill="#F5F8F8"/>
+<text x="60" y="72" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#314650">Autómosó Check – hogyan választ autómosót?</text>
+<text x="60" y="116" font-family="Arial,sans-serif" font-size="21" fill="#64777E">A 11 anonim kérdőív válaszai alapján · öt egyszerű lépés</text>
+
+<path d="M330 430 H365 M635 430 H670 M940 430 H975 M1245 430 H1280" stroke="#9BB0B5" stroke-width="5" stroke-linecap="round"/>
+<path d="M352 418 L366 430 L352 442 M657 418 L671 430 L657 442 M962 418 L976 430 L962 442 M1267 418 L1281 430 L1267 442" fill="none" stroke="#9BB0B5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+<g font-family="Arial,sans-serif">
+<rect x="60" y="190" width="270" height="480" rx="22" fill="#FFFFFF" stroke="#D9E3E5" stroke-width="2"/>
+<circle cx="98" cy="235" r="22" fill="#20B7B0"/>
+<text x="98" y="243" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
+<text x="132" y="242" font-size="23" font-weight="700" fill="#314650">Autót kell mosni</text>
+<text x="86" y="300" font-size="20" fill="#26383E">Felmerül az igény,</text>
+<text x="86" y="330" font-size="20" fill="#26383E">hogy le kell mosni</text>
+<text x="86" y="360" font-size="20" fill="#26383E">az autót.</text>
+<rect x="82" y="405" width="226" height="95" rx="14" fill="#E9F7F6"/>
+<text x="98" y="439" font-size="29" font-weight="700" fill="#168E89">6 / 11</text>
+<text x="98" y="471" font-size="17" fill="#26383E">havonta egyszer mos autót</text>
+<text x="86" y="555" font-size="17" fill="#64777E">A kérdőív nem vizsgálta,</text>
+<text x="86" y="581" font-size="17" fill="#64777E">mi indítja el a döntést.</text>
+
+<rect x="365" y="190" width="270" height="480" rx="22" fill="#FFFFFF" stroke="#D9E3E5" stroke-width="2"/>
+<circle cx="403" cy="235" r="22" fill="#20B7B0"/>
+<text x="403" y="243" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
+<text x="437" y="242" font-size="23" font-weight="700" fill="#314650">Autómosót keres</text>
+<text x="391" y="300" font-size="20" fill="#26383E">Megnézi, hová</text>
+<text x="391" y="330" font-size="20" fill="#26383E">tud menni mosni.</text>
+<rect x="387" y="405" width="226" height="95" rx="14" fill="#E9F7F6"/>
+<text x="403" y="439" font-size="29" font-weight="700" fill="#168E89">8 / 11</text>
+<text x="403" y="471" font-size="17" fill="#26383E">többnyire ismert helyet választ</text>
+<text x="391" y="555" font-size="17" fill="#64777E">9 fővel már előfordult,</text>
+<text x="391" y="581" font-size="17" fill="#64777E">hogy új helyen keresett.</text>
+
+<rect x="670" y="190" width="270" height="480" rx="22" fill="#FFFFFF" stroke="#D9E3E5" stroke-width="2"/>
+<circle cx="708" cy="235" r="22" fill="#20B7B0"/>
+<text x="708" y="243" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">3</text>
+<text x="742" y="242" font-size="23" font-weight="700" fill="#314650">Mérlegel</text>
+<text x="696" y="300" font-size="20" fill="#26383E">Azt nézi, melyik</text>
+<text x="696" y="330" font-size="20" fill="#26383E">autómosó felel meg</text>
+<text x="696" y="360" font-size="20" fill="#26383E">az igényeinek.</text>
+<rect x="692" y="405" width="226" height="125" rx="14" fill="#FFF4E7"/>
+<text x="708" y="439" font-size="17" font-weight="700" fill="#A75C00">Mi számít?</text>
+<text x="708" y="473" font-size="19" fill="#26383E">Mosási minőség 7/11</text>
+<text x="708" y="503" font-size="19" fill="#26383E">Rövid várakozás 7/11</text>
+<text x="696" y="580" font-size="17" fill="#64777E">A közelség is fontos:</text>
+<text x="696" y="606" font-size="17" fill="#64777E">6 válaszadó jelölte.</text>
+
+<rect x="975" y="190" width="270" height="480" rx="22" fill="#FFFFFF" stroke="#D9E3E5" stroke-width="2"/>
+<circle cx="1013" cy="235" r="22" fill="#20B7B0"/>
+<text x="1013" y="243" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">4</text>
+<text x="1047" y="242" font-size="23" font-weight="700" fill="#314650">Ellenőrzi az adatokat</text>
+<text x="1001" y="300" font-size="20" fill="#26383E">Indulás előtt szeretné</text>
+<text x="1001" y="330" font-size="20" fill="#26383E">tudni, mire számíthat.</text>
+<rect x="997" y="385" width="226" height="165" rx="14" fill="#E9F7F6"/>
+<text x="1013" y="419" font-size="17" font-weight="700" fill="#168E89">Mit nézne meg?</text>
+<text x="1013" y="453" font-size="18" fill="#26383E">Felszereltség 7/11</text>
+<text x="1013" y="483" font-size="18" fill="#26383E">Várakozás 7/11</text>
+<text x="1013" y="513" font-size="18" fill="#26383E">Hibajelzés 5/11</text>
+<text x="1001" y="600" font-size="17" fill="#64777E">Fizetési módok: 5/11</text>
+
+<rect x="1280" y="190" width="270" height="480" rx="22" fill="#FFFFFF" stroke="#D9E3E5" stroke-width="2"/>
+<circle cx="1318" cy="235" r="22" fill="#20B7B0"/>
+<text x="1318" y="243" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">5</text>
+<text x="1352" y="242" font-size="23" font-weight="700" fill="#314650">Elmegy és használja</text>
+<text x="1306" y="300" font-size="20" fill="#26383E">A helyszínen derül ki,</text>
+<text x="1306" y="330" font-size="20" fill="#26383E">mennyire működik jól</text>
+<text x="1306" y="360" font-size="20" fill="#26383E">a szolgáltatás.</text>
+<rect x="1302" y="405" width="226" height="125" rx="14" fill="#FFF4E7"/>
+<text x="1318" y="439" font-size="17" font-weight="700" fill="#A75C00">Korábbi problémák</text>
+<text x="1318" y="473" font-size="19" fill="#26383E">Várakozás 8/11</text>
+<text x="1318" y="503" font-size="19" fill="#26383E">Rossz mosószer 6/11</text>
+<text x="1306" y="580" font-size="17" fill="#64777E">Gyenge víznyomás és</text>
+<text x="1306" y="606" font-size="17" fill="#64777E">porszívóhiba: 5–5/11</text>
+</g>
+
+<rect x="60" y="720" width="1490" height="120" rx="20" fill="#314650"/>
+<text x="90" y="765" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Mit jelent ez az alkalmazás tervezésénél?</text>
+<text x="90" y="803" font-family="Arial,sans-serif" font-size="19" fill="#FFFFFF">Egy helyen lehessen megnézni az autómosók felszereltségét, árait, fizetési módjait, várakozási idejét és aktuális hibáit.</text>
+
+<text x="60" y="895" font-family="Arial,sans-serif" font-size="16" fill="#64777E">Megjegyzés: a kérdőív a gondolatokat és érzéseket nem mérte közvetlenül. A diagram ezért a lépéseket és a számszerű kutatási eredményeket mutatja.</text>
+<text x="60" y="925" font-family="Arial,sans-serif" font-size="16" fill="#64777E">Forrás: Autómosó-használati szokások – UX-kutatás, 11 anonim válasz. A százalékos arányok helyett válaszadószám szerepel.</text>
+</svg>
