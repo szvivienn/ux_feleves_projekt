@@ -1,51 +1,34 @@
 # Journey Map – Autómosó Check
 
 **Projektlépés:** 3. Definiálás  
-**Állapot:** A 11 anonim kérdőíves válasz alapján összeállított, előzetes felhasználói út
+**Állapot:** előzetes, kérdőíves összesítésből felépített journey map; nem egyetlen résztvevő megfigyelt útja.
 
-> **Módszertani megjegyzés:** A kérdőív anonim volt, és nem követte végig egy-egy válaszadó teljes autómosó-keresési folyamatát. A térkép ezért az összesített válaszokból kirajzolódó lépéseket és problémákat mutatja be, nem egy konkrét személy megfigyelt útját.
+> **Módszertani megjegyzés:** A Google Forms-kérdőív 11 anonim válasza nem köthető össze egyetlen személy teljes keresési és használati folyamatává. A táblázat ezért a kérdőívben szereplő viselkedések és problémák alapján összesített, előzetes térkép. A résztvevői gondolatokat és érzelmeket a kérdőív nem mérte; ezeket nem következtetem ki és nem találom ki.
 
-## A felhasználói út
+## Ötszakaszos, előzetes felhasználói út
 
-A diagram öt egyszerű lépésben mutatja be, hogyan választ autómosót a felhasználó. A számok a 11 kérdőíves válaszból származnak.
-
-**FigJam-export:** a tanár által kért ötsoros, öt szakaszból álló vizuális Journey Mapet a FigJam-táblán kell elkészíteni, majd `03-define/img/journey-map.png` néven exportálni. A lentebbi egyszerű folyamatábra csak a fő lépéseket foglalja össze; nem helyettesíti ezt az exportot.
-
-```mermaid
-flowchart LR
-    A["1. AUTÓMOSÁS IGÉNYE<br/>6/11 havonta egyszer mos autót"] 
-    B["2. KERESÉS<br/>8/11 többnyire ismert helyet választ"]
-    C["3. MÉRLEGELÉS<br/>7/11-nek fontos a jó mosási minőség<br/>7/11-nek fontos a rövid várakozás"]
-    D["4. ADATOK ELLENŐRZÉSE<br/>7/11 felszereltséget és várakozást is látna előre"]
-    E["5. VÁLASZTÁS ÉS HASZNÁLAT<br/>8/11 tapasztalt már hosszú várakozást"]
-    A --> B --> C --> D --> E
-```
-
-## Mi nehezíti leginkább a választást?
-
-A választás előtt a válaszadók a felszereltségről, várakozási időről, fizetési lehetőségekről és az aktuális hibákról szeretnének tájékozódni. A leggyakrabban megjelölt használati probléma a hosszú várakozás volt.
-
-- **Felszereltség:** 7/11 válaszadó szeretné előre látni.
-- **Várakozási idő:** 7/11 válaszadó szeretné előre látni.
-- **Aktuális hibajelzések:** 5/11 válaszadó szeretné látni.
-- **Hosszú várakozást már tapasztalt:** 8/11 válaszadó.
-
-## Legrosszabb szakasz
-
-**A legnagyobb nehézséget az információk ellenőrzése és a választás előtti tájékozódás jelenti.**
-
-Ezt az támasztja alá, hogy a felszereltséget és az aktuális várakozási időt 7-7 válaszadó szeretné előre látni, az aktuális hibajelzéseket pedig 5 fő. A választás legnagyobb nehézségeként 4 fő a hosszú várakozást jelölte meg.
-
-**Tervezési lehetőség:** az alkalmazás egy helyen, könnyen összehasonlítható formában mutassa meg az autómosók felszereltségét, árait, fizetési lehetőségeit és aktuális állapotát.
+| Szakasz | Tevékenység a kérdőíves adatok alapján | Kapcsolódó információ / érintkezési pont | Nehézség vagy kérdés | Bizonyíték |
+|---|---|---|---|---|
+| 1. Autómosás igénye | A felhasználó eldönti, hogy autót mosat. | Saját autó, megszokott mosási rutin, mosótípus. | A kérdőív nem tárta fel, pontosan mi váltja ki az igényt. | 11/11 válaszadó saját autóval rendelkezik; 6/11 havonta egyszer, 2/11 hetente használ autómosót. |
+| 2. Hely keresése | A felhasználó a megszokott helyet választja, vagy új helyet keres. | Ismert autómosó, Google Maps, ismerősi ajánlás. | Új vagy ismeretlen hely esetén több információra lehet szükség. | 8/11 többnyire ismert helyet választ; 9/11 legalább ritkán már keresett új vagy ismeretlen autómosót. |
+| 3. Lehetőségek mérlegelése | A felhasználó összeveti a helyeket és a számára fontos szempontokat. | Mosási minőség, várakozási idő, elhelyezkedés, felszereltség. | Az információk nem feltétlenül találhatók meg egy helyen és azonos formában. | A mosási minőséget és a rövid várakozást 7–7 fő, a helyszínt 6 fő jelölte meg választási szempontként. |
+| 4. Adatok ellenőrzése | A felhasználó ellenőrzi, hogy a helyen rendelkezésre áll-e a szükséges szolgáltatás és berendezés. | Felszereltség, aktuális várakozás, hibajelzés, fizetési mód, ár. | Nem biztos, hogy előre kiderül a berendezések aktuális működése vagy a várakozás. | A felszereltséget és a várakozási időt 7–7 fő, az aktuális hibákat és fizetési módokat 5–5 fő szeretné előre látni. |
+| 5. Érkezés és használat | A felhasználó a helyszínen igénybe veszi a szolgáltatást. | Mosóberendezések, hab és vegyszer, porszívó, fizetőautomata, várakozás. | Hosszú várakozás, gyenge vagy hibás berendezés, nem megfelelő hab. | 8 fő tapasztalt hosszú várakozást; 6 fő nem megfelelő mosószert vagy habot; 5–5 fő nem működő porszívót vagy gyenge víznyomást jelölt meg. |
 
 ## Gondolatok és érzések
 
-A kérdőív nem kérdezett rá közvetlenül arra, hogy a felhasználók az egyes lépésekben mit gondolnak vagy milyen érzéseket élnek át. Ezeket ezért nem állítom tényként, és nem találok ki hozzájuk idézeteket.
+A kérdőív nem kérdezett rá az egyes szakaszokban megjelenő konkrét gondolatokra és érzelmekre. Ezeket a valódi interjúk során kell feltárni, majd a FigJam Journey Mapben a résztvevők saját megfogalmazásával rögzíteni.
 
-## Kutatási korlátok
+## Legrosszabb szakasz
 
-A kutatás 11 anonim, önbevalláson alapuló kérdőíves válaszból áll, ezért nem reprezentatív. A teljes felhasználói út közvetlen megfigyelése nem történt meg. A térkép előzetes, kérdőíves adatokból készített összefoglaló; kvalitatív interjúkkal és megfigyeléssel később tovább pontosítható.
+**A legnagyobb, a kérdőív alapján azonosítható bizonytalanság a választás előtti adatok ellenőrzésénél jelenik meg.**
 
-**Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 11 anonim kitöltés.
+A felszereltséget és az aktuális várakozási időt 7–7 válaszadó szeretné előre látni, az aktuális hibajelzéseket és a fizetési lehetőségeket pedig 5–5 fő jelölte meg. A használati problémák között ugyanakkor a hosszú várakozás jelent meg a legtöbbször (8/11). Ezért a döntés előtti információk mellett az adatok frissességének feltüntetése is fontos tervezési szempont.
+
+## FigJam-export – hiányzó leadandó
+
+A tanári követelmény szerinti, a perszóna mai fő feladatára épülő ötsoros Journey Mapet a FigJam-táblán kell létrehozni, majd `03-define/img/journey-map.png` néven exportálni. A jelenlegi Markdown-táblázat az adatokat rendezi, de **nem helyettesíti a FigJam-táblát és annak exportját**. Hiteles, személyalapú változat csak a valódi interjúk után készíthető el.
+
+**Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 11 anonim kitöltés, 2026. december 26-i export.
 
 **Kapcsolódó dokumentumok:** `03-define/insights.md`, `03-define/persona.md` és `03-define/problem.md`.
