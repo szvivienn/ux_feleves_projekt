@@ -7,6 +7,8 @@
 
 ## 1. Résztvevői kör és anonimitás
 
+**Tervezett interjúszám:** 3–5 fő; a tanári minimum 3 külön résztvevő. Minden résztvevőnek külön P-kódos jegyzetfájlja legyen (P1, P2, P3, szükség esetén P4 és P5). Interjúnként legalább 10 konkrét megfigyelést vagy idézetet kell rögzíteni. Legalább egy interjú során a versenytárs tényleges használatát is meg kell figyelni.
+
 Olyan résztvevőt keress, aki saját autót használ, és az elmúlt hónapokban legalább egyszer igénybe vett autómosót. A résztvevőket a nyilvános repository-ban P1, P2, P3 stb. kóddal jelöld.
 
 Ne rögzíts nevet, e-mail-címet, telefonszámot, rendszámot, arcot vagy más azonosító adatot. Hang- vagy videófelvétel ne készüljön. A jegyzeteket a résztvevő saját szavaival, amennyire lehet szó szerint rögzítsd.
