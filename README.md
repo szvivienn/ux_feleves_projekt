@@ -98,5 +98,4 @@
 
 ### AI-használat
 
-> **ChatGPT-GO:** A projektötlet megfogalmazásának, a referenciaelemzések és a dokumentáció szövegváltozatainak elkészítésében használtam. A projekt témáját, funkcióit, referenciaanyagait és tervezési irányát saját döntéseim alapján határoztam meg. Az elkészült szövegeket a saját projektemhez igazítottam és ellenőriztem.
-
+> **ChatGPT Go:** A projektötlet, a referencia- és benchmarkdokumentáció, valamint a kutatási eredmények előzetes összegzésének és a Markdown-fájlok szerkesztésének támogatására használtam. A kérdőív számait az eredeti CSV-export alapján ellenőriztem. Az AI által javasolt szövegeket a projekt koncepciójához igazítottam és ellenőriztem. Valódi interjúkat, résztvevői idézeteket, megfigyeléseket vagy FigJam/Figma-exportokat nem generáltam; ezek csak tényleges kutatás és tervezőmunka után kerülhetnek a projektbe.
