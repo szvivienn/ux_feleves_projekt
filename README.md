@@ -98,4 +98,12 @@
 
 ### AI-használat
 
-> **ChatGPT Go:** A projektötlet, a referencia- és benchmarkdokumentáció, a kutatási eredmények előzetes összegzése, valamint a meglévő Markdown-fájlok ellenőrzése és szerkesztése során használtam. A kérdőív számait az eredeti CSV-export alapján ellenőriztem. Az AI által javasolt szövegeket a projekt koncepciójához igazítottam. Valódi interjúkat, résztvevői idézeteket, megfigyeléseket vagy FigJam/Figma-exportokat nem generáltam; ezeket tényleges kutatás és tervezőmunka alapján kell elkészíteni.
+> **ChatGPT Go – tervezői támogatás és ellenőrzés:**
+>
+> - **1. lépés – Ötlet és referenciák:** az ötlet megfogalmazásának, a referenciaanyagok leírásának és az első hipotézis pontosításának támogatása.
+> - **2. lépés – Kutatás:** az interjúvezető átdolgozása félig strukturált interjúprotokollá; a benchmark szöveges ellenőrzése és kiegészítő desk research; a kérdőív CSV-adatainak összesítése. A valós interjúkat és a versenytárs tényleges használatának megfigyelését nem az AI végezte.
+> - **3. lépés – Definiálás:** a 11 anonim kérdőív válaszainak összesítése, a számok ellenőrzése és a meglévő insight-, probléma-, kutatási összkép- és journey-map dokumentumok szerkesztése. Az AI nem készített fiktív P1–P5 interjút vagy személyalapú perszónát.
+> - **4. lépés – Struktúra:** az oldaltérkép, a navigációs visszautak, az állapotok és a reszponzív webes viselkedés specifikációjának szerkesztése. A Crazy 8s vázlatok, a FigJam user flow, valamint a Figma wireframe-ek és exportok tényleges elkészítése még hallgatói tervezőmunka.
+> - **5–6. lépés:** még nincs elkészült UI, prototípus vagy teszteredmény; ezeket nem jelölöm AI által létrehozott munkának.
+>
+> Az AI-t szövegezési, strukturálási és ellenőrzési segítségként használtam. A tervezési döntéseket a saját projektcélhoz és a kutatási adatokhoz igazítottam. Valódi résztvevői idézetet, megfigyelést, teszteredményt vagy Figma/FigJam-exportot nem generáltam.
