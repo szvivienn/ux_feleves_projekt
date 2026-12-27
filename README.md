@@ -98,17 +98,7 @@
 
 ### Vizuális munkaváltozatok
 
-Az alábbi képek a jelenlegi tervezési munkaváltozatokat mutatják. A kérdőíves ábrák K01–K11 kódokkal dolgoznak; a Figma/ FigJam eredeti szerkeszthető változatát még létre kell hozni.
-
-| Anyag | Előnézet / fájl |
-|---|---|
-| Előzetes affinitástérkép | [affinity-map.png](03-define/img/affinity-map.png) |
-| Kérdőíves journey map | [journey-map.png](03-define/img/journey-map.png) |
-| Fő user flow | [user-flow.png](04-structure/img/user-flow.png) |
-| 8 mobil-wireframe | [wireframes.png](04-structure/img/wireframes.png) |
-| UI kit munkaváltozat | [ui-kit.png](05-ui/img/ui-kit.png) |
-| 8 színes képernyő munkaváltozata | [screens.png](05-ui/img/screens.png) |
-| Előzetes bemutató | [case-study.pdf](06-prototype/case-study.pdf) |
+Az affinitástérkép, az előzetes journey map, a user flow, a nyolc wireframe, a UI kit, a képernyőtervek és az előzetes bemutató PDF elkészült. A bináris PNG/JPG/PDF fájlok külön, a repository mappaszerkezetét megtartó vizuális munkacsomagban vannak; a megfelelő fájlútvonalakra történő feltöltésük még szükséges. A GitHub ezen a ponton a szöveges dokumentációt tartalmazza.
 
 ### AI-használat
 
