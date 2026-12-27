@@ -7,7 +7,7 @@
 
 ## 1. Crazy 8s – kiválasztott ötletek
 
-**Vizuális munkaváltozat elkészült:** a `04-structure/img/crazy8s.jpg` fájl nyolc eltérő felületi irányt és mobil elrendezési ötletet mutat be. Ez **AI-val támogatott ideációs kiindulópont**, nem a hallgató által egyenként egy perc alatt, kézzel elkészített eredeti Crazy 8s gyakorlat.
+**Előzetes vizuális munkaváltozat:** nyolc eltérő felületi irányt és mobil elrendezési ötletet mutat be. Ez **AI-val támogatott ideációs kiindulópont**, nem a hallgató által egyenként egy perc alatt, kézzel elkészített eredeti Crazy 8s gyakorlat. A `04-structure/img/crazy8s.jpg` célfájl még nincs feltöltve a GitHub-repositoryba.
 
 **Kiválasztás:** a lap nyolc kiinduló megoldást tesz láthatóvá, de a két legerősebb irány végleges kiválasztását és indoklását a hallgatónak kell elvégeznie és a saját Figma/ FigJam munkájába átvezetnie. A tanári ideációs gyakorlat ezért még nem tekinthető teljesen lezártnak.
 
