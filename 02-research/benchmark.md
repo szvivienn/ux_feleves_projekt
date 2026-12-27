@@ -16,7 +16,7 @@ A három szolgáltatás közvetlenül kapcsolódik az autómosó-kereséshez, de
 
 A korábbi ötlet- és referenciadokumentumban két további megoldás is szerepelt, amelyeket kiegészítő desk researchként megtartok:
 
-- **Self Car Washes:** közvetlen, önkiszolgáló autómosó-kereső; különösen releváns, mert a kérdőív 11 válaszadójából 10 használ önkiszolgáló, magasnyomású mosót.
+- **Self Car Washes:** közvetlen, önkiszolgáló autómosó-kereső; különösen releváns, mert a 13 válaszos Google Forms-összesítésben 12 válaszadó jelölt önkiszolgáló, magasnyomású mosót.
 - **ISTOBAL Smartwash / ISTOBAL App:** gyártói ökoszisztéma az ISTOBAL-berendezésekhez; nem általános, több szolgáltatót összehasonlító kereső, de a gépállapot, a fizetés és a távoli vezérlés szempontjából kapcsolódó technológiai minta.
 
 Ezek nem változtatják meg a fő, háromszereplős benchmark összehasonlító táblázatát; kiegészítő forrásként külön szerepelnek.
