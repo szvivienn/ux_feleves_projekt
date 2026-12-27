@@ -17,9 +17,18 @@
 
 A kérdőív több kérdésénél több válasz is megjelölhető volt, ezért az ilyen kérdéseknél a válaszok összege meghaladhatja a 11 főt.
 
-## 2. A kérdőíves eredmények vizuális összefoglalója
+## 2. A kérdőíves eredmények ábrája
 
-![Autómosó Check – kérdőíves kutatási összkép](./img/survey-profile.svg)
+```mermaid
+flowchart TB
+    A["11 anonim kérdőíves válasz"] 
+    A --> B["11/11 saját autóval rendelkezik"]
+    A --> C["10/11 önkiszolgáló, magasnyomású mosót használ"]
+    A --> D["8/11 többnyire ismert autómosót választ"]
+    A --> E["7/11 számára fontos a mosási minőség"]
+    A --> F["7/11 számára fontos a rövid várakozás"]
+    A --> G["8/11 találkozott már hosszú várakozással"]
+```
 
 ## 3. Főbb kutatási megállapítások
 
