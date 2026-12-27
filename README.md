@@ -96,22 +96,13 @@
 
 <br><br><br>
 
-### Vizuális munkaváltozatok és fájlok
+### Vizuális anyagok státusza
 
-Az alábbi képek előzetes, AI-val támogatott munkaváltozatok. A megfelelő projektmappákban találhatók, de **nem helyettesítik a Figma- és FigJam-fájlokban elkészítendő, natív munkákat vagy exportokat**.
+A GitHub-repository jelenleg a projekt szöveges dokumentációját tartalmazza. A vizuális PNG/JPG-exportok és a `case-study.pdf` még nincsenek feltöltve a megfelelő mappákba, ezért itt nem szerepelnek működő képlinkként.
 
-| Fájl | Tartalom és státusz |
-|---|---|
-| `03-define/img/affinity-map.png` | 11 anonim kérdőívből készült, K01–K11 kódos előzetes témacsoportosítás; nem P-kódos interjú-affinitástérkép. |
-| `03-define/img/journey-map.png` | Ötszakaszos, kérdőíves összesítés; nem résztvevő-megfigyelésből készült személyes journey map. |
-| `04-structure/img/crazy8s.jpg` | AI-val támogatott nyolc koncepcióvázlat; nem a hallgató időzített, kézzel készített Crazy 8s gyakorlata. |
-| `04-structure/img/user-flow.png` | A fő felhasználói út előzetes vizuális terve; a FigJam-táblán is fel kell építeni. |
-| `04-structure/img/wireframes.png` | Nyolc mobilképernyő munkaváltozata; nem a Figma 03 Wireframes oldal natív exportja. |
-| `05-ui/img/ui-kit.png` és `05-ui/img/screens.png` | Előzetes UI kit- és képernyőtervek; a Figma 04 UI kit és 05 Screens oldalak még szükségesek. |
-| `06-prototype/case-study.pdf` | Nyolcoldalas előzetes projektbemutató; nem végleges, teszteredményekkel igazolt esettanulmány. |
-| `06-prototype/img/` | A helyi HTML-előnézet mobil- és asztali képernyőképei; nem jelentenek kész Figma-prototípust. |
+A kapcsolódó szöveges specifikációk már megtalálhatók a megfelelő lépésmappákban: a kérdőíves összesítés és az előzetes journey map a `03-define/` mappában, az oldaltérkép és a fő user flow a `04-structure/` mappában, a heurisztikus review a `05-ui/review.md` fájlban, az előzetes esettanulmány pedig a `06-prototype/case-study.md` fájlban.
 
-A 2–6. projektlépés státusza ezért továbbra is nyitott. A hiányzó valódi interjúkat, FigJam/Figma-munkákat és felhasználói teszteket nem pótolják ezek a munkaváltozatok.
+A vizuális exportok feltöltése, a natív Figma/ FigJam-munkák és a valódi kutatási/tesztelési bizonyítékok továbbra is nyitott feladatok. Ezek hiányában a 2–6. projektlépés nincs késznek jelölve.
 
 ### AI-használat
 
