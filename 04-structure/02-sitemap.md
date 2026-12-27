@@ -544,6 +544,6 @@ Az oldaltérkép alapján a következő tervezési feladatok következnek:
 - `03-define/journey-map.md`
 - `03-define/problem.md`
 - `03-define/insights.md`
-- `04-structure/01-concept.md`
+- `04-structure/concept.md`
 
 **Kutatási forrás:** Autómosó-használati szokások – Google Forms, 11 válasz, 2026. december 26-i export.
