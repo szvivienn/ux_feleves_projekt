@@ -175,6 +175,22 @@ A vizuális rendszer a `01-idea/references.md` fájlban összegyűjtött referen
 
 A konkrét színértékek, betűstílusok és komponensvariánsok a tanári követelmény szerinti UI kitben készülnek el. A hat színstílust és az öt szövegstílust kontrasztellenőrzés után kell rögzíteni; a jelen dokumentum tervezési irányt ad, nem helyettesíti a Figma UI kitet.
 
+## 11. A korai koncepció pontosítása a kutatás alapján
+
+A korábbi ötletdokumentum még két hangsúlyosabb funkciót vetett fel: a felhasználói értékelés beküldéséhez kapcsolódó, körülbelül ötperces helyszíni jelenlét-ellenőrzést és a településenkénti autómosó-rangsort. Ezeket a lehetőségeket a kérdőíves eredmények alapján felülvizsgáltam.
+
+### Helyszínellenőrzés és értékelési hitelesség
+
+A 15. kérdésben 2 válaszadó jelölte meg az igazolt helyszíni használatot az értékelés hitelességének egyik lehetséges feltételeként; 3-an több különböző felhasználó véleményét, 2-en fényképes vagy videós visszajelzést, 1 fő pedig a friss értékelést választotta. A 16. kérdésben 6 válaszadó azt jelezte, hogy nem értékelt autómosót, és nem is szeretne; további 4 fő még nem értékelt, de gondolt rá.
+
+**Tervezési döntés:** az első verzióban az értékelés önkéntes marad, és nem kötjük automatikusan ötperces helyszíni jelenléthez. A helyszínellenőrzés később külön vizsgálható, de csak akkor kerülhet be, ha a használhatósága, adatvédelmi feltételei és technikai megbízhatósága igazolható. A keresés és összehasonlítás nem függhet a helyadatok megosztásától vagy az értékeléstől.
+
+### Településenkénti rangsor
+
+A korai ötlet a helyi rangsorolást is felvetette. A kérdőívben azonban nem szerepelt olyan közvetlen kérdés, amely a települési rangsor iránti igényt mérte volna; a rangsor fontosságát ezért a jelenlegi adatok nem támasztják alá.
+
+**Tervezési döntés:** a települési rangsor nem része az MVP-nek. Elsőként a keresés, a felszereltség és az árak összehasonlíthatósága, valamint a friss működési információk kapnak prioritást.
+
 ---
 
 **Kapcsolódó dokumentumok:**
