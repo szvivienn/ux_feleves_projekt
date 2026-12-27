@@ -70,6 +70,8 @@ A válaszadók számára fontos a tényleges mosási minőség és a szolgáltat
 - 6 válaszadó korábban nem értékelt autómosót, és nem is szeretne.
 - 5 válaszadó ritkán, 4 pedig soha nem olvas mások autómosókról írt véleményeiből.
 
+A 18. kérdésben az ár- és szolgáltatás-összehasonlítást 7 válaszadó jelölte meg. A várakozási idő megtekintését, a térképes keresést és a felhasználói értékeléseket 6-6 válaszadó választotta; a részletes felszereltségi adatokat és az aktuális állapotjelzéseket 5-5 válaszadó jelölte meg.
+
 **Mert:**
 
 Egy általános értékelési pontszám önmagában nem feltétlenül ad elegendő információt az egyes szolgáltatások és berendezések tényleges minőségéről. A felhasználók számára konkrét, a döntésüket segítő információkra is szükség van.
