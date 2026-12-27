@@ -8,11 +8,11 @@
 
 ## 1. Név és helyzet
 
-**Név:** Bence (fiktív név)
+**Név:** Felhasználó (semleges megnevezés)
 
 **Helyzet:**
 
-Bence saját autóval rendelkezik, és rendszeresen vesz igénybe autómosási szolgáltatásokat. Elsősorban önkiszolgáló, magasnyomású autómosót használ. Általában havonta egyszer mosatja az autóját, és többnyire már ismert, megszokott autómosót választ.
+A felhasználó saját autóval rendelkezik, és rendszeresen vesz igénybe autómosási szolgáltatásokat. Elsősorban önkiszolgáló, magasnyomású autómosót használ. Általában havonta egyszer mosatja az autóját, és többnyire már ismert, megszokott autómosót választ.
 
 Amikor új vagy ismeretlen helyen kell autómosót keresnie, fontos számára, hogy előzetesen tájékozódhasson a mosó felszereltségéről, szolgáltatásairól, fizetési lehetőségeiről és várakozási idejéről.
 
