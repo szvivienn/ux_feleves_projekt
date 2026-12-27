@@ -7,9 +7,9 @@
 
 ## 1. Crazy 8s – kiválasztott ötletek
 
-**Állapot: NEM KÉSZÜLT EL.** A nyolc, egyenként egy perc alatt készített vázlatot még ténylegesen meg kell rajzolni és a `04-structure/img/crazy8s.jpg` fájlba exportálni. Mivel ez a vizuális gyakorlat nem történt meg, kiválasztott vázlatot és indoklást nem jelölök meg.
+**Vizuális munkaváltozat elkészült:** a `04-structure/img/crazy8s.jpg` fájl nyolc eltérő felületi irányt és mobil elrendezési ötletet mutat be. Ez **AI-val támogatott ideációs kiindulópont**, nem a hallgató által egyenként egy perc alatt, kézzel elkészített eredeti Crazy 8s gyakorlat.
 
-**Kiválasztás:** a két legerősebb vázlat száma és indoklása csak a Crazy 8s gyakorlat elvégzése után tölthető ki. A jelen dokumentum további részei ezért előzetes, kérdőíves adatokkal alátámasztott koncepciót írnak le, nem a Crazy 8s gyakorlatból kiválasztott végleges megoldást.
+**Kiválasztás:** a lap nyolc kiinduló megoldást tesz láthatóvá, de a két legerősebb irány végleges kiválasztását és indoklását a hallgatónak kell elvégeznie és a saját Figma/ FigJam munkájába átvezetnie. A tanári ideációs gyakorlat ezért még nem tekinthető teljesen lezártnak.
 
 A koncepció kialakításánál elsődleges szempont az autómosók gyors megtalálása, a szolgáltatások összehasonlíthatósága, valamint a várakozási időre és a működési állapotra vonatkozó információk elérhetősége.
 
