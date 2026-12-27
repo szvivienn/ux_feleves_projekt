@@ -1,7 +1,14 @@
 # UI review – Autómosó Check
 
 **Projektlépés:** 5. Felület  
-**Állapot:** első, önálló heurisztikus ellenőrzés a mobilközpontú képernyőtervek és a kattintható HTML-előnézet alapján. Felhasználói teszt még nem történt.
+**Állapot:** első, önálló heurisztikus ellenőrzés az AI-val támogatott UI-munkaváltozatok és a helyi HTML-előnézet alapján. A vizuális képek nem Figma-exportok; felhasználói teszt még nem történt.
+
+## Kapcsolódó vizuális munkaváltozatok
+
+- [Előzetes UI kit](img/ui-kit.png)
+- [Előzetes képernyőtervek](img/screens.png)
+
+Ezek a képek a vizuális irányt és a heurisztikus ellenőrzés alapját dokumentálják. A Figma UI kit, komponensvariánsok, 5–8 végleges képernyő és azok natív exportjai még elkészítendők.
 
 ## Vizsgált szempontok
 
