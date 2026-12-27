@@ -71,45 +71,45 @@
 ### Eddig elkészült részfeladatok
 
 #### 1. Ötlet és referenciák
-- [x] Az alkalmazásötlet és a problémahipotézis megfogalmazása.
-- [x] A reszponzív webalkalmazás-platform meghatározása.
-- [x] Referenciagyűjtés és a kapcsolódó képernyőképek rendezése.
+- 🟢 Az alkalmazásötlet és a problémahipotézis megfogalmazása.
+- 🟢 A reszponzív webalkalmazás-platform meghatározása.
+- 🟢 Referenciagyűjtés és a kapcsolódó képernyőképek rendezése.
 
 #### 2. Kutatás
-- [x] A Google Maps és az IMO Car Wash feladatfolyamatának dokumentálása.
-- [x] További közvetlen és közvetett piaci referenciák feldolgozása a benchmarkban.
-- [x] A benchmark összehasonlító dokumentumának elkészítése.
-- [x] Félig strukturált interjúvezető összeállítása.
-- [x] A kérdőív 11 anonim válaszának összesítése.
-- [ ] 3–5 valódi kvalitatív interjú elkészítése és a P-kódos jegyzetek kitöltése.
-- [ ] A Carwash Finder tényleges, saját alkalmazásban végzett feladatpróbája és teljes képernyőképes dokumentálása.
+- 🟢 A Google Maps és az IMO Car Wash feladatfolyamatának dokumentálása.
+- 🟢 További közvetlen és közvetett piaci referenciák feldolgozása a benchmarkban.
+- 🟢 A benchmark összehasonlító dokumentumának elkészítése.
+- 🟢 Félig strukturált interjúvezető összeállítása.
+- 🟢 A kérdőív 11 anonim válaszának összesítése.
+- ⚪ 3–5 valódi kvalitatív interjú elkészítése és a P-kódos jegyzetek kitöltése.
+- ⚪ A Carwash Finder tényleges, saját alkalmazásban végzett feladatpróbája és teljes képernyőképes dokumentálása.
 
 #### 3. Definiálás
-- [x] A 11 kérdőívválaszból három előzetes insight megfogalmazása.
-- [x] A problémaállítás és a kiválasztott How Might We kérdés kidolgozása.
-- [x] Kérdőíves adatokra épülő protoperszóna elkészítése.
-- [x] Ötszakaszos, kérdőíves adatokra épülő előzetes journey map elkészítése.
-- [ ] P-kódos affinitástérkép és valódi interjúkon alapuló, végleges perszóna/journey map elkészítése FigJam-ben.
+- 🟢 A 11 kérdőívválaszból három előzetes insight megfogalmazása.
+- 🟢 A problémaállítás és a kiválasztott How Might We kérdés kidolgozása.
+- 🟢 Kérdőíves adatokra épülő protoperszóna elkészítése.
+- 🟢 Ötszakaszos, kérdőíves adatokra épülő előzetes journey map elkészítése.
+- ⚪ P-kódos affinitástérkép és valódi interjúkon alapuló, végleges perszóna/journey map elkészítése FigJam-ben.
 
 #### 4. Struktúra
-- [x] A koncepció és az értékajánlat kidolgozása.
-- [x] A nyolc fő képernyőcsoportot tartalmazó oldaltérkép elkészítése.
-- [x] A fő felhasználói folyamat és a betöltési, üres, hiba- és sikerállapotok megtervezése.
-- [x] Nyolc képernyőre vonatkozó wireframe-specifikáció és előzetes vizuális munkaváltozatok előkészítése.
-- [ ] A saját időzített Crazy 8s gyakorlat, a kiválasztott ötletek indoklása, valamint a natív FigJam/Figma-anyagok véglegesítése.
+- 🟢 A koncepció és az értékajánlat kidolgozása.
+- 🟢 A nyolc fő képernyőcsoportot tartalmazó oldaltérkép elkészítése.
+- 🟢 A fő felhasználói folyamat és a betöltési, üres, hiba- és sikerállapotok megtervezése.
+- 🟢 Nyolc képernyőre vonatkozó wireframe-specifikáció és előzetes vizuális munkaváltozatok előkészítése.
+- ⚪ A saját időzített Crazy 8s gyakorlat, a kiválasztott ötletek indoklása, valamint a natív FigJam/Figma-anyagok véglegesítése.
 
 #### 5. UI
-- [x] A heurisztikus review elkészítése, a problémák súlyossági besorolásával és javítási javaslatokkal.
-- [ ] A Figma UI kit, a szín- és szövegstílusok, valamint a komponensvariánsok véglegesítése.
-- [ ] Az 5–8 végleges Figma-képernyő elkészítése és exportálása.
-- [ ] A kontraszt-, fókusz- és további tantárgyi ellenőrzések dokumentálása.
+- 🟢 A heurisztikus review elkészítése, a problémák súlyossági besorolásával és javítási javaslatokkal.
+- ⚪ A Figma UI kit, a szín- és szövegstílusok, valamint a komponensvariánsok véglegesítése.
+- ⚪ Az 5–8 végleges Figma-képernyő elkészítése és exportálása.
+- ⚪ A kontraszt-, fókusz- és további tantárgyi ellenőrzések dokumentálása.
 
 #### 6. Prototípus és teszt
-- [x] A használhatósági tesztterv összeállítása.
-- [x] A helyi HTML-előnézet és a demo képernyőképek előkészítése.
-- [x] Az előzetes esettanulmány szövegének és PDF-változatának elkészítése.
-- [ ] A végigkattintható Figma-prototípus elkészítése.
-- [ ] 3–5 résztvevővel végzett valódi használhatósági teszt, eredményrögzítés és az esettanulmány véglegesítése.
+- 🟢 A használhatósági tesztterv összeállítása.
+- 🟢 A helyi HTML-előnézet és a demo képernyőképek előkészítése.
+- 🟢 Az előzetes esettanulmány szövegének és PDF-változatának elkészítése.
+- ⚪ A végigkattintható Figma-prototípus elkészítése.
+- ⚪ 3–5 résztvevővel végzett valódi használhatósági teszt, eredményrögzítés és az esettanulmány véglegesítése.
 
 A kipipált pontok között vannak helyben elkészült munkaváltozatok is; ezeknél külön jelzem lentebb, ha még nem kerültek fel a GitHubra vagy nem készültek el natív Figma/FigJam-anyagként.
 
