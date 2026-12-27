@@ -46,7 +46,7 @@ A hosszú várakozást 8 válaszadó jelölte meg. Nem megfelelő mosószerrel v
 
 ### Az alkalmazástól várt funkciók
 
-Az ár- és szolgáltatás-összehasonlítást 7 válaszadó tartja hasznosnak. A várakozási idő megtekintését 6-an, a térképes keresést, a részletes felszereltségi adatokat, az aktuális állapotjelzéseket és a felhasználói értékeléseket 5-5-en választották.
+Az ár- és szolgáltatás-összehasonlítást 7 válaszadó tartja hasznosnak. A várakozási idő megtekintését 6-an, a térképes keresést és a felhasználói értékeléseket 6-6-an, a részletes felszereltségi adatokat és az aktuális állapotjelzéseket 5-5-en választották.
 
 ### A meleg víz szerepe
 
