@@ -176,4 +176,4 @@ A koncepció alapján a következő feladatok következnek:
 - `03-define/journey-map.md`
 - `03-define/problem.md`
 - `03-define/insights.md`
-- `04-structure/02-sitemap.md`
+- `04-structure/sitemap.md`
