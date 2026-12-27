@@ -191,6 +191,30 @@ A korai ötlet a helyi rangsorolást is felvetette. A kérdőívben azonban nem 
 
 **Tervezési döntés:** a települési rangsor nem része az MVP-nek. Elsőként a keresés, a felszereltség és az árak összehasonlíthatósága, valamint a friss működési információk kapnak prioritást.
 
+## 12. Akadálymentesség, platformirányelvek és vizuális hierarchia
+
+A tantárgyi leírás alapján a felületnek nemcsak esztétikusnak, hanem hozzáférhetőnek és etikusan használhatónak is kell lennie.
+
+- **WCAG-alapelvek:** megfelelő szöveg- és háttérkontraszt, jól olvasható tipográfia, egyértelmű címkék, billentyűzettel is használható vezérlők és felismerhető fókuszállapotok.
+- **Reszponzív webes irányelv:** a Material Design 3 webes felülethez is használható komponens- és akadálymentességi referenciaként; nem natív Android-alkalmazás készül.
+- **Érthető állapotok:** a működő, hibás, elavult és ismeretlen információt szöveg és ikon is jelezze, ne kizárólag szín.
+- **Etikus tervezés:** kerülni kell a dark pattern megoldásokat, a kényszerített regisztrációt, a félrevezető visszajelzéseket és az olyan felületi nyomást, amely az értékelés beküldésére kényszerít.
+- **Vizuális hierarchia ellenőrzése:** a Figma képernyőterveken AI-alapú saliency-előrejelzéssel kell megvizsgálni, hogy a fő információk és elsődleges műveletek kapják-e a megfelelő figyelmet. A tantárgyi gyakorlat része a páros WebGazer-alapú, webkamerás szemmozgás-mérés is; a szándékolt és a mért vizuális hierarchiát össze kell vetni, a módszer korlátait és kutatásetikai feltételeit dokumentálva.
+
+Ezek eredményei a későbbi `05-ui/review.md` fájlban és a Figma UI kit ellenőrzése során rögzíthetők. A vizuális hierarchia vizsgálata nem helyettesíti a felhasználói kutatást, és önmagában nem bizonyítja a használhatóságot.
+
+## 13. A félév végi prototípus és a tesztelés hatóköre
+
+A tantárgyi leírás az első félév céljaként egy **minimális, de végigkattintható prototípust** határoz meg, legalább 5–8 kulcsképernyővel és egy hiánytalanul bejárható fő felhasználói útvonallal. A teljes értékű prototípus továbbfejlesztése, használhatósági tesztelése és portfólióba illeszthető esettanulmánya a leírás szerint a következő félév feladata.
+
+A részletes, hatlépéses projektútmutató ugyanakkor külön teszttervet, teszteredményeket és esettanulmány-fájlokat is felsorol a 6. lépéshez. Emiatt az alábbi munkamegosztást kell követni:
+
+1. **Biztosan szükséges az első félévben:** a 5–8 képernyős, legalább egy fő útvonalon végigkattintható Figma-prototípus és annak rövid bemutatása.
+2. **Előkészítendő:** a tesztfeladatok és a tesztelés lehetséges résztvevőinek terve, amennyiben ezt a projektfüzet kéri.
+3. **Egyeztetendő az oktatóval:** a tényleges tesztelési eredmények és a 8 diás esettanulmány aktuális féléves leadása, mert a tantárgyi leírás ezeket a következő féléves fejlesztési szakaszhoz is köti.
+
+Teszteredményt, tesztelői visszajelzést vagy előtte–utána javítást csak tényleges teszt elvégzése után szabad dokumentálni.
+
 ---
 
 **Kapcsolódó dokumentumok:**
