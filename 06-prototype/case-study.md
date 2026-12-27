@@ -1,0 +1,42 @@
+# Autómosó Check – előzetes esettanulmány
+
+**Hallgató:** Szűcs Vivien  
+**Kurzus:** UX Design Studies I. · METU Média Design  
+**Termék:** reszponzív webalkalmazás, mobilhasználatra optimalizálva  
+**Státusz:** koncepció- és felületterv; a kvalitatív interjúk, Figma-exportok és felhasználói tesztek még hiányoznak.
+
+## 1. A probléma
+
+Az autómosót választó autósoknak gyakran több, különböző helyen található információból kell eldönteniük, hogy egy adott mosó megfelelő-e. A döntéshez fontos lehet a felszereltség, a mosási programok, az ár, a fizetési mód, az aktuális várakozás és a berendezések működése.
+
+## 2. Kutatási alap
+
+A 2026. december 26-án exportált anonim kérdőívet 11 fő töltötte ki. A mintában 10 válaszadó használt önkiszolgáló, magasnyomású autómosót; 8 fő jelölt hosszú várakozással kapcsolatos tapasztalatot; a felszereltség és az aktuális várakozási idő előzetes megismerését 7–7 fő választotta. A minta nem reprezentatív. A kvalitatív interjúk még nem készültek el.
+
+## 3. Termékcél
+
+Az Autómosó Check egyetlen, mobilon is kényelmesen használható reszponzív webfelületen teszi áttekinthetővé az autómosók keresését, felszereltségét, fizetési módjait, árait és elérhető friss állapotinformációit. A keresés és összehasonlítás regisztráció nélkül használható; az értékelés önkéntes.
+
+## 4. Információs architektúra
+
+A fő navigáció három pontja: Keresés, Összehasonlítás, Profil. A keresésből nyílik a találati lista, az adatlap, az aktuális állapot, az értékelés és az értékelésbeküldés. Az aloldalakról minden esetben vissza lehet térni a korábbi képernyőre a keresési állapot megőrzésével.
+
+## 5. Vizuális és interakciós terv
+
+A felület sötétkék és grafit alapszínt használ türkiz kiemeléssel, világos tartalmi kártyákkal és egyszerű ikonokkal. A mobilnézet alsó navigációt, egyoszlopos tartalmat és felnyíló szűrőpanelt alkalmaz; asztali nézetben a navigáció a fejlécbe kerül, a térkép és lista egymás mellett is megjelenhet.
+
+A hiányzó adatot nem helyettesítjük becsléssel. A közösségi jelzésekhez időbélyeg és frissességi állapot tartozik. A jelen bemutatóban a helyszínadatok minták, nem valós autómosó-adatok.
+
+## 6. Prototípus
+
+Az első bemutató prototípus nyolc fő képernyőcsoportot szemléltet: keresés, találatok, adatlap, összehasonlítás, aktuális állapot, értékelések, értékelés beküldése, profil. A HTML-előnézet helyben fut, és nem kapcsolódik backendhez vagy élő térképszolgáltatáshoz. A végleges, kattintható Figma-prototípus még összeállítandó a megadott Figma-tervfájlban.
+
+## 7. Heurisztikus ellenőrzés
+
+A tervezői review hat fő kockázatot azonosított, közülük a legmagasabb súlyosságú a frissesség nélküli aktuális állapotadat. A terv ezt időbélyeggel és az ismeretlen adat egyértelmű jelölésével kezeli. A mobilos összehasonlítás, visszalépés, színfüggetlen állapotjelzés és vendégként használható keresés is bekerült a specifikációba.
+
+## 8. Korlátok és következő validáció
+
+A kérdőív kicsi és nem reprezentatív, interjúk és közvetlen versenytárs-használati megfigyelés még nincs. A következő kutatási lépés 3–5 valódi interjú elkészítése, majd a K-kódos kérdőíves affinitástérkép P-kódos interjús megfigyelésekkel való kiegészítése. A következő prototípuslépés a FigJam user flow és a Figma 6–8 képernyős, végigkattintható fő útvonal létrehozása, majd 3–5 célcsoporttag bevonásával történő tesztelés.
+
+**A dokumentum előzetes esettanulmány, nem kész, teszteredményekkel igazolt case study.**
