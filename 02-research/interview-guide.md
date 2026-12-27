@@ -1,17 +1,17 @@
-# Interjúvázlat – Autómosó-használati szokások
+# Interjúvázlat – eredeti kutatási terv (nem végrehajtott)
 
 **Projekt:** Autómosó Check  
-**Kutatási módszer:** félig strukturált, egyéni felhasználói interjú  
-**Tervezett időtartam:** 15–20 perc  
+**Eredeti kutatási módszer:** félig strukturált, egyéni felhasználói interjú  
+**Eredetileg tervezett időtartam:** 15–20 perc  
 **Eredeti kutatási terv:** félig strukturált interjúk előkészítése. **Megvalósított módszer:** az oktatóval egyeztetve személyes interjúk helyett Google Forms-kérdőív készült; a 2026. december 27-én megosztott Összegzés-nézet 13 választ mutat. Ez a dokumentum az eredeti interjúterv, nem megtörtént interjúk jegyzőkönyve.
 
-## 1. Résztvevői kör és anonimitás
+## 1. A ténylegesen megvalósított kutatási módszer
 
-**Tervezett interjúszám:** 3–5 fő; a tanári minimum 3 külön résztvevő. Minden résztvevőnek külön P-kódos jegyzetfájlja legyen (P1, P2, P3, szükség esetén P4 és P5). Interjúnként legalább 10 konkrét megfigyelést vagy idézetet kell rögzíteni. Legalább egy interjú során a versenytárs tényleges használatát is meg kell figyelni.
+Az eredeti interjúterv nem került végrehajtásra. Az oktatóval egyeztetve személyes felhasználói interjúk helyett Google Forms-kérdőíves kutatás készült. A jelenlegi feldolgozás alapja a Google Forms 2026. december 27-én megosztott Összegzés-nézete, amely 13 választ mutat.
 
-Olyan résztvevőt keress, aki saját autót használ, és az elmúlt hónapokban legalább egyszer igénybe vett autómosót. A résztvevőket a nyilvános repository-ban P1, P2, P3 stb. kóddal jelöld.
+A P1, P2 és P3 fájlok eredetileg létrehozott interjúsablonok, nem tényleges interjújegyzőkönyvek. A kérdőíves válaszokat nem alakítjuk át P-kódos interjúkká, és nem készülnek hozzájuk kitalált személyszintű megfigyelések.
 
-Ne rögzíts nevet, e-mail-címet, telefonszámot, rendszámot, arcot vagy más azonosító adatot. Hang- vagy videófelvétel ne készüljön. A jegyzeteket a résztvevő saját szavaival, amennyire lehet szó szerint rögzítsd.
+A dokumentum további fejezetei az eredeti kutatási tervhez készített kérdés- és adatvédelmi segédanyagok. Nem a tényleges adatfelvétel leírásai.
 
 ## 2. Bevezető és szóbeli hozzájárulás
 
