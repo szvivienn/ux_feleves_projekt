@@ -86,4 +86,3 @@ A P-fájlokban ne szerepeljen kitalált idézet vagy utólag rekonstruált, meg 
 ## 6. Lezárás
 
 Köszönd meg a részvételt. Kérdezd meg, maradt-e olyan fontos gondolata, amire nem kérdeztél rá. Ne ígérj olyan funkciót vagy megoldást, amelyet a projekt még nem igazolt.
-
