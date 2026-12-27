@@ -5,10 +5,7 @@
 
 ## Kapcsolódó vizuális munkaváltozatok
 
-- [Előzetes UI kit](img/ui-kit.png)
-- [Előzetes képernyőtervek](img/screens.png)
-
-Ezek a képek a vizuális irányt és a heurisztikus ellenőrzés alapját dokumentálják. A Figma UI kit, komponensvariánsok, 5–8 végleges képernyő és azok natív exportjai még elkészítendők.
+Az előzetes UI kit- és képernyőtervek helyi munkaváltozatként elkészültek, de a képfájlok még nincsenek feltöltve a repository `05-ui/img/` mappájába. A Figma UI kit, komponensvariánsok, 5–8 végleges képernyő és azok natív exportjai még elkészítendők.
 
 ## Vizsgált szempontok
 
