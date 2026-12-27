@@ -3,7 +3,7 @@
 **Hallgató:** Szűcs Vivien  
 **Kurzus:** UX Design Studies I. · METU Média Design  
 **Termék:** reszponzív webalkalmazás, mobilhasználatra optimalizálva  
-**Státusz:** előzetes koncepció- és felületterv; a kvalitatív interjúk, a végleges Figma-exportok és a felhasználói tesztek még hiányoznak.
+**Státusz:** előzetes koncepció- és felületterv; a 13 válaszos kérdőíves kutatás rendelkezésre áll, a végleges Figma-exportok, a kattintható prototípus és a felhasználói tesztelés még hátravan.
 
 ## 1. A probléma
 
@@ -41,6 +41,6 @@ A tervezői review hat fő kockázatot azonosított, közülük a legmagasabb s�
 
 ## 8. Korlátok és következő validáció
 
-A kérdőív kicsi és nem reprezentatív, interjúk és közvetlen versenytárs-használati megfigyelés még nincs. A következő kutatási lépés 3–5 valódi interjú elkészítése, majd a K-kódos kérdőíves affinitástérkép P-kódos interjús megfigyelésekkel való kiegészítése. A következő prototípuslépés a FigJam user flow és a Figma 6–8 képernyős, végigkattintható fő útvonal létrehozása, majd 3–5 célcsoporttag bevonásával történő tesztelés.
+A 13 válaszos kérdőív kis mintájú és nem reprezentatív; a kurzus oktatójával egyeztetett módszer szerint ez szolgált a személyes interjúk helyett a kutatási alapul. A következő tervezési lépés a 13 válaszos diagramokkal kiegészített FigJam affinitástérkép és journey map véglegesítése, a FigJam user flow elkészítése, majd a Figma 6–8 képernyős, végigkattintható fő útvonal létrehozása. A használhatósági teszt eredményei csak tényleges tesztelés után rögzíthetők.
 
 **A dokumentum előzetes esettanulmány, nem kész, teszteredményekkel igazolt case study.**
