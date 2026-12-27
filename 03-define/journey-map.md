@@ -3,36 +3,47 @@
 **Projektlépés:** 3. Definiálás  
 **Állapot:** A 11 anonim kérdőíves válasz alapján összeállított, előzetes felhasználói út
 
-> **Módszertani megjegyzés:** A kérdőív anonim volt, és nem követte végig egy-egy válaszadó teljes autómosó-keresési folyamatát. A térkép ezért az összesített válaszokból kirajzolódó lépéseket és problématerületeket mutatja be, nem egy konkrét személy megfigyelt útját. A gondolatok és érzések sorában szereplő megjegyzések nem közvetlenül mért adatok.
+> **Módszertani megjegyzés:** A kérdőív anonim volt, és nem követte végig egy-egy válaszadó teljes autómosó-keresési folyamatát. A térkép ezért az összesített válaszokból kirajzolódó lépéseket és problémákat mutatja be, nem egy konkrét személy megfigyelt útját.
 
-## A felhasználói út célja
+## A felhasználói út
 
-A térkép azt mutatja be, hogyan jut el az autómosást tervező autós a mosási igény felismerésétől a megfelelő autómosó kiválasztásáig. A folyamat az öt szakaszt a cselekvések, gondolatok, érzések, fájdalompontok és tervezési lehetőségek szempontjából rendezi.
+A diagram öt egyszerű lépésben mutatja be, hogyan választ autómosót a felhasználó. A számok a 11 kérdőíves válaszból származnak.
 
-## A Journey Map vizuális összefoglalója
+```mermaid
+flowchart LR
+    A["1. AUTÓMOSÁS IGÉNYE<br/>6/11 havonta egyszer mos autót"] 
+    B["2. KERESÉS<br/>8/11 többnyire ismert helyet választ"]
+    C["3. MÉRLEGELÉS<br/>7/11-nek fontos a jó mosási minőség<br/>7/11-nek fontos a rövid várakozás"]
+    D["4. ADATOK ELLENŐRZÉSE<br/>7/11 felszereltséget és várakozást is látna előre"]
+    E["5. VÁLASZTÁS ÉS HASZNÁLAT<br/>8/11 tapasztalt már hosszú várakozást"]
+    A --> B --> C --> D --> E
+```
 
-![Autómosó Check – ötszakaszos Journey Map](./img/journey-map-visual.svg)
+## Mi nehezíti leginkább a választást?
 
-A diagram a METU által kért öt nézőpontot és öt folyamatállomást egyetlen áttekinthető térképen jeleníti meg. Ahol a kérdőív nem vizsgálta közvetlenül a gondolatokat vagy érzéseket, ezt külön jelöli; a tervezői következtetéseket nem tünteti fel mért adatként.
+A választás előtt a válaszadók a felszereltségről, várakozási időről, fizetési lehetőségekről és az aktuális hibákról szeretnének tájékozódni. A leggyakrabban megjelölt használati probléma a hosszú várakozás volt.
 
-## A kutatási eredmények számszerű alátámasztása
-
-![Autómosó Check – a Journey Map legfontosabb kutatási adatai](./img/journey-evidence.svg)
-
-A diagram a választás előtt megismerni kívánt információkat, a legnagyobb választási nehézségeket és a használat közben tapasztalt problémákat hasonlítja össze. A többválaszos kérdések esetében egy válaszadó több lehetőséget is megjelölhetett.
+- **Felszereltség:** 7/11 válaszadó szeretné előre látni.
+- **Várakozási idő:** 7/11 válaszadó szeretné előre látni.
+- **Aktuális hibajelzések:** 5/11 válaszadó szeretné látni.
+- **Hosszú várakozást már tapasztalt:** 8/11 válaszadó.
 
 ## Legrosszabb szakasz
 
-**A legnagyobb nehézséget okozó szakasz az információk ellenőrzése és a választás előtti tájékozódás.**
+**A legnagyobb nehézséget az információk ellenőrzése és a választás előtti tájékozódás jelenti.**
 
-Ezt az támasztja alá, hogy a felszereltséget és az aktuális várakozási időt 7–7 válaszadó szeretné előre látni, az aktuális hibajelzéseket és a fizetési lehetőségeket pedig 5–5 fő jelölte meg. A választás legnagyobb nehézségeként 4 fő a hosszú várakozást, 3 fő a várható mosási eredmény bizonytalanságát, 2 fő az elfogadott fizetési módok ismeretlenségét nevezte meg. A használat során 8 válaszadó találkozott már hosszú várakozással.
+Ezt az támasztja alá, hogy a felszereltséget és az aktuális várakozási időt 7-7 válaszadó szeretné előre látni, az aktuális hibajelzéseket pedig 5 fő. A választás legnagyobb nehézségeként 4 fő a hosszú várakozást jelölte meg.
 
-A Journey Map alapján ezért olyan felület jelenthet tervezési lehetőséget, amely a kiválasztás előtt egy helyen, összehasonlítható formában mutatja meg az autómosók felszereltségét, fizetési módjait, árait, valamint a várakozásra és a működési állapotra vonatkozó friss információkat.
+**Tervezési lehetőség:** az alkalmazás egy helyen, könnyen összehasonlítható formában mutassa meg az autómosók felszereltségét, árait, fizetési lehetőségeit és aktuális állapotát.
 
-## Módszertani korlátok
+## Gondolatok és érzések
 
-A kutatás 11 anonim, önbevalláson alapuló kérdőíves válaszból áll, ezért nem reprezentatív. A teljes felhasználói út közvetlen megfigyelése nem történt meg, a gondolatokat és érzelmeket a kérdőív nem mérte. A térkép emiatt előzetes, kérdőíves adatokból szintetizált Journey Map, amelyet kvalitatív interjúkkal és megfigyeléssel lehetne tovább validálni.
+A kérdőív nem kérdezett rá közvetlenül arra, hogy a felhasználók az egyes lépésekben mit gondolnak vagy milyen érzéseket élnek át. Ezeket ezért nem állítom tényként, és nem találok ki hozzájuk idézeteket.
 
-**Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 11 anonim kitöltés, 2026. december 26-i export. A Journey Map kapcsolódó kérdései: 2., 4., 5., 6., 7., 8., 12. és 18.
+## Kutatási korlátok
+
+A kutatás 11 anonim, önbevalláson alapuló kérdőíves válaszból áll, ezért nem reprezentatív. A teljes felhasználói út közvetlen megfigyelése nem történt meg. A térkép előzetes, kérdőíves adatokból készített összefoglaló; kvalitatív interjúkkal és megfigyeléssel később tovább pontosítható.
+
+**Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 11 anonim kitöltés.
 
 **Kapcsolódó dokumentumok:** `03-define/insights.md`, `03-define/persona.md` és `03-define/problem.md`.
