@@ -106,23 +106,23 @@ A regisztráció nem kötelező a kereséshez és az összehasonlításhoz. A fe
 
 ## 6. A kérdőíves kutatás szerepe a koncepció kialakításában
 
-A koncepció pontosítása a 2026. december 26-án exportált kérdőív 11 válaszának feldolgozásával történt.
+A koncepció pontosítása a Google Forms 2026. december 27-én megosztott, 13 válaszos Összegzés-nézetének feldolgozásával történt. A korábbi, 11 sort tartalmazó CSV-t az újabb összesítés nem váltja ki soronként; az itt szereplő adatok az aktuális diagramokból származnak.
 
 A válaszok alapján:
-- 10 válaszadó használ önkiszolgáló, magasnyomású autómosót.
-- 7 válaszadó fontosnak tartja a mosási minőséget és a rövid várakozást.
-- 7 válaszadó szeretné látni az autómosók felszereltségét és az aktuális várakozási időt.
-- 7 válaszadó hasznosnak tartja az ár- és szolgáltatás-összehasonlítást.
-- 6 válaszadó hasznosnak tartja a várakozási idő alkalmazásban történő megtekintését.
-- 5-5 válaszadó választotta az aktuális állapotjelzést, a térképes keresést, a részletes felszereltségi adatokat és a felhasználói értékeléseket.
-- 9 válaszadó a készpénzes és bankkártyás fizetés együttes lehetőségét részesíti előnyben; 8 válaszadó számára fontos vagy nagyon fontos a meleg víz.
-- A 9. kérdésben a magasnyomású mosót 10, az aktív habot és a foltmentes öblítést 8-8 válaszadó jelölte meg fontos szolgáltatásként.
+- 12/13 válaszadó használ önkiszolgáló, magasnyomású autómosót.
+- 9/13 válaszadó fontos választási szempontként jelölte a mosási minőséget; a rövid várakozást 7/13 fő választotta.
+- A felszereltséget 8/13, az aktuális várakozási időt 7/13 válaszadó szeretné előre látni.
+- Az ár- és szolgáltatás-összehasonlítást 8/13 fő tartja hasznosnak.
+- A térképes keresést, a részletes felszereltségi adatokat és az aktuális állapotjelzéseket 7-7-7 válaszadó választotta.
+- A várakozási idő megtekintését és a felhasználói értékeléseket 6-6 válaszadó jelölte meg.
+- 9/13 válaszadó a készpénzes és bankkártyás fizetés együttes lehetőségét részesíti előnyben; 10/13 fő számára fontos vagy nagyon fontos a meleg víz.
+- A szolgáltatások közül a magasnyomású mosót 12, az aktív habot 10, a foltmentes öblítést 9 válaszadó jelölte meg.
 
 Ezek az eredmények a funkciók tervezési prioritásainak meghatározását segítik.
 
 A 19. kérdés egyik szabad szöveges válaszában egy résztvevő kifejezetten jelezte, hogy autómosáshoz nem szeretne külön alkalmazást használni. Ez az egy válasz önmagában nem általánosítható, de a böngészőből elérhető reszponzív webalkalmazás mellett szóló szempontként figyelembe vehető. A kutatás kis mintaszáma miatt az eredmények előzetes felhasználói iránymutatásként kezelendők, nem reprezentatív piaci következtetésként.
 
-**Kutatási forrás:** Autómosó-használati szokások – Google Forms, 11 válasz, 2026. december 26-i export.
+**Kutatási forrás:** Autómosó-használati szokások – Google Forms, 13 válaszos Összegzés-nézet, 2026. december 27-én megosztott képernyőképek.
 
 ## 7. A projekt hatókörén kívül eső funkciók
 
