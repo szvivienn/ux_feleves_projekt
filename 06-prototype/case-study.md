@@ -29,15 +29,11 @@ A hiányzó adatot nem helyettesítjük becsléssel. A közösségi jelzésekhez
 
 ## 6. Prototípus
 
-Az első bemutató prototípus nyolc fő képernyőcsoportot szemléltet: keresés, találatok, adatlap, összehasonlítás, aktuális állapot, értékelések, értékelés beküldése, profil. A helyi HTML-előnézet mintahelyszíneket használ, nem kapcsolódik backendhez vagy élő térképszolgáltatáshoz, és nem helyettesíti a végleges, kattintható Figma-prototípust. A Figma-prototípus még összeállítandó a megadott tervfájlban; a GitHubon jelenleg a képernyőképek és ez az előzetes dokumentáció szerepelnek.
+Az első bemutató prototípus nyolc fő képernyőcsoportot szemléltet: keresés, találatok, adatlap, összehasonlítás, aktuális állapot, értékelések, értékelés beküldése, profil. A helyi HTML-előnézet mintahelyszíneket használ, nem kapcsolódik backendhez vagy élő térképszolgáltatáshoz, és nem helyettesíti a végleges, kattintható Figma-prototípust. A Figma-prototípus még összeállítandó a megadott tervfájlban. A helyi HTML-előnézet képernyőképei és az előzetes esettanulmány PDF elkészültek, de bináris fájlként még nincsenek feltöltve a GitHub-repositoryba.
 
 ## 6/A. Előzetes vizuális mellékletek
 
-- [Asztali HTML-előnézet képernyőképe](img/automoso-check-desktop.png)
-- [Mobil HTML-előnézet képernyőképe](img/automoso-check-mobil.png)
-- [Előzetes esettanulmány PDF](case-study.pdf)
-
-A PDF és a képernyőképek a fejlesztési állapotot dokumentálják; nem jelentenek befejezett Figma-prototípust vagy tesztelt terméket.
+A helyi HTML-előnézethez asztali és mobil képernyőképek, valamint egy nyolcoldalas előzetes esettanulmány PDF készült. Ezek a bináris fájlok még nincsenek feltöltve a `06-prototype/` mappába. A képek és a PDF a fejlesztési állapotot dokumentálják; nem jelentenek befejezett Figma-prototípust vagy tesztelt terméket.
 
 ## 7. Heurisztikus ellenőrzés
 
