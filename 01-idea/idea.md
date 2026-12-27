@@ -31,4 +31,4 @@ Azért választottam a reszponzív webes megoldást, mert az alkalmazás mobilte
 
 ## AI-használat
 
-- ChatGPT-GO: a projektötlet megfogalmazásának, a dokumentum felépítésének és a szövegvázlat elkészítésének támogatására használtam. A funkciókat és a projekt irányát saját elképzeléseim alapján pontosítottam, különösen a felszereltség, a fizetési módok és az eszközök minőségének értékelése terén.
+A projekt során AI-alapú eszközöket támogató jelleggel vettem igénybe ötleteléshez, információk rendszerezéséhez, szövegek átdolgozásához és vizuális munkaváltozatok előkészítéséhez.
