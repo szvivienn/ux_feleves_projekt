@@ -13,14 +13,14 @@ A projekt célja, hogy az autósok egy helyen találják meg és hasonlítsák �
 
 ## Projektállapot
 
-| Fázis | Státusz |
+| Állapot | Projektfázis |
 |---|---|
-| 1. Ötlet és referenciák | 🟢 Kész |
-| 2. Kutatás és benchmark | 🟢 Kész |
-| 3. Definiálás | 🟢 Kész |
-| 4. Struktúra | 🟢 Kész |
-| 5. UI-tervezés | ⚪ Folyamatban |
-| 6. Prototípus és teszt | ⚪ Folyamatban |
+| 🟢 | 1. lépés – Ötlet és referenciák |
+| 🟢 | 2. lépés – Benchmark és kutatás |
+| 🟢 | 3. lépés – Insightok, perszóna, journey map és probléma |
+| 🟢 | 4. lépés – Koncepció, oldaltérkép, user flow és drótvázak |
+| ⚪ | 5. lépés – UI kit, képernyők és heurisztikus értékelés |
+| ⚪ | 6. lépés – Prototípus, teszt és esettanulmány |
 
 ## Repository felépítése
 
