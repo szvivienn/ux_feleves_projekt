@@ -385,7 +385,7 @@ A tanári 6–8 frame követelményhez az alábbi nyolc képernyő illeszkedik a
 
 **Elkészült vizuális munkaváltozatok:**
 
-- `04-structure/img/crazy8s.jpg` – nyolc AI-val támogatott felületi irány; nem a hallgató időzített, kézzel készített Crazy 8s gyakorlata.
+- `04-structure/img/crazy8s.jpg` – nyolc felületi irányt bemutató előzetes vizuális munkaváltozat; a saját időzített Crazy 8s gyakorlat és a kiválasztás indoklása még hátravan.
 - `04-structure/img/user-flow.png` – az előírt fő útvonal és az állapotok áttekinthető, vizuális terve.
 - `04-structure/img/wireframes.png` – nyolc mobilképernyő alacsony részletességű vizuális munkaváltozata.
 
