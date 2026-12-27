@@ -110,15 +110,17 @@ A koncepció pontosítása a 2026. december 26-án exportált kérdőív 11 vál
 
 A válaszok alapján:
 - 10 válaszadó használ önkiszolgáló, magasnyomású autómosót.
-- 7 válaszadó fontosnak tartja a mosási minőséget.
-- 7 válaszadó fontosnak tartja a rövid várakozást.
+- 7 válaszadó fontosnak tartja a mosási minőséget és a rövid várakozást.
 - 7 válaszadó szeretné látni az autómosók felszereltségét és az aktuális várakozási időt.
 - 7 válaszadó hasznosnak tartja az ár- és szolgáltatás-összehasonlítást.
-- 5 válaszadó fontosnak tartja az aktuális hibajelzéseket.
+- 6 válaszadó hasznosnak tartja a várakozási idő alkalmazásban történő megtekintését.
+- 5-5 válaszadó választotta az aktuális állapotjelzést, a térképes keresést, a részletes felszereltségi adatokat és a felhasználói értékeléseket.
+- 9 válaszadó a készpénzes és bankkártyás fizetés együttes lehetőségét részesíti előnyben; 8 válaszadó számára fontos vagy nagyon fontos a meleg víz.
+- A 9. kérdésben a magasnyomású mosót 10, az aktív habot és a foltmentes öblítést 8-8 válaszadó jelölte meg fontos szolgáltatásként.
 
 Ezek az eredmények a funkciók tervezési prioritásainak meghatározását segítik.
 
-A kutatás kis mintaszáma miatt az eredmények előzetes felhasználói iránymutatásként kezelendők, nem reprezentatív piaci következtetésként.
+A 19. kérdés egyik szabad szöveges válaszában egy résztvevő kifejezetten jelezte, hogy autómosáshoz nem szeretne külön alkalmazást használni. Ez az egy válasz önmagában nem általánosítható, de a böngészőből elérhető reszponzív webalkalmazás mellett szóló szempontként figyelembe vehető. A kutatás kis mintaszáma miatt az eredmények előzetes felhasználói iránymutatásként kezelendők, nem reprezentatív piaci következtetésként.
 
 **Kutatási forrás:** Autómosó-használati szokások – Google Forms, 11 válasz, 2026. december 26-i export.
 
