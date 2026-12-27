@@ -1,4 +1,4 @@
-# Kérdőíves kutatási összkép – Autómosó Check
+# Előzetes kérdőíves kutatási összkép – Autómosó Check (nem perszóna)
 
 **Projekt:** Autómosó Check  
 **Projektlépés:** 3. Definiálás  
