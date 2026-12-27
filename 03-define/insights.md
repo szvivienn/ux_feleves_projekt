@@ -102,6 +102,12 @@ A kérdőív alapján a várakozási idő, az aktuális hibák, valamint az ára
 
 Az értékelési funkciót nem indokolt kötelező vagy központi elemként kezelni.
 
+## Előzetes affinitástérkép – kérdőíves cetlik
+
+A `03-define/img/affinity-map.png` munkaváltozat **39 rövid, kérdőíves adatokból képzett cetlit** rendez hat témacsoportba: információ és döntés; felszereltség és mosási eredmény; várakozás és aktuális működés; ár és fizetés; keresés és helyválasztás; bizalom és visszajelzés.
+
+A cetlik K01–K11 kódjai az anonim kérdőív soraira utalnak. **Ez a vizuális összesítés nem a tanár által kért, P-kódos kvalitatív interjú-affinitástérkép.** A valódi interjúk után a FigJam táblán a résztvevői megfigyeléseket is fel kell dolgozni, és a térképet frissíteni kell.
+
 ## Részletes kérdőíves adatösszesítés (1–19. kérdés)
 
 **Módszertani megjegyzés:** a kérdőív 11 anonim kitöltésből áll. A többválaszos kérdéseknél az alábbi számok azt mutatják, hány válaszadó jelölte meg az adott lehetőséget; ezért egy kérdésen belül az értékek összege meghaladhatja a 11-et. A válaszok nem reprezentatívak.
