@@ -2,45 +2,58 @@
 
 **Projekt:** Autómosó Check  
 **Projektlépés:** 3. Definiálás  
-**Státusz:** kérdőíves adatokra épülő protoperszóna; nem kvalitatív interjúkkal igazolt, egyéni perszóna.  
-**Adatforrás:** 11 anonim Google Forms-válasz, 2026. december 26.
+**Státusz:** 13 válaszos kérdőíves adatok alapján képzett felhasználói archetípus  
+**Adatforrás:** Google Forms, 13 válaszos Összegzés-nézet, 2026. december 27.
 
-> **Módszertani korlát:** A kérdőív nem gyűjtött életkort, nemet, foglalkozást, jövedelmet vagy egyéni használati történetet. Ezért nem találok ki személynevet, hátteret vagy személyes élettörténetet. Ez a lap egy felhasználói mintázatot szemléltet, nem egy konkrét személyt.
+> **Módszertani megjegyzés:** A kérdőív nem ad személyenként teljes használati történetet, ezért a protoperszóna összesített mintázatot képvisel. Nem állítok neki kitalált életkort, foglalkozást, jövedelmet vagy egyéni szokást.
 
 ## Munkacím és helyzet
 
-**„A praktikus autómosó-választó”** – saját autót használó, jellemzően önkiszolgáló, magasnyomású mosót igénybe vevő felhasználói csoport mintázatait képviselő protoperszóna.
+**„A praktikus autómosó-választó”** – autót használó ember, aki leggyakrabban önkiszolgáló, magasnyomású mosót vesz igénybe, és a választás előtt a mosási minőséget, a közelséget, a korábbi tapasztalatokat és a várakozást mérlegeli.
 
-## Cél és igények
+## Fő cél
 
-Az összesített válaszok alapján a legfontosabb tervezési igény az, hogy a felhasználó indulás előtt áttekinthesse az autómosó felszereltségét, szolgáltatásait, árait, fizetési lehetőségeit és aktuális várakozási információit. Az ár- és szolgáltatás-összehasonlítást 7/11, a várakozási idő megtekintését 6/11 válaszadó választotta hasznos funkcióként.
-
-**A kérdőív nyitott válaszaiból származó témák – nem persona-idézetek, nem interjúidézetek:**
-
-> „Várakozási idő” — K07
-
-> „A porszivók gyakran egyikben sem működnek vagy ha igen harmatgyengén” — K02
+Olyan autómosót találni, amely megfelelő felszereltséggel és működő berendezésekkel rendelkezik, elfogadható a várakozási idő, és a fizetési módok, szolgáltatások, illetve árak előre áttekinthetők.
 
 ## Három viselkedési minta
 
-1. **10/11** válaszadó használ önkiszolgáló, magasnyomású autómosót.
-2. **8/11** válaszadó a már ismert, megszokott autómosót jelölte meg általános keresési módjaként.
-3. **9/11** válaszadónak legalább ritkán már előfordult új vagy ismeretlen helyen autómosó keresése.
+1. **12/13** válaszadó jelölt önkiszolgáló, magasnyomású autómosót; a kérdőívben 8/13 havonta egyszer mos autót.
+2. **9/13** válaszadó a már ismert, megszokott helyet használja általános keresési módként.
+3. **10/13** válaszadónak legalább ritkán előfordult, hogy új vagy ismeretlen helyen kellett autómosót keresnie.
 
 ## Három frusztráció / probléma
 
-1. **Hosszú várakozás:** 8/11 válaszadó jelölte korábbi problémaként.
-2. **Nem megfelelő mosószer vagy hab:** 6/11.
-3. **Gyenge víznyomás és nem működő porszívó:** 5–5/11.
+1. **Hosszú várakozás:** 9/13 válaszadó jelölte használat közbeni problémaként.
+2. **Nem megfelelő mosószer vagy hab, illetve hibás porszívó:** mindkettőt 7/13 fő jelölte.
+3. **Gyenge víznyomás:** 6/13 fő jelölte.
+
+## Információigény
+
+- Felszereltség: 8/13.
+- Aktuális várakozási idő: 7/13.
+- Pontos cím/távolság, nyitvatartás és aktuális hibajelzések: 6–6–6/13.
+- Fizetési lehetőségek és árak: 5–5/13.
+
+## A kérdőív szöveges válaszaiból származó visszajelzések
+
+Ezek anonim, nyitott kérdésre adott válaszok, nem személyhez rendelt perszóna-idézetek:
+
+> „A porszívók gyakran egyikben sem működnek vagy ha igen harmatgyengén”
+
+> „Várakozási idő”
+
+> „Sok appot használok de mosó hoz nem akarok appot has.”
+
+További visszajelzésként megjelent, hogy egyes helyeken nem engedik a saját vegyszerek és eszközök használatát, illetve szükség lenne a mosás utáni áttörölgetéshez megfelelő helyre.
 
 ## Használati környezet
 
-A kérdőív nem mérte a használat pontos napszakát, az utazási helyzetet vagy az eszközhasználatot. A mobilközpontú reszponzív felület tervezése ezért termékdöntés, amelyet később interjúval és használhatósági teszttel kell ellenőrizni, nem már igazolt kutatási eredmény.
+A kérdőív nem mérte pontosan a napszakot, az utazási helyzetet vagy az eszközhasználatot. A mobilközpontú reszponzív felület ezért tervezési döntés, nem közvetlenül igazolt kutatási eredmény.
 
 ## Tervezési következtetés
 
-A keresés, az összehasonlítás és az adatlap legyen elérhető regisztráció nélkül. A felszereltségi és működési adatok legyenek jól tagoltak; a hiányzó adatot a rendszer jelölje. Az értékelés maradjon opcionális, és a közösségi jelzések hitelességét frissességi időpont segítse.
+A keresés, az összehasonlítás és az adatlap legyen elérhető regisztráció nélkül. A felszereltségi, fizetési és működési adatok jól tagoltan, frissességi jelzéssel jelenjenek meg. Az értékelés legyen opcionális, a felhasználók pedig böngészőből is elérhessék a szolgáltatást.
 
-**A személyalapú perszónához szükséges következő adat:** 3–5 kvalitatív interjú, a résztvevők saját céljainak és saját szavainak rögzítésével. A fenti K-kódos kérdőíves adatok nem helyettesítik a P-kódos interjúkat.
+**Kutatási korlát:** az archetípus csoportszintű összesítés, nem egy konkrét személy története. A diagramok alapján nem rendelhetők hozzá egyéni K-kódok vagy személyes idézetek.
 
-**Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 11 anonim kitöltés.
+**Kutatási forrás:** „Autómosó-használati szokások – UX-kutatás”, Google Forms, 13 válaszos Összegzés-nézet.
