@@ -3,7 +3,7 @@
 **Projekt:** Autómosó Check  
 **Kutatási módszer:** félig strukturált, egyéni felhasználói interjú  
 **Tervezett időtartam:** 15–20 perc  
-**Cél:** annak feltárása, hogyan keresnek, választanak és használnak autómosót az autósok; milyen információkat keresnek, milyen döntési szempontokat használnak, és hol akadnak el.
+**Eredeti kutatási terv:** félig strukturált interjúk előkészítése. **Megvalósított módszer:** az oktatóval egyeztetve személyes interjúk helyett Google Forms-kérdőív készült; a 2026. december 27-én megosztott Összegzés-nézet 13 választ mutat. Ez a dokumentum az eredeti interjúterv, nem megtörtént interjúk jegyzőkönyve.
 
 ## 1. Résztvevői kör és anonimitás
 
