@@ -96,14 +96,29 @@
 
 <br><br><br>
 
+### Vizuális munkaváltozatok
+
+Az alábbi képek a jelenlegi tervezési munkaváltozatokat mutatják. A kérdőíves ábrák K01–K11 kódokkal dolgoznak; a Figma/ FigJam eredeti szerkeszthető változatát még létre kell hozni.
+
+| Anyag | Előnézet / fájl |
+|---|---|
+| Előzetes affinitástérkép | [affinity-map.png](03-define/img/affinity-map.png) |
+| Kérdőíves journey map | [journey-map.png](03-define/img/journey-map.png) |
+| Fő user flow | [user-flow.png](04-structure/img/user-flow.png) |
+| 8 mobil-wireframe | [wireframes.png](04-structure/img/wireframes.png) |
+| UI kit munkaváltozat | [ui-kit.png](05-ui/img/ui-kit.png) |
+| 8 színes képernyő munkaváltozata | [screens.png](05-ui/img/screens.png) |
+| Előzetes bemutató | [case-study.pdf](06-prototype/case-study.pdf) |
+
 ### AI-használat
 
 > **ChatGPT Go – tervezői támogatás és ellenőrzés:**
 >
 > - **1. lépés – Ötlet és referenciák:** az ötlet megfogalmazásának, a referenciaanyagok leírásának és az első hipotézis pontosításának támogatása.
-> - **2. lépés – Kutatás:** az interjúvezető átdolgozása félig strukturált interjúprotokollá; a benchmark szöveges ellenőrzése és kiegészítő desk research; a kérdőív CSV-adatainak összesítése. A valós interjúkat és a versenytárs tényleges használatának megfigyelését nem az AI végezte.
-> - **3. lépés – Definiálás:** a 11 anonim kérdőív válaszainak összesítése, a számok ellenőrzése és a meglévő insight-, probléma-, kutatási összkép- és journey-map dokumentumok szerkesztése. Az AI nem készített fiktív P1–P5 interjút vagy személyalapú perszónát.
-> - **4. lépés – Struktúra:** az oldaltérkép, a navigációs visszautak, az állapotok és a reszponzív webes viselkedés specifikációjának szerkesztése. A Crazy 8s vázlatok, a FigJam user flow, valamint a Figma wireframe-ek és exportok tényleges elkészítése még hallgatói tervezőmunka.
-> - **5–6. lépés:** még nincs elkészült UI, prototípus vagy teszteredmény; ezeket nem jelölöm AI által létrehozott munkának.
+> - **2. lépés – Kutatás:** az interjúvezető átdolgozása félig strukturált interjúprotokollá; a benchmark ellenőrzése és kiegészítő desk research; a kérdőív CSV-adatainak összesítése. A valós interjúkat és a versenytárs tényleges használatának megfigyelését nem az AI végezte.
+> - **3. lépés – Definiálás:** a 11 anonim kérdőív válaszainak összesítése; előzetes K-kódos affinitástérkép, kérdőíves journey map és protoperszóna készítése. Ezek nem helyettesítik a P-kódos interjúkat.
+> - **4. lépés – Struktúra:** az oldaltérkép, user flow és nyolc mobil-wireframe vizuális munkaváltozatának elkészítése. A Crazy 8s lap AI-val támogatott ideációs kiindulópont, nem a hallgató időzített, kézzel készített gyakorlata; a FigJam- és Figma-verziót még létre kell hozni.
+> - **5. lépés – UI:** előzetes UI kit és képernyőlap készítése, valamint önálló heurisztikus review. Ezek a vizuális munkaváltozatok, nem a Figma 04 UI kit és 05 Screens oldalak végleges exportjai.
+> - **6. lépés – Prototípus:** egy önálló HTML-bemutató prototípus összeállítása demo helyszínekkel. Nem használ valódi adatbázist, élő térképszolgáltatást vagy szerveroldali beküldést; a végleges Figma-prototípus és a valódi használhatósági teszt még hiányzik.
 >
-> Az AI-t szövegezési, strukturálási és ellenőrzési segítségként használtam. A tervezési döntéseket a saját projektcélhoz és a kutatási adatokhoz igazítottam. Valódi résztvevői idézetet, megfigyelést, teszteredményt vagy Figma/FigJam-exportot nem generáltam.
+> Az AI-t szövegezési, strukturálási és vizuális munkaváltozat-készítési segítségként használtam. Valódi résztvevői idézetet, megfigyelést vagy teszteredményt nem generáltam.
