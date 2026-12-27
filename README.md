@@ -98,7 +98,7 @@
 
 ### Vizuális anyagok státusza
 
-A GitHub-repository jelenleg a projekt szöveges dokumentációját tartalmazza. A vizuális PNG/JPG-exportok és a `case-study.pdf` még nincsenek feltöltve a megfelelő mappákba, ezért itt nem szerepelnek működő képlinkként.
+A referencia- és benchmark-képernyőképek az `01-idea/img/` és a `02-research/img/` mappában már megtalálhatók. A későbbi projektlépésekhez készült vizuális munkaváltozatok exportjai és a `case-study.pdf` viszont még nincsenek feltöltve a megfelelő mappákba.
 
 A kapcsolódó szöveges specifikációk már megtalálhatók a megfelelő lépésmappákban: a kérdőíves összesítés és az előzetes journey map a `03-define/` mappában, az oldaltérkép és a fő user flow a `04-structure/` mappában, a heurisztikus review a `05-ui/review.md` fájlban, az előzetes esettanulmány pedig a `06-prototype/case-study.md` fájlban.
 
