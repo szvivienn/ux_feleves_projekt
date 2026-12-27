@@ -7,9 +7,9 @@
 
 ## 1. Crazy 8s – kiválasztott ötletek
 
-**Kiválasztott vázlatok:** [A nyolc vázlat elkészítése után kitöltendő.]
+**Állapot: NEM KÉSZÜLT EL.** A nyolc, egyenként egy perc alatt készített vázlatot még ténylegesen meg kell rajzolni és a `04-structure/img/crazy8s.jpg` fájlba exportálni. Mivel ez a vizuális gyakorlat nem történt meg, kiválasztott vázlatot és indoklást nem jelölök meg.
 
-**Indoklás:** [A két kiválasztott ötlet indoklása a Journey Map legnehezebb szakasza és a kiválasztott How Might We kérdés alapján.]
+**Kiválasztás:** a két legerősebb vázlat száma és indoklása csak a Crazy 8s gyakorlat elvégzése után tölthető ki. A jelen dokumentum további részei ezért előzetes, kérdőíves adatokkal alátámasztott koncepciót írnak le, nem a Crazy 8s gyakorlatból kiválasztott végleges megoldást.
 
 A koncepció kialakításánál elsődleges szempont az autómosók gyors megtalálása, a szolgáltatások összehasonlíthatósága, valamint a várakozási időre és a működési állapotra vonatkozó információk elérhetősége.
 
@@ -124,17 +124,11 @@ A kutatás kis mintaszáma miatt az eredmények előzetes felhasználói iránym
 
 ## 7. A projekt hatókörén kívül eső funkciók
 
-Az első verzió az autómosók keresésére, összehasonlítására, aktuális állapotának megjelenítésére és értékelésére összpontosít.
+A tanári feladat szerint három, egyértelműen kizárt funkciócsoportot határozok meg az első verzió számára:
 
-Az alábbi funkciók nem részei az MVP-nek:
-
-1. **Időpontfoglalás:** mosási időpontok vagy mosóállások előzetes lefoglalása.
-2. **Online fizetés:** az autómosási szolgáltatások közvetlen kifizetése az alkalmazáson keresztül.
-3. **Hűségprogram:** pontgyűjtés és felhasználói jutalmazás.
-4. **Távoli vezérlés:** az autómosó berendezéseinek alkalmazásból történő aktiválása vagy irányítása.
-5. **Saját navigációs rendszer:** az útvonaltervezés külső navigációs szolgáltatással történik.
-6. **Natív mobilalkalmazás:** az első verzió böngészőből használható reszponzív webalkalmazás.
-7. **Települési rangsor:** külön rangsorolási rendszer kialakítása, amíg annak felhasználói értéke nincs megfelelően igazolva.
+1. **Foglalás és online fizetés:** az alkalmazás nem tesz lehetővé mosóállás- vagy időpontfoglalást, és nem kezeli közvetlenül a mosási szolgáltatás ellenértékét.
+2. **Saját navigáció és natív mobilalkalmazás:** az első verzió reszponzív webalkalmazás; az útvonaltervezés külső navigációs szolgáltatásban történik.
+3. **Kiegészítő szolgáltatások és távoli vezérlés:** nem része az MVP-nek a hűségprogram, a pontgyűjtés, a települési rangsor és az autómosó berendezéseinek távoli aktiválása vagy irányítása.
 
 ## 8. A koncepció további pontosítása és technikai feltételei
 
