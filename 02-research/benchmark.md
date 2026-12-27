@@ -11,6 +11,16 @@ A benchmark célja annak feltárása, hogy a már létező digitális szolgálta
 3. **Carwash Finder** – kifejezetten autómosók keresésére készült mobilalkalmazás, térképes kereséssel, távolság szerinti listával, felszereltségi adatokkal és közösségi adatjavítással.
 
 A három szolgáltatás közvetlenül kapcsolódik az autómosó-kereséshez, de eltérő mélységben támogatja a döntést. A **Budicheck** külön, kiegészítő **közvetett UX-referenciaként** szerepel, mert nem autómosókat keres, hanem illemhelyeket; az egyszerű pontozás és az aktuális állapotjelzés mintái miatt érdemes megvizsgálni.
+ 
+### Kiegészítő piaci és technológiai referenciák
+
+A korábbi ötlet- és referenciadokumentumban két további megoldás is szerepelt, amelyeket kiegészítő desk researchként megtartok:
+
+- **Self Car Washes:** közvetlen, önkiszolgáló autómosó-kereső; különösen releváns, mert a kérdőív 11 válaszadójából 10 használ önkiszolgáló, magasnyomású mosót.
+- **ISTOBAL Smartwash / ISTOBAL App:** gyártói ökoszisztéma az ISTOBAL-berendezésekhez; nem általános, több szolgáltatót összehasonlító kereső, de a gépállapot, a fizetés és a távoli vezérlés szempontjából kapcsolódó technológiai minta.
+
+Ezek nem változtatják meg a fő, háromszereplős benchmark összehasonlító táblázatát; kiegészítő forrásként külön szerepelnek.
+
 
 ### Közös feladat és összehasonlítási szempontok
 
@@ -321,9 +331,57 @@ A weboldal ezen túl Szünet/Budibér, Munkahely és gyűjthető kártyák funkc
 
 ---
 
+## 4. Kiegészítő közvetlen versenytárs: Self Car Washes
+
+### A szolgáltatás jellege
+
+A Self Car Washes kifejezetten önkiszolgáló autómosók megtalálására szolgáló Android-alkalmazás. A Google Play leírása szerint közeli önkiszolgáló mosókat jelenít meg élő térképen, a találatokat távolság szerint rendezi, és megmutatja a nyitvatartást, valamint a mosóállások számát. Az alkalmazásból egy érintéssel külső térképalkalmazás nyitható meg útvonaltervezéshez. Kedvencek mentése, offline elérés és Android Auto támogatás is szerepel a leírásban. A Google Play-adatlap legutóbbi frissítési dátuma 2026. november 23.
+
+**Forrás:** [Self Car Washes – Google Play](https://play.google.com/store/apps/details?id=com.selfcarwashes.app)  
+**Módszertani státusz:** a közzétett alkalmazásleírás alapján végzett kiegészítő desk research; saját, telepített alkalmazásban végzett feladatmegfigyelés és képernyőképsorozat jelenleg nincs.
+
+### Ami jól működik a leírás alapján
+
+1. **Szűk és egyértelmű cél:** kizárólag önkiszolgáló, magasnyomású mosókat jelenít meg, így a lista a felhasználó feladatához igazodik.
+2. **Gyors helyválasztás:** az élő térkép, a távolság szerinti lista és a nyitvatartás együtt segíti a döntést.
+3. **Könnyű továbblépés:** az útvonal egyetlen művelettel megnyitható a felhasználó saját térképalkalmazásában.
+4. **Alacsony belépési küszöb:** a leírás szerint regisztráció nélkül használható.
+
+### Korlátok az Autómosó Check szempontjából
+
+1. A leírás főként a megtalálást, a távolságot és az üzemeltetési alapadatokat mutatja be; nem ismertet kategóriánkénti minőségértékelést.
+2. Nem említ felhasználói értékelési rendszert, ár- és szolgáltatás-összehasonlítást, részletes felszereltségi minősítést vagy aktuális várakozási időt.
+3. A szolgáltatás kizárólag önkiszolgáló mosókra fókuszál; az Autómosó Check koncepciója kézi és automata mosókat is kezelne.
+
+### Átvehető megoldások
+
+- Térkép és távolság szerint rendezett lista együttes használata.
+- Nyitvatartás és mosóállások számának gyors megjelenítése.
+- Kedvencek és külső navigáció egyszerű elérése.
+
+## 5. Kiegészítő technológiai referencia: ISTOBAL Smartwash és ISTOBAL App
+
+### A szolgáltatás jellege
+
+Az ISTOBAL digitális rendszere saját autómosó-berendezéseihez és partneri telephelyeihez kapcsolódik. A hivatalos leírás szerint az ISTOBAL alkalmazás helyszínkeresési, mobilfizetési, gépaktiválási és -leállítási funkciókat kínálhat; a Smartwash Manager pedig a csatlakoztatott berendezések működési adatait, állapotát és riasztásait kezeli. Az ISTOBAL Remote alkalmazás a kompatibilis berendezések távoli felügyeletét és kezelését támogatja.
+
+**Források:**
+- [ISTOBAL Smartwash – hivatalos termékoldal](https://istobal.com/uk/smartwash-22)
+- [ISTOBAL – magyarországi csatlakoztathatósági szolgáltatások](https://istobal.com/hu/csatlakoztathatosag)
+
+### Miért nem közvetlen versenytárs?
+
+Az ISTOBAL elsősorban egy gyártó saját berendezéseinek és csatlakoztatott telephelyeinek digitális ökoszisztémája. Nem egy független, több márkát és több üzemeltetőt átfogó autómosó-kereső és -értékelő platform. Emiatt nem számítom bele a három fő versenytárs benchmarkjába.
+
+### Átvehető technológiai tanulságok
+
+- A berendezés állapotát érdemes a konkrét eszközhöz kötni, nem csak az egész telephelyre általánosítani.
+- A működési hibák és a riasztások csak akkor jelenjenek meg aktuálisként, ha megbízható adatforrásból, friss időbélyeggel érkeznek.
+- A felhasználói keresőfelület és az üzemeltetői vezérlőrendszer két külön termékszerep; az Autómosó Check első verziója a felhasználói tájékoztatásra összpontosít, nem a berendezések távoli irányítására.
+
 ## Következtetések
 
-A három közvetlenül releváns szolgáltatás eltérő módon támogatja a helykeresést és a döntést. A Google Maps erőssége az általános helyadatok és közösségi értékelések összekapcsolása. Az IMO Car Wash az autómosó-hálózat telephelykeresését, nyitvatartását és szolgáltatáslistáját teszi elérhetővé. A Carwash Finder kifejezetten autómosókhoz kapcsolja a térképes keresést, a távolság szerinti listát és a felszereltségi adatokat. A Budicheck csak kiegészítő, közvetett UX-referencia: az egyszerű pontozás és az aktuális állapotjelzés mintáit mutatja.
+A három fő benchmarkpélda eltérő módon támogatja a helykeresést és a döntést. A Google Maps általános helyadatokat és közösségi értékeléseket kapcsol össze; az IMO Car Wash egy hálózaton belüli telephelykeresést és szolgáltatáslistát mutat; a Carwash Finder pedig autómosó-specifikus térképes keresést, távolság szerinti listát és felszereltségi adatokat kínál. Kiegészítő közvetlen példaként a Self Car Washes az önkiszolgáló mosók megtalálását egyszerűsíti; az ISTOBAL kapcsolódó, de gyártóhoz kötött technológiai ökoszisztéma. A Budicheck közvetett UX-referencia az egyszerű pontozás és az aktuális állapotjelzés mintáihoz.
 
 A megállapítások alapján az Autómosó Check lehetősége nem egyetlen meglévő szolgáltatás másolása, hanem a térképes keresés, az autómosó-specifikus adatok és a részletes, helyszínhez kapcsolódó minőségértékelés egyesítése.
 
@@ -332,6 +390,8 @@ A megállapítások alapján az Autómosó Check lehetősége nem egyetlen megl�
 - **Google Maps:** térképes és listás találatok egyidejű megjelenítése; fotókkal és értékelésekkel kiegészített adatlap; vélemények keresése és rendezése.
 - **IMO Car Wash:** település- és irányítószám-alapú keresés; térképes és listás telephelytalálatok; nyitvatartás és szolgáltatások strukturált megjelenítése.
 - **Carwash Finder:** autómosó-specifikus térkép, távolság szerinti lista, felszereltségi adatok, közösségi adatjavítás és külső navigáció.
+- **Self Car Washes:** önkiszolgáló mosókra szűkített térkép és lista, távolság, nyitvatartás, mosóállások száma és külső navigáció.
+- **ISTOBAL Smartwash:** a berendezés állapotának és hibáinak eszközszintű kezelése, mint technológiai referencia.
 - **Budicheck:** kiegészítő mintaként egyszerű, vizuálisan egyértelmű értékelési skála; színkódolt minősítés és aktuális állapotjelzések.
 
 ### Hiányok és lehetőségek az Autómosó Check számára
@@ -363,7 +423,14 @@ A megállapítások alapján az Autómosó Check lehetősége nem egyetlen megl�
 
 - [Carwash Finder – App Store](https://apps.apple.com/hu/app/carwash-finder-car-wash-map/id6760556666)
 
+### 3. Carwash Finder
+
+- [Carwash Finder – App Store](https://apps.apple.com/hu/app/carwash-finder-car-wash-map/id6760556666)
+
 ### 4. Budicheck
 
+- [Self Car Washes – Google Play](https://play.google.com/store/apps/details?id=com.selfcarwashes.app)
+- [ISTOBAL Smartwash – hivatalos termékoldal](https://istobal.com/uk/smartwash-22)
+- [ISTOBAL – magyarországi csatlakoztathatóság](https://istobal.com/hu/csatlakoztathatosag)
 - [Hivatalos weboldal](https://budicheck.app/)
 - [Budicheck – Google Play](https://play.google.com/store/apps/details?id=hu.budicheck.app)
