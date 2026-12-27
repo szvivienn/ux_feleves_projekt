@@ -96,9 +96,22 @@
 
 <br><br><br>
 
-### Vizuális munkaváltozatok
+### Vizuális munkaváltozatok és fájlok
 
-Az affinitástérkép, az előzetes journey map, a user flow, a nyolc wireframe, a UI kit, a képernyőtervek és az előzetes bemutató PDF elkészült. A bináris PNG/JPG/PDF fájlok külön, a repository mappaszerkezetét megtartó vizuális munkacsomagban vannak; a megfelelő fájlútvonalakra történő feltöltésük még szükséges. A GitHub ezen a ponton a szöveges dokumentációt tartalmazza.
+Az alábbi képek előzetes, AI-val támogatott munkaváltozatok. A megfelelő projektmappákban találhatók, de **nem helyettesítik a Figma- és FigJam-fájlokban elkészítendő, natív munkákat vagy exportokat**.
+
+| Fájl | Tartalom és státusz |
+|---|---|
+| `03-define/img/affinity-map.png` | 11 anonim kérdőívből készült, K01–K11 kódos előzetes témacsoportosítás; nem P-kódos interjú-affinitástérkép. |
+| `03-define/img/journey-map.png` | Ötszakaszos, kérdőíves összesítés; nem résztvevő-megfigyelésből készült személyes journey map. |
+| `04-structure/img/crazy8s.jpg` | AI-val támogatott nyolc koncepcióvázlat; nem a hallgató időzített, kézzel készített Crazy 8s gyakorlata. |
+| `04-structure/img/user-flow.png` | A fő felhasználói út előzetes vizuális terve; a FigJam-táblán is fel kell építeni. |
+| `04-structure/img/wireframes.png` | Nyolc mobilképernyő munkaváltozata; nem a Figma 03 Wireframes oldal natív exportja. |
+| `05-ui/img/ui-kit.png` és `05-ui/img/screens.png` | Előzetes UI kit- és képernyőtervek; a Figma 04 UI kit és 05 Screens oldalak még szükségesek. |
+| `06-prototype/case-study.pdf` | Nyolcoldalas előzetes projektbemutató; nem végleges, teszteredményekkel igazolt esettanulmány. |
+| `06-prototype/img/` | A helyi HTML-előnézet mobil- és asztali képernyőképei; nem jelentenek kész Figma-prototípust. |
+
+A 2–6. projektlépés státusza ezért továbbra is nyitott. A hiányzó valódi interjúkat, FigJam/Figma-munkákat és felhasználói teszteket nem pótolják ezek a munkaváltozatok.
 
 ### AI-használat
 
