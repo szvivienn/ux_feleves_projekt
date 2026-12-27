@@ -72,7 +72,7 @@ A válaszadók számára fontos a tényleges mosási minőség és a szolgáltat
 - 6 válaszadó korábban nem értékelt autómosót, és nem is szeretne.
 - 5 válaszadó ritkán, 4 pedig soha nem olvas mások autómosókról írt véleményeiből.
 
-A 18. kérdésben az ár- és szolgáltatás-összehasonlítást 7 válaszadó jelölte meg. A várakozási idő megtekintését, a térképes keresést és a felhasználói értékeléseket 6-6 válaszadó választotta; a részletes felszereltségi adatokat és az aktuális állapotjelzéseket 5-5 válaszadó jelölte meg.
+A 18. kérdésben az ár- és szolgáltatás-összehasonlítást 7 válaszadó jelölte meg. A várakozási idő megtekintését 6 válaszadó, a közeli autómosók térképes keresését, a felhasználói értékeléseket, a részletes felszereltségi adatokat és az aktuális állapotjelzéseket pedig 5-5 válaszadó választotta.
 
 **Mert:**
 
@@ -101,6 +101,44 @@ Az eredeti problémafelvetés elsősorban az általános értékelések korláta
 A kérdőív alapján a várakozási idő, az aktuális hibák, valamint az árak és szolgáltatások összehasonlíthatósága is hangsúlyos tervezési szempont.
 
 Az értékelési funkciót nem indokolt kötelező vagy központi elemként kezelni.
+
+## Részletes kérdőíves adatösszesítés (1–19. kérdés)
+
+**Módszertani megjegyzés:** a kérdőív 11 anonim kitöltésből áll. A többválaszos kérdéseknél az alábbi számok azt mutatják, hány válaszadó jelölte meg az adott lehetőséget; ezért egy kérdésen belül az értékek összege meghaladhatja a 11-et. A válaszok nem reprezentatívak.
+
+| Kérdés | Eredmény |
+|---|---|
+| 1. Saját autó / autóhasználat | 11/11 saját autóval rendelkezik. |
+| 2. Autómosás gyakorisága | Havonta egyszer: 6; hetente: 2; kéthetente: 1; ritkábban: 1; csak szükség esetén: 1. |
+| 3. Használt autómosó típusa | Önkiszolgáló, magasnyomású: 10; automata: 3; kézi: 1; otthoni mosás: 1. |
+| 4. Választási szempontok | Mosási minőség: 7; rövid várakozás: 7; közelség: 6; korábbi pozitív tapasztalat: 5; felszereltség és szolgáltatások: 5; ár: 4; többféle fizetés: 3; ismerősi ajánlás: 1. |
+| 5. Jelenlegi keresési mód | Már ismert, megszokott hely: 8; Google Térkép: 2; ismerős ajánlása: 1; véletlenszerű választás: 1. |
+| 6. Új vagy ismeretlen hely keresése | Ritkán: 6; néha: 3; soha: 2. Tehát 9/11 válaszadónak legalább ritkán már volt ilyen helyzete. |
+| 7. Előre látni kívánt információk | Felszereltség: 7; aktuális várakozási idő: 7; aktuális hibajelzés: 5; fizetési módok: 5; pontos cím és távolság: 4; nyitvatartás: 4; árak: 4; felhasználói értékelések: 2; egyéb: 1. |
+| 8. Legnagyobb választási nehézség | Hosszú várakozás: 4; bizonytalanság a mosási eredményben: 3; ismeretlen fizetési mód: 2; nem tapasztalt problémát: 2. |
+| 9. Fontos önkiszolgáló szolgáltatások | Magasnyomású mosó: 10; aktív hab: 8; foltmentes öblítés: 8; öblítőprogram: 6; viaszprogram: 6; porszívó: 5; habkefe: 4; alvázmosás: 3; gumiszőnyeg-tisztító: 3. |
+| 10. Meleg víz fontossága | Nagyon fontos: 4; fontos: 4; nem különösebben fontos: 3. Összesen 8/11 számára fontos vagy nagyon fontos. |
+| 11. Fizetési preferencia | Készpénz és kártya együtt: 9; kizárólag kártya: 2. |
+| 12. Használat közben tapasztalt problémák | Hosszú várakozás: 8; nem megfelelő mosószer vagy hab: 6; gyenge víznyomás: 5; nem működő porszívó: 5; hibás fizetőautomata: 4; nem megfelelő tisztaság: 3; magas ár: 3; rosszul működő habkefe: 2; egyéb: 2. |
+| 13. Mások véleményének olvasása | Ritkán: 5; soha: 4; néha: 2. |
+| 14. Bizalom az online értékelésekben | Szabad szöveges válaszok, eltérő megfogalmazásokkal (például fenntartás, semlegesség, bizalom, bizalmatlanság vagy az értékelések mellőzése). A válaszok nem alakíthatók megbízható, egységes számskálává. |
+| 15. Hiteles értékelés jelei | Több különböző felhasználó véleménye: 3; egyéb: 3; igazolt helyszíni használat: 2; fényképes/videós visszajelzés: 2; friss értékelés: 1. |
+| 16. Korábbi értékelési hajlandóság | Nem értékelt és nem is szeretne: 6; még nem értékelt, de gondolt rá: 4; egyszer értékelt: 1. |
+| 17. Tapasztalat megosztásának hajlandósága | Talán: 5; igen: 4; nem: 1; csak pozitív tapasztalat esetén: 1. |
+| 18. Leghasznosabb alkalmazásfunkciók | Ár- és szolgáltatás-összehasonlítás: 7; várakozási idő: 6; aktuális állapotjelzés: 5; térképes keresés: 5; részletes felszereltségi adatok: 5; felhasználói értékelések: 5. |
+| 19. Egyéb szabad szöveges tapasztalatok | Négy érdemi megjegyzés: gyengén vagy egyáltalán nem működő porszívók (K02); nem kíván külön autómosó-appot használni (K05); a várakozási idő kiemelése (K07); saját vegyszerek és eszközök használatának tiltása egyes helyeken (K10). A többi válasz nem tartalmazott további érdemi megjegyzést. |
+
+### A kutatásból következő tervezési súlypontok
+
+1. **Elsődleges összehasonlítási adatok:** felszereltség, programok, árak és fizetési módok; ezeket egységes szerkezetben kell bemutatni.
+2. **Használhatóság és frissesség:** a várakozási idő, berendezések hibái és utolsó frissítési időpontjuk legyen könnyen megtalálható.
+3. **Mosási programok:** a magasnyomású mosó, az aktív hab és a foltmentes öblítés a leggyakrabban jelölt szolgáltatások.
+4. **Értékelés önkéntesen:** az online vélemények bizalma vegyes, és 6 válaszadó nem szeretne értékelni; a keresés és összehasonlítás ezért ne legyen értékelésbeküldéshez kötve.
+5. **Webes elérés:** egy szabad szöveges válasz kifejezetten jelezte, hogy az illető nem szeretne külön autómosó-alkalmazást használni. Ez egyetlen válasz, ezért nem általánosítható, de alátámasztja, hogy a projekt böngészőből is legyen elérhető.
+
+### Kódolás és forráskezelés
+
+A részletes összesítésben használt K01–K11 jelölés a kérdőív sorainak anonim azonosítója. Ezek nem az interjúk P1–P5 résztvevői kódjai. A kérdőíves válaszok nem használhatók fel interjúként, és nem helyettesítik a résztvevőkkel végzett kvalitatív interjúkat.
 
 ## Kutatási korlátok
 
