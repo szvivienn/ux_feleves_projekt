@@ -23,6 +23,10 @@ A koncepciót a 2026. december 26-án exportált, 11 anonim választ tartalmazó
 | Szeretné látni az aktuális várakozási időt | 7/11 |
 | Hasznosnak tartja az ár- és szolgáltatás-összehasonlítást | 7/11 |
 | Szeretné látni az aktuális hibajelzéseket | 5/11 |
+| Hasznosnak tartja a térképes keresést | 5/11 |
+| Hasznosnak tartja a felhasználói értékeléseket | 5/11 |
+| Készpénz és kártya együttes elfogadását részesíti előnyben | 9/11 |
+| Fontos vagy nagyon fontos számára a meleg víz | 8/11 |
 | Fontosnak tartja a fizetési lehetőségek feltüntetését | 5/11 |
 
 ### Tervezési alapelvek
