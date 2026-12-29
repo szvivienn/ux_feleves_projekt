@@ -5,34 +5,37 @@
 
 ## Probléma
 
-Az autósoknak több forrásból kell összegyűjteniük az autómosó kiválasztásához szükséges információkat: felszereltség, programok, árak, fizetési módok, várakozási idő és berendezések állapota.
+Az autósoknak több forrásból kell összegyűjteniük az autómosó kiválasztásához szükséges információkat: felszereltség, programok, árak, fizetési módok, várakozási idő és a berendezések aktuális állapota.
 
 ## Kutatási alap
 
-A Google Forms 13 válaszos összesítése szerint:
+A Google Forms kérdőív elemzési metszete 13 választ tartalmaz (2026.12.27.).
+
 - 12 válaszadó használ önkiszolgáló, magasnyomású mosót.
-- 9 válaszadó tapasztalt hosszú várakozást.
-- 8 válaszadó szeretné előre látni a felszereltséget.
+- 9 válaszadó hosszú várakozási időt jelölt problémaként.
+- 8 válaszadó előzetesen tájékozódna a felszereltségről.
 - 8 válaszadó hasznosnak tartja az ár- és szolgáltatás-összehasonlítást.
 
-A minta kis elemszámú, nem reprezentatív.
+A minta kis elemszámú, nem reprezentatív; az eredmények irányadó tervezési inputként szolgálnak.
 
 ## Megoldás
 
-Az Autómosó Check térképes és listás keresést, autómosó-specifikus szűrőket, strukturált adatlapot és összehasonlító nézetet kínál. A berendezések állapotát és a várakozást időbélyeggel ellátott jelzések mutatják. Az értékelés önkéntes; a keresés és az összehasonlítás regisztráció nélkül elérhető.
+Az Autómosó Check térképes és listás keresést, autómosó-specifikus szűrőket, strukturált adatlapot és összehasonlító nézetet kínál. A berendezések állapotát és a várakozást időbélyeggel ellátott jelzések mutatják. Az értékelés és az állapotjelzés önkéntes; a keresés és az összehasonlítás regisztráció nélkül elérhető.
 
 ## Információs architektúra
 
-A fő navigáció három pontja: Keresés, Összehasonlítás, Profil. A keresésből nyílik a találati lista, az autómosó-adatlap, az állapotjelzés és az értékelési folyamat.
+A fő navigáció három pontja: Keresés, Összehasonlítás és Továbbiak. A keresésből érhető el a találati térkép és lista, az autómosó-adatlap, az aktuális állapot, az értékelések és az állapotjelzés.
 
 ## Vizuális és interakciós irány
 
-Sötétkék és grafit alapszínek, türkiz kiemelés, világos tartalmi kártyák és egyszerű ikonok. Mobilon alsó navigáció és egyoszlopos tartalom; asztali nézetben a térkép és a lista egymás mellett is megjelenhet.
+Világos, semleges háttér, grafitszínű szöveg és türkiz kiemelés határozza meg a felületet. A tipográfia Inter; a UI Kit két fő színstílust, két tipográfiai stílust és újrafelhasználható gomb-, beviteli mező-, állapotjelző- és találatikártya-komponenseket tartalmaz. Mobilon alsó navigáció és egyoszlopos tartalom jelenik meg.
 
 ## Prototípus állapota
 
-A helyi HTML-előnézet mintahelyszíneket és demo adatokat használ. Nem kapcsolódik backendhez vagy élő térképszolgáltatáshoz. A végleges, kattintható Figma-prototípus még készül.
+A Figma-fájl négy rendezett oldalt tartalmaz: projektáttekintés, UI Kit, drótvázak, valamint végleges képernyők és prototípus. Elkészült a nyolc alapképernyő, a külön listanézet, a betöltési, üres és hibaállapot, továbbá a fő navigáció és a kapcsolódó overlayek kattintható folyamata.
 
-## Tervezési korlátok
+A prototípus mintahelyszíneket és demo adatokat használ. Nem kapcsolódik backendhez, élő térképszolgáltatáshoz vagy valós idejű adatforráshoz; az útvonaltervezés külső térképszolgáltatást nyit meg.
 
-A kutatás kérdőíves és kis mintájú. A valós idejű várakozási és berendezésállapot-adatokhoz megbízható adatforrás szükséges. A használhatósági teszt eredményei a tesztelés elvégzése után rögzíthetők.
+## Tervezési korlátok és következő lépések
+
+A keresési feltételek kiválasztott értékeinek tartós megjelenítése, a valós állapotadatok forrása és a billentyűzetes/képernyőolvasós ellenőrzés további feladat. A használhatósági tesztet a résztvevőkkel el kell végezni; eredmények, idézetek és feladatsikerességi adatok csak a tényleges teszt után rögzíthetők.
